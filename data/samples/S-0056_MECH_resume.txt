@@ -1,0 +1,15 @@
+Student S-0056 (synthetic persona)
+Summary
+Final-year B.Tech Mechanical Engineering student aiming for a Mechanical Design Engineer role. Quick learner and team player. Comfortable presenting to C-level audiences.
+Education
+B.Tech in Mechanical Engineering, Institute of Technology (synthetic), 2023-2027
+Technical Skills
+Strength of Materials, Ms Excel, Manufacturing Processes, PCB, 2D Drafting, Thermal Engineering, C Programming, Abaqus, CATIA, Analytical Problem Solving
+Projects
+Custom sensor PCB: schematic, layout, fabrication and bring-up (2025)
+- Built using PCB.
+Internships
+Mechanical Design Engineer Intern — Company U (synthetic), 2025
+- Worked on Analytical Problem Solving in a production team.
+Achievements
+Finalist, Inter-college Hackathon 2025 — prototype built with Strength of Materials

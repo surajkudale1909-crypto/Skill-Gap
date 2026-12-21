@@ -1,0 +1,1534 @@
+{
+ "backend_dev": {
+  "role_id": "backend_dev",
+  "title": "Backend Software Engineer",
+  "n_jds": 40,
+  "skills": {
+   "microservices": {
+    "skill_id": "microservices",
+    "freq": 0.35,
+    "req_share": 0.571,
+    "level": 2.0,
+    "importance": 0.355,
+    "examples": [
+     "Familiarity with Microservices would be an added advantage.",
+     "- Hands-on experience with Microservices and Java.",
+     "- Experience with Microservices."
+    ]
+   },
+   "oop": {
+    "skill_id": "oop",
+    "freq": 0.5,
+    "req_share": 1.0,
+    "level": 3.0,
+    "importance": 0.645,
+    "examples": [
+     "Must have solid proficiency in Object-Oriented Programming.",
+     "Strong hands-on experience with Object-Oriented Programming.",
+     "- Strong hands-on experience with Object Oriented Programming."
+    ]
+   },
+   "fastapi": {
+    "skill_id": "fastapi",
+    "freq": 0.3,
+    "req_share": 0.333,
+    "level": 2.0,
+    "importance": 0.258,
+    "examples": [
+     "Familiarity with FastAPI would be an added advantage.",
+     "- Strong hands-on experience with Fastapi.",
+     "- Experience with FastAPI is a plus."
+    ]
+   },
+   "git": {
+    "skill_id": "git",
+    "freq": 0.775,
+    "req_share": 0.613,
+    "level": 2.0,
+    "importance": 0.806,
+    "examples": [
+     "Should have used Git in projects.",
+     "- Experience with Git is a plus.",
+     "- Working knowledge of Github is required."
+    ]
+   },
+   "dsa": {
+    "skill_id": "dsa",
+    "freq": 0.625,
+    "req_share": 0.92,
+    "level": 3.0,
+    "importance": 0.774,
+    "examples": [
+     "Expert-level knowledge of Data Structures is required.",
+     "- Strong hands-on experience with Data Structures And Algorithms.",
+     "Should have used Data Structures in projects."
+    ]
+   },
+   "testing": {
+    "skill_id": "testing",
+    "freq": 0.425,
+    "req_share": 0.412,
+    "level": 2.0,
+    "importance": 0.387,
+    "examples": [
+     "Hands-on experience with Software Testing and Linux.",
+     "Junit is good to have.",
+     "Software Testing is good to have."
+    ]
+   },
+   "linux": {
+    "skill_id": "linux",
+    "freq": 0.425,
+    "req_share": 0.529,
+    "level": 2.0,
+    "importance": 0.419,
+    "examples": [
+     "Hands-on experience with Software Testing and Linux.",
+     "- Familiarity with Linux would be an added advantage.",
+     "Should have used Linux in projects."
+    ]
+   },
+   "sql": {
+    "skill_id": "sql",
+    "freq": 0.7,
+    "req_share": 0.857,
+    "level": 2.0,
+    "importance": 0.839,
+    "examples": [
+     "Basic familiarity with Pl/sql.",
+     "Expert-level knowledge of SQL is required.",
+     "- Expert-level knowledge of SQL is required."
+    ]
+   },
+   "nodejs": {
+    "skill_id": "nodejs",
+    "freq": 0.275,
+    "req_share": 0.545,
+    "level": 1.5,
+    "importance": 0.274,
+    "examples": [
+     "Expert-level knowledge of Node.js is required.",
+     "- Knowledge of Node.js is preferred.",
+     "- Working knowledge of Node.js is required."
+    ]
+   },
+   "rest_api": {
+    "skill_id": "rest_api",
+    "freq": 0.825,
+    "req_share": 0.879,
+    "level": 2.5,
+    "importance": 1.0,
+    "examples": [
+     "Restful Services is a must.",
+     "- Working knowledge of REST API Design is required.",
+     "Expert-level knowledge of Rest Api Design is required."
+    ]
+   },
+   "java": {
+    "skill_id": "java",
+    "freq": 0.65,
+    "req_share": 0.654,
+    "level": 2.0,
+    "importance": 0.694,
+    "examples": [
+     "- Hands-on experience with Microservices and Java.",
+     "Experience with Core Java is a plus.",
+     "- Familiarity with Core Java would be an added advantage."
+    ]
+   },
+   "python": {
+    "skill_id": "python",
+    "freq": 0.75,
+    "req_share": 0.8,
+    "level": 2.5,
+    "importance": 0.871,
+    "examples": [
+     "- Strong hands-on experience with Python.",
+     "Must have solid proficiency in Python.",
+     "Job Title: Java/Python Backend Engineer"
+    ]
+   },
+   "dbms": {
+    "skill_id": "dbms",
+    "freq": 0.575,
+    "req_share": 0.565,
+    "level": 2.0,
+    "importance": 0.581,
+    "examples": [
+     "- Working knowledge of DBMS Concepts is required.",
+     "Experience with Database Management Systems.",
+     "- Must have solid proficiency in Dbms Concepts."
+    ]
+   },
+   "docker": {
+    "skill_id": "docker",
+    "freq": 0.475,
+    "req_share": 0.474,
+    "level": 2.0,
+    "importance": 0.452,
+    "examples": [
+     "- Experience with Docker is a plus.",
+     "Expert-level knowledge of Docker is required.",
+     "Experience with Containerization is a plus."
+    ]
+   },
+   "mongodb": {
+    "skill_id": "mongodb",
+    "freq": 0.325,
+    "req_share": 0.154,
+    "level": 1.5,
+    "importance": 0.242,
+    "examples": [
+     "- Familiarity with Mongodb would be an added advantage.",
+     "- MongoDB is good to have.",
+     "Familiarity with Nosql would be an added advantage."
+    ]
+   },
+   "spring_boot": {
+    "skill_id": "spring_boot",
+    "freq": 0.525,
+    "req_share": 0.429,
+    "level": 2.0,
+    "importance": 0.484,
+    "examples": [
+     "Spring Framework is good to have.",
+     "- Knowledge of SpringBoot is preferred.",
+     "Working knowledge of Springboot is required."
+    ]
+   },
+   "system_design": {
+    "skill_id": "system_design",
+    "freq": 0.325,
+    "req_share": 0.308,
+    "level": 1.5,
+    "importance": 0.274,
+    "examples": [
+     "System Design is a must.",
+     "- Should have used System Design in projects.",
+     "- Familiarity with System Design would be an added advantage."
+    ]
+   },
+   "django": {
+    "skill_id": "django",
+    "freq": 0.225,
+    "req_share": 0.444,
+    "level": 2.0,
+    "importance": 0.21,
+    "examples": [
+     "Django Rest Framework is good to have.",
+     "- Working knowledge of DRF is required.",
+     "- Experience with Django is a plus."
+    ]
+   },
+   "communication": {
+    "skill_id": "communication",
+    "freq": 0.4,
+    "req_share": 0.438,
+    "level": 1.5,
+    "importance": 0.371,
+    "examples": [
+     "Knowledge of Technical Communication is preferred.",
+     "- Knowledge of Communication Skills is preferred.",
+     "- Knowledge of Technical Communication is preferred."
+    ]
+   },
+   "agile": {
+    "skill_id": "agile",
+    "freq": 0.25,
+    "req_share": 0.3,
+    "level": 1.5,
+    "importance": 0.21,
+    "examples": [
+     "- Knowledge of Agile is preferred.",
+     "Agile is good to have.",
+     "- Familiarity with Agile would be an added advantage."
+    ]
+   },
+   "aws": {
+    "skill_id": "aws",
+    "freq": 0.3,
+    "req_share": 0.25,
+    "level": 2.0,
+    "importance": 0.242,
+    "examples": [
+     "- Experience with AWS is a plus.",
+     "AWS is good to have.",
+     "Should have used Amazon Web Services in projects."
+    ]
+   },
+   "postgresql": {
+    "skill_id": "postgresql",
+    "freq": 0.275,
+    "req_share": 0.455,
+    "level": 2.0,
+    "importance": 0.258,
+    "examples": [
+     "Hands-on experience with Postgresql and Git.",
+     "- Must have solid proficiency in Postgresql.",
+     "- Postgres is good to have."
+    ]
+   },
+   "ci_cd": {
+    "skill_id": "ci_cd",
+    "freq": 0.25,
+    "req_share": 0.1,
+    "level": 1.5,
+    "importance": 0.177,
+    "examples": [
+     "Familiarity with Jenkins would be an added advantage.",
+     "- Familiarity with CI/CD would be an added advantage.",
+     "- Familiarity with Gitlab Ci would be an added advantage."
+    ]
+   }
+  }
+ },
+ "data_analyst": {
+  "role_id": "data_analyst",
+  "title": "Data Analyst",
+  "n_jds": 40,
+  "skills": {
+   "python": {
+    "skill_id": "python",
+    "freq": 0.6,
+    "req_share": 0.833,
+    "level": 2.0,
+    "importance": 0.647,
+    "examples": [
+     "Basic familiarity with Python and Data Visualization.",
+     "- Basic familiarity with Python.",
+     "Basic familiarity with Python and DBMS Concepts."
+    ]
+   },
+   "data_viz": {
+    "skill_id": "data_viz",
+    "freq": 0.625,
+    "req_share": 0.6,
+    "level": 2.0,
+    "importance": 0.588,
+    "examples": [
+     "Basic familiarity with Python and Data Visualization.",
+     "- Knowledge of Data Visualization is preferred.",
+     "Hands-on experience with Data Visualization and SQL."
+    ]
+   },
+   "excel": {
+    "skill_id": "excel",
+    "freq": 0.825,
+    "req_share": 0.848,
+    "level": 3.0,
+    "importance": 0.897,
+    "examples": [
+     "Expert-level knowledge of Excel is required.",
+     "Expert-level knowledge of Excel is required.",
+     "- Must have solid proficiency in Excel."
+    ]
+   },
+   "sql": {
+    "skill_id": "sql",
+    "freq": 0.9,
+    "req_share": 0.889,
+    "level": 2.5,
+    "importance": 1.0,
+    "examples": [
+     "Strong hands-on experience with Structured Query Language.",
+     "- Must have solid proficiency in Structured Query Language.",
+     "Strong hands-on experience with SQL."
+    ]
+   },
+   "communication": {
+    "skill_id": "communication",
+    "freq": 0.45,
+    "req_share": 0.556,
+    "level": 2.5,
+    "importance": 0.412,
+    "examples": [
+     "Must have solid proficiency in Documentation.",
+     "- Strong hands-on experience with Technical Communication.",
+     "Experience with Communication Skills is a plus."
+    ]
+   },
+   "pandas": {
+    "skill_id": "pandas",
+    "freq": 0.625,
+    "req_share": 0.44,
+    "level": 2.0,
+    "importance": 0.529,
+    "examples": [
+     "Experience with Pandas is a plus.",
+     "- Should have used Pandas in projects.",
+     "- Experience with Pandas."
+    ]
+   },
+   "power_bi": {
+    "skill_id": "power_bi",
+    "freq": 0.575,
+    "req_share": 0.565,
+    "level": 2.0,
+    "importance": 0.529,
+    "examples": [
+     "Experience with Power BI.",
+     "Experience with Powerbi is a plus.",
+     "- Basic familiarity with Powerbi."
+    ]
+   },
+   "statistics": {
+    "skill_id": "statistics",
+    "freq": 0.675,
+    "req_share": 0.741,
+    "level": 2.0,
+    "importance": 0.691,
+    "examples": [
+     "- Experience with Statistics.",
+     "- Must have solid proficiency in Statistics.",
+     "- Hands-on experience with DAX and Statistics."
+    ]
+   },
+   "problem_solving": {
+    "skill_id": "problem_solving",
+    "freq": 0.5,
+    "req_share": 0.3,
+    "level": 2.0,
+    "importance": 0.382,
+    "examples": [
+     "- Familiarity with Analytical Problem Solving would be an added advantage.",
+     "- Experience with Problem Solving is a plus.",
+     "- Experience with Debugging Skills is a plus."
+    ]
+   },
+   "tableau": {
+    "skill_id": "tableau",
+    "freq": 0.475,
+    "req_share": 0.211,
+    "level": 2.0,
+    "importance": 0.338,
+    "examples": [
+     "- Tableau is good to have.",
+     "Knowledge of Tableau is preferred.",
+     "- Must have solid proficiency in Tableau."
+    ]
+   },
+   "ml": {
+    "skill_id": "ml",
+    "freq": 0.125,
+    "req_share": 0.4,
+    "level": 2.0,
+    "importance": 0.103,
+    "examples": [
+     "Working knowledge of Machine Learning is required.",
+     "- Experience with Machine Learning is a plus.",
+     "Knowledge of Supervised Learning is preferred."
+    ]
+   },
+   "dbms": {
+    "skill_id": "dbms",
+    "freq": 0.225,
+    "req_share": 0.222,
+    "level": 2.0,
+    "importance": 0.162,
+    "examples": [
+     "Basic familiarity with Python and DBMS Concepts.",
+     "- Experience with DBMS Concepts is a plus.",
+     "Familiarity with DBMS Concepts would be an added advantage."
+    ]
+   },
+   "numpy": {
+    "skill_id": "numpy",
+    "freq": 0.225,
+    "req_share": 0.444,
+    "level": 2.0,
+    "importance": 0.191,
+    "examples": [
+     "- Knowledge of NumPy is preferred.",
+     "- Exposure to Numpy is required.",
+     "- Experience with NumPy is a plus."
+    ]
+   }
+  }
+ },
+ "ml_engineer": {
+  "role_id": "ml_engineer",
+  "title": "Machine Learning Engineer",
+  "n_jds": 40,
+  "skills": {
+   "dsa": {
+    "skill_id": "dsa",
+    "freq": 0.45,
+    "req_share": 0.556,
+    "level": 2.0,
+    "importance": 0.378,
+    "examples": [
+     "- Should have used Data Structures in projects.",
+     "Exposure to Data-Structures is required.",
+     "- Experience with Data Structures is a plus."
+    ]
+   },
+   "ml": {
+    "skill_id": "ml",
+    "freq": 0.875,
+    "req_share": 0.971,
+    "level": 3.0,
+    "importance": 0.932,
+    "examples": [
+     "- Strong hands-on experience with Machine Learning.",
+     "Must have solid proficiency in Machine Learning.",
+     "Job Title: Machine Learning Engineer"
+    ]
+   },
+   "python": {
+    "skill_id": "python",
+    "freq": 0.95,
+    "req_share": 0.947,
+    "level": 3.0,
+    "importance": 1.0,
+    "examples": [
+     "- Should have used Python in projects.",
+     "Must have solid proficiency in Python.",
+     "- Must have solid proficiency in Python."
+    ]
+   },
+   "pandas": {
+    "skill_id": "pandas",
+    "freq": 0.675,
+    "req_share": 0.556,
+    "level": 2.0,
+    "importance": 0.568,
+    "examples": [
+     "- Expert-level knowledge of Dataframes is required.",
+     "Hands-on experience with Pandas and Hypothesis Testing.",
+     "- Pandas is good to have."
+    ]
+   },
+   "pytorch": {
+    "skill_id": "pytorch",
+    "freq": 0.575,
+    "req_share": 0.565,
+    "level": 2.0,
+    "importance": 0.486,
+    "examples": [
+     "- Basic familiarity with PyTorch.",
+     "Basic familiarity with PyTorch.",
+     "- Strong hands-on experience with Py-Torch."
+    ]
+   },
+   "nlp": {
+    "skill_id": "nlp",
+    "freq": 0.35,
+    "req_share": 0.143,
+    "level": 2.0,
+    "importance": 0.216,
+    "examples": [
+     "- Familiarity with Natural Language Processing would be an added advantage.",
+     "Natural Language Processing is a must.",
+     "- Experience with Natural Language Processing is a plus."
+    ]
+   },
+   "cv": {
+    "skill_id": "cv",
+    "freq": 0.325,
+    "req_share": 0.385,
+    "level": 2.0,
+    "importance": 0.243,
+    "examples": [
+     "- Experience with Computer Vision is a plus.",
+     "Knowledge of Object Detection is preferred.",
+     "- Computer Vision is a must."
+    ]
+   },
+   "git": {
+    "skill_id": "git",
+    "freq": 0.375,
+    "req_share": 0.4,
+    "level": 2.0,
+    "importance": 0.284,
+    "examples": [
+     "- Familiarity with Git would be an added advantage.",
+     "- Experience with Git & Version Control.",
+     "Exposure to Git is required."
+    ]
+   },
+   "dl": {
+    "skill_id": "dl",
+    "freq": 0.675,
+    "req_share": 0.667,
+    "level": 3.0,
+    "importance": 0.608,
+    "examples": [
+     "- Familiarity with Neural Networks would be an added advantage.",
+     "Must have solid proficiency in Deep Learning.",
+     "- Experience with Deep Learning is a plus."
+    ]
+   },
+   "numpy": {
+    "skill_id": "numpy",
+    "freq": 0.375,
+    "req_share": 0.4,
+    "level": 2.0,
+    "importance": 0.284,
+    "examples": [
+     "Knowledge of NumPy is preferred.",
+     "- Experience with NumPy.",
+     "Working knowledge of Numpy is required."
+    ]
+   },
+   "sql": {
+    "skill_id": "sql",
+    "freq": 0.4,
+    "req_share": 0.375,
+    "level": 2.0,
+    "importance": 0.297,
+    "examples": [
+     "SQL is a must.",
+     "- Working knowledge of SQL is required.",
+     "Knowledge of SQL is preferred."
+    ]
+   },
+   "statistics": {
+    "skill_id": "statistics",
+    "freq": 0.625,
+    "req_share": 0.68,
+    "level": 2.0,
+    "importance": 0.568,
+    "examples": [
+     "Hands-on experience with Pandas and Hypothesis Testing.",
+     "- Expert-level knowledge of Statistics is required.",
+     "Basic familiarity with Statistics."
+    ]
+   },
+   "sklearn": {
+    "skill_id": "sklearn",
+    "freq": 0.425,
+    "req_share": 0.294,
+    "level": 2.0,
+    "importance": 0.297,
+    "examples": [
+     "Knowledge of Sklearn is preferred.",
+     "- Must have solid proficiency in scikit-learn.",
+     "- Knowledge of Sklearn is preferred."
+    ]
+   },
+   "tensorflow": {
+    "skill_id": "tensorflow",
+    "freq": 0.3,
+    "req_share": 0.417,
+    "level": 2.0,
+    "importance": 0.23,
+    "examples": [
+     "Keras is good to have.",
+     "- Experience with Tf.keras.",
+     "- Experience with TensorFlow is a plus."
+    ]
+   },
+   "data_viz": {
+    "skill_id": "data_viz",
+    "freq": 0.25,
+    "req_share": 0.0,
+    "level": 1.5,
+    "importance": 0.135,
+    "examples": [
+     "- Familiarity with Data Visualization would be an added advantage.",
+     "- Data Visualization is good to have.",
+     "Data Visualization is good to have."
+    ]
+   },
+   "genai": {
+    "skill_id": "genai",
+    "freq": 0.3,
+    "req_share": 0.083,
+    "level": 2.0,
+    "importance": 0.176,
+    "examples": [
+     "- Generative AI is good to have.",
+     "- Familiarity with LLM would be an added advantage.",
+     "Generative AI is good to have."
+    ]
+   },
+   "mlops": {
+    "skill_id": "mlops",
+    "freq": 0.2,
+    "req_share": 0.0,
+    "level": 1.5,
+    "importance": 0.108,
+    "examples": [
+     "- Knowledge of Model Serving is preferred.",
+     "Knowledge of Mlops is preferred.",
+     "Familiarity with Model Serving would be an added advantage."
+    ]
+   },
+   "docker": {
+    "skill_id": "docker",
+    "freq": 0.2,
+    "req_share": 0.125,
+    "level": 2.0,
+    "importance": 0.122,
+    "examples": [
+     "- Knowledge of Containerization is preferred.",
+     "- Basic familiarity with Docker.",
+     "Experience with Docker is a plus."
+    ]
+   },
+   "spark": {
+    "skill_id": "spark",
+    "freq": 0.125,
+    "req_share": 0.0,
+    "level": 1.5,
+    "importance": 0.068,
+    "examples": [
+     "- Experience with Big Data is a plus.",
+     "- Knowledge of Apache Spark is preferred.",
+     "- Experience with Big Data is a plus."
+    ]
+   },
+   "aws": {
+    "skill_id": "aws",
+    "freq": 0.225,
+    "req_share": 0.111,
+    "level": 2.0,
+    "importance": 0.135,
+    "examples": [
+     "Experience with AWS is a plus.",
+     "- Experience with AWS is a plus.",
+     "- Familiarity with AWS would be an added advantage."
+    ]
+   }
+  }
+ },
+ "devops": {
+  "role_id": "devops",
+  "title": "DevOps / Cloud Engineer",
+  "n_jds": 40,
+  "skills": {
+   "linux": {
+    "skill_id": "linux",
+    "freq": 0.95,
+    "req_share": 0.974,
+    "level": 3.0,
+    "importance": 1.0,
+    "examples": [
+     "Strong hands-on experience with Linux.",
+     "Experience with Linux.",
+     "- Strong hands-on experience with Linux."
+    ]
+   },
+   "docker": {
+    "skill_id": "docker",
+    "freq": 0.9,
+    "req_share": 0.778,
+    "level": 2.5,
+    "importance": 0.853,
+    "examples": [
+     "Familiarity with Docker would be an added advantage.",
+     "Strong proficiency in Git and Dockerfile.",
+     "- Must have solid proficiency in Docker."
+    ]
+   },
+   "terraform": {
+    "skill_id": "terraform",
+    "freq": 0.65,
+    "req_share": 0.385,
+    "level": 2.0,
+    "importance": 0.48,
+    "examples": [
+     "Exposure to Infrastructure as Code is required.",
+     "- Experience with Cloudformation is a plus.",
+     "- Infrastructure as Code is good to have."
+    ]
+   },
+   "git": {
+    "skill_id": "git",
+    "freq": 0.825,
+    "req_share": 0.667,
+    "level": 2.0,
+    "importance": 0.733,
+    "examples": [
+     "Basic familiarity with Git.",
+     "Strong proficiency in Git and Dockerfile.",
+     "- Knowledge of Git is preferred."
+    ]
+   },
+   "python": {
+    "skill_id": "python",
+    "freq": 0.625,
+    "req_share": 0.44,
+    "level": 2.0,
+    "importance": 0.48,
+    "examples": [
+     "Basic familiarity with Python.",
+     "- Python is good to have.",
+     "- Exposure to Python3 is required."
+    ]
+   },
+   "azure": {
+    "skill_id": "azure",
+    "freq": 0.3,
+    "req_share": 0.333,
+    "level": 2.0,
+    "importance": 0.213,
+    "examples": [
+     "Familiarity with Microsoft Azure would be an added advantage.",
+     "Microsoft Azure is a must.",
+     "Microsoft Azure is good to have."
+    ]
+   },
+   "ci_cd": {
+    "skill_id": "ci_cd",
+    "freq": 0.625,
+    "req_share": 0.72,
+    "level": 2.5,
+    "importance": 0.573,
+    "examples": [
+     "- Hands-on experience with CI/CD and AWS.",
+     "- Jenkins is good to have.",
+     "- Should have used CI/CD in projects."
+    ]
+   },
+   "aws": {
+    "skill_id": "aws",
+    "freq": 0.6,
+    "req_share": 0.583,
+    "level": 2.0,
+    "importance": 0.507,
+    "examples": [
+     "- Hands-on experience with CI/CD and AWS.",
+     "- Working knowledge of AWS is required.",
+     "- Must have solid proficiency in Amazon Web Services."
+    ]
+   },
+   "kubernetes": {
+    "skill_id": "kubernetes",
+    "freq": 0.55,
+    "req_share": 0.591,
+    "level": 2.0,
+    "importance": 0.467,
+    "examples": [
+     "- Familiarity with Kubernetes would be an added advantage.",
+     "- Familiarity with AKS would be an added advantage.",
+     "- Should have used Kubernetes in projects."
+    ]
+   },
+   "agile": {
+    "skill_id": "agile",
+    "freq": 0.2,
+    "req_share": 0.125,
+    "level": 1.5,
+    "importance": 0.12,
+    "examples": [
+     "- Experience with Scrum is a plus.",
+     "- Familiarity with Agile would be an added advantage.",
+     "Basic familiarity with JIRA."
+    ]
+   },
+   "communication": {
+    "skill_id": "communication",
+    "freq": 0.3,
+    "req_share": 0.333,
+    "level": 2.0,
+    "importance": 0.213,
+    "examples": [
+     "- Knowledge of Technical Communication is preferred.",
+     "- Familiarity with Communication Skills would be an added advantage.",
+     "- Experience with Presentation Skills is a plus."
+    ]
+   },
+   "gcp": {
+    "skill_id": "gcp",
+    "freq": 0.25,
+    "req_share": 0.5,
+    "level": 1.5,
+    "importance": 0.2,
+    "examples": [
+     "- Google Cloud is good to have.",
+     "Experience with Google Cloud is a plus.",
+     "- Experience with Google Cloud."
+    ]
+   },
+   "microservices": {
+    "skill_id": "microservices",
+    "freq": 0.15,
+    "req_share": 0.333,
+    "level": 1.5,
+    "importance": 0.107,
+    "examples": [
+     "Familiarity with Rabbitmq would be an added advantage.",
+     "Exposure to Rabbitmq is required.",
+     "- Basic familiarity with Microservices."
+    ]
+   }
+  }
+ },
+ "embedded": {
+  "role_id": "embedded",
+  "title": "Embedded Systems Engineer",
+  "n_jds": 40,
+  "skills": {
+   "microcontrollers": {
+    "skill_id": "microcontrollers",
+    "freq": 0.775,
+    "req_share": 0.774,
+    "level": 2.5,
+    "importance": 0.873,
+    "examples": [
+     "- Expert-level knowledge of Microcontrollers is required.",
+     "- Strong proficiency in Communication Protocols and Arm Cortex.",
+     "Expert-level knowledge of Stm32 is required."
+    ]
+   },
+   "digital_electronics": {
+    "skill_id": "digital_electronics",
+    "freq": 0.5,
+    "req_share": 0.5,
+    "level": 2.0,
+    "importance": 0.476,
+    "examples": [
+     "- Basic familiarity with Digital Logic.",
+     "- Digital Electronics is a must.",
+     "Strong proficiency in Combinational And Sequential Circuits and Embedded C."
+    ]
+   },
+   "linux": {
+    "skill_id": "linux",
+    "freq": 0.475,
+    "req_share": 0.211,
+    "level": 2.0,
+    "importance": 0.365,
+    "examples": [
+     "- Strong hands-on experience with Linux.",
+     "- Knowledge of Linux is preferred.",
+     "- Strong proficiency in C Programming, Linux and Embedded C."
+    ]
+   },
+   "comm_protocols": {
+    "skill_id": "comm_protocols",
+    "freq": 0.8,
+    "req_share": 0.688,
+    "level": 2.5,
+    "importance": 0.857,
+    "examples": [
+     "- Communication Protocols is a must.",
+     "- Strong proficiency in Communication Protocols and Arm Cortex.",
+     "- Knowledge of Communication Protocols is preferred."
+    ]
+   },
+   "raspberry_pi": {
+    "skill_id": "raspberry_pi",
+    "freq": 0.175,
+    "req_share": 0.143,
+    "level": 1.5,
+    "importance": 0.127,
+    "examples": [
+     "- Familiarity with Embedded Linux would be an added advantage.",
+     "- Raspberry Pi is good to have.",
+     "Raspberry Pi is good to have."
+    ]
+   },
+   "rtos": {
+    "skill_id": "rtos",
+    "freq": 0.725,
+    "req_share": 0.483,
+    "level": 2.0,
+    "importance": 0.683,
+    "examples": [
+     "- Zephyr is good to have.",
+     "- Familiarity with Real Time Operating System would be an added advantage.",
+     "- Working knowledge of Free-RTOS is required."
+    ]
+   },
+   "embedded_c": {
+    "skill_id": "embedded_c",
+    "freq": 0.8,
+    "req_share": 0.969,
+    "level": 2.5,
+    "importance": 1.0,
+    "examples": [
+     "- Must have solid proficiency in Embedded C.",
+     "IoT Firmware Developer \u2014 Company D3 (synthetic), Ahmedabad.",
+     "- Strong proficiency in C Programming, Linux and Embedded C."
+    ]
+   },
+   "c": {
+    "skill_id": "c",
+    "freq": 0.775,
+    "req_share": 0.968,
+    "level": 3.0,
+    "importance": 0.968,
+    "examples": [
+     "- Must have solid proficiency in C.",
+     "- Strong hands-on experience with C.",
+     "Expert-level knowledge of Ansi C is required."
+    ]
+   },
+   "cpp": {
+    "skill_id": "cpp",
+    "freq": 0.4,
+    "req_share": 0.562,
+    "level": 2.0,
+    "importance": 0.397,
+    "examples": [
+     "- Knowledge of C++ is preferred.",
+     "- Knowledge of STL is preferred.",
+     "- Working knowledge of Modern C++ is required."
+    ]
+   },
+   "pcb": {
+    "skill_id": "pcb",
+    "freq": 0.325,
+    "req_share": 0.308,
+    "level": 1.5,
+    "importance": 0.27,
+    "examples": [
+     "- PCB Design is good to have.",
+     "Eagle is good to have.",
+     "- Exposure to PCB is required."
+    ]
+   },
+   "python": {
+    "skill_id": "python",
+    "freq": 0.35,
+    "req_share": 0.143,
+    "level": 1.5,
+    "importance": 0.254,
+    "examples": [
+     "- Knowledge of Python is preferred.",
+     "- Knowledge of Python is preferred.",
+     "Familiarity with Python3 would be an added advantage."
+    ]
+   },
+   "analog": {
+    "skill_id": "analog",
+    "freq": 0.125,
+    "req_share": 0.4,
+    "level": 2.5,
+    "importance": 0.111,
+    "examples": [
+     "- Must have solid proficiency in Op-amp.",
+     "- Hands-on experience with Analog Electronics and Git.",
+     "Experience with Analog Electronics is a plus."
+    ]
+   },
+   "iot": {
+    "skill_id": "iot",
+    "freq": 0.45,
+    "req_share": 0.611,
+    "level": 2.0,
+    "importance": 0.46,
+    "examples": [
+     "IoT Firmware Developer \u2014 Company D3 (synthetic), Ahmedabad.",
+     "- Familiarity with IoT would be an added advantage.",
+     "- Experience with Node-red is a plus."
+    ]
+   },
+   "git": {
+    "skill_id": "git",
+    "freq": 0.4,
+    "req_share": 0.375,
+    "level": 2.0,
+    "importance": 0.349,
+    "examples": [
+     "Experience with Git is a plus.",
+     "Experience with Git.",
+     "- Knowledge of Git is preferred."
+    ]
+   },
+   "problem_solving": {
+    "skill_id": "problem_solving",
+    "freq": 0.3,
+    "req_share": 0.583,
+    "level": 2.0,
+    "importance": 0.302,
+    "examples": [
+     "Familiarity with Debugging Skills would be an added advantage.",
+     "- Analytical Problem Solving is a must.",
+     "- Debugging Skills is a must."
+    ]
+   },
+   "circuit_sim": {
+    "skill_id": "circuit_sim",
+    "freq": 0.125,
+    "req_share": 0.4,
+    "level": 1.5,
+    "importance": 0.111,
+    "examples": [
+     "- Experience with Spice is a plus.",
+     "- Circuit Simulation is good to have.",
+     "Exposure to Circuit Simulation is required."
+    ]
+   }
+  }
+ },
+ "vlsi": {
+  "role_id": "vlsi",
+  "title": "VLSI Design & Verification Engineer",
+  "n_jds": 40,
+  "skills": {
+   "cmos": {
+    "skill_id": "cmos",
+    "freq": 0.65,
+    "req_share": 0.769,
+    "level": 2.0,
+    "importance": 0.582,
+    "examples": [
+     "Job Title: VLSI Trainee Engineer",
+     "- Knowledge of CMOS is preferred.",
+     "- CMOS is good to have."
+    ]
+   },
+   "digital_electronics": {
+    "skill_id": "digital_electronics",
+    "freq": 0.875,
+    "req_share": 0.914,
+    "level": 3.0,
+    "importance": 0.848,
+    "examples": [
+     "- Strong hands-on experience with Digital Electronics.",
+     "- Strong hands-on experience with Digital Electronics.",
+     "- Expert-level knowledge of Digital Logic is required."
+    ]
+   },
+   "communication": {
+    "skill_id": "communication",
+    "freq": 0.3,
+    "req_share": 0.25,
+    "level": 2.0,
+    "importance": 0.19,
+    "examples": [
+     "- Experience with Technical Communication.",
+     "- Experience with Technical Writing is a plus.",
+     "- Knowledge of Communication Skills is preferred."
+    ]
+   },
+   "verilog": {
+    "skill_id": "verilog",
+    "freq": 1.0,
+    "req_share": 0.975,
+    "level": 3.0,
+    "importance": 1.0,
+    "examples": [
+     "- Expert-level knowledge of Verilog is required.",
+     "- Should have used Verilog in projects.",
+     "- Expert-level knowledge of Verilog is required."
+    ]
+   },
+   "sta": {
+    "skill_id": "sta",
+    "freq": 0.6,
+    "req_share": 0.5,
+    "level": 2.0,
+    "importance": 0.456,
+    "examples": [
+     "- Knowledge of Static Timing Analysis is preferred.",
+     "- Static Timing Analysis is good to have.",
+     "- Familiarity with Static Timing Analysis would be an added advantage."
+    ]
+   },
+   "uvm": {
+    "skill_id": "uvm",
+    "freq": 0.75,
+    "req_share": 0.833,
+    "level": 2.0,
+    "importance": 0.696,
+    "examples": [
+     "- Functional Verification is good to have.",
+     "- Should have used Design Verification (UVM) in projects.",
+     "- Expert-level knowledge of UVM is required."
+    ]
+   },
+   "python": {
+    "skill_id": "python",
+    "freq": 0.325,
+    "req_share": 0.0,
+    "level": 2.0,
+    "importance": 0.165,
+    "examples": [
+     "- Python is good to have.",
+     "- Experience with Python is a plus.",
+     "- Familiarity with Python would be an added advantage."
+    ]
+   },
+   "analog": {
+    "skill_id": "analog",
+    "freq": 0.425,
+    "req_share": 0.294,
+    "level": 2.0,
+    "importance": 0.278,
+    "examples": [
+     "- Familiarity with Analog Electronics would be an added advantage.",
+     "- Familiarity with Analog Electronics would be an added advantage.",
+     "Experience with Analog Electronics is a plus."
+    ]
+   },
+   "problem_solving": {
+    "skill_id": "problem_solving",
+    "freq": 0.2,
+    "req_share": 0.25,
+    "level": 2.0,
+    "importance": 0.127,
+    "examples": [
+     "- Experience with Problem Solving is a plus.",
+     "Experience with Analytical Problem Solving is a plus.",
+     "- Basic familiarity with Analytical Skills."
+    ]
+   },
+   "linux": {
+    "skill_id": "linux",
+    "freq": 0.35,
+    "req_share": 0.429,
+    "level": 1.5,
+    "importance": 0.253,
+    "examples": [
+     "- Basic familiarity with Linux.",
+     "- Knowledge of Linux is preferred.",
+     "- Basic familiarity with Linux."
+    ]
+   },
+   "vhdl": {
+    "skill_id": "vhdl",
+    "freq": 0.25,
+    "req_share": 0.2,
+    "level": 2.0,
+    "importance": 0.152,
+    "examples": [
+     "- Familiarity with VHDL would be an added advantage.",
+     "VHDL is good to have.",
+     "VHDL is a must."
+    ]
+   },
+   "fpga": {
+    "skill_id": "fpga",
+    "freq": 0.45,
+    "req_share": 0.333,
+    "level": 2.0,
+    "importance": 0.304,
+    "examples": [
+     "- Expert-level knowledge of FPGA Design is required.",
+     "Familiarity with FPGA Design would be an added advantage.",
+     "Knowledge of FPGA Design is preferred."
+    ]
+   }
+  }
+ },
+ "mech_design": {
+  "role_id": "mech_design",
+  "title": "Mechanical Design Engineer",
+  "n_jds": 40,
+  "skills": {
+   "thermo": {
+    "skill_id": "thermo",
+    "freq": 0.35,
+    "req_share": 0.286,
+    "level": 1.5,
+    "importance": 0.391,
+    "examples": [
+     "Should have used Thermal Engineering in projects.",
+     "- Thermal Engineering is good to have.",
+     "Familiarity with Thermal Engineering would be an added advantage."
+    ]
+   },
+   "gdt": {
+    "skill_id": "gdt",
+    "freq": 0.475,
+    "req_share": 0.579,
+    "level": 2.0,
+    "importance": 0.652,
+    "examples": [
+     "Knowledge of GDT is preferred.",
+     "- Strong hands-on experience with GD&T.",
+     "Working knowledge of Tolerance Stack-Up is required."
+    ]
+   },
+   "materials": {
+    "skill_id": "materials",
+    "freq": 0.575,
+    "req_share": 0.261,
+    "level": 1.5,
+    "importance": 0.63,
+    "examples": [
+     "Experience with Material Science.",
+     "- Knowledge of Material Science is preferred.",
+     "Experience with Material Science is a plus."
+    ]
+   },
+   "manufacturing": {
+    "skill_id": "manufacturing",
+    "freq": 0.55,
+    "req_share": 0.318,
+    "level": 2.0,
+    "importance": 0.63,
+    "examples": [
+     "Knowledge of Manufacturing Processes is preferred.",
+     "- Experience with Manufacturing Processes is a plus.",
+     "Familiarity with Manufacturing Processes would be an added advantage."
+    ]
+   },
+   "catia": {
+    "skill_id": "catia",
+    "freq": 0.45,
+    "req_share": 0.5,
+    "level": 2.5,
+    "importance": 0.587,
+    "examples": [
+     "- Expert-level knowledge of CREO is required.",
+     "- Experience with Siemens Nx is a plus.",
+     "Expert-level knowledge of Catia is required."
+    ]
+   },
+   "fea": {
+    "skill_id": "fea",
+    "freq": 0.525,
+    "req_share": 0.524,
+    "level": 2.0,
+    "importance": 0.696,
+    "examples": [
+     "- Knowledge of FEA is preferred.",
+     "- Working knowledge of FEA is required.",
+     "- Knowledge of FEA is preferred."
+    ]
+   },
+   "som": {
+    "skill_id": "som",
+    "freq": 0.725,
+    "req_share": 0.586,
+    "level": 2.5,
+    "importance": 1.0,
+    "examples": [
+     "- Experience with Strength Of Materials is a plus.",
+     "- Strong hands-on experience with Mechanics Of Materials.",
+     "Familiarity with Mechanics Of Materials would be an added advantage."
+    ]
+   },
+   "problem_solving": {
+    "skill_id": "problem_solving",
+    "freq": 0.45,
+    "req_share": 0.333,
+    "level": 2.0,
+    "importance": 0.522,
+    "examples": [
+     "- Working knowledge of Analytical Problem Solving is required.",
+     "Familiarity with Analytical Thinking would be an added advantage.",
+     "Working knowledge of Analytical Problem Solving is required."
+    ]
+   },
+   "solidworks": {
+    "skill_id": "solidworks",
+    "freq": 0.425,
+    "req_share": 0.765,
+    "level": 2.5,
+    "importance": 0.652,
+    "examples": [
+     "- SolidWorks is a must.",
+     "Strong hands-on experience with SolidWorks.",
+     "- Familiarity with Solidworks would be an added advantage."
+    ]
+   },
+   "autocad": {
+    "skill_id": "autocad",
+    "freq": 0.6,
+    "req_share": 0.583,
+    "level": 2.0,
+    "importance": 0.826,
+    "examples": [
+     "- Exposure to AutoCAD is required.",
+     "Should have used AutoCAD in projects.",
+     "- Knowledge of AutoCAD is preferred."
+    ]
+   },
+   "cfd": {
+    "skill_id": "cfd",
+    "freq": 0.25,
+    "req_share": 0.1,
+    "level": 1.5,
+    "importance": 0.239,
+    "examples": [
+     "- Familiarity with Ansys Fluent would be an added advantage.",
+     "- Familiarity with Computational Fluid Dynamics would be an added advantage.",
+     "Exposure to CFD is required."
+    ]
+   },
+   "communication": {
+    "skill_id": "communication",
+    "freq": 0.35,
+    "req_share": 0.071,
+    "level": 2.0,
+    "importance": 0.326,
+    "examples": [
+     "Knowledge of Documentation is preferred.",
+     "Presentation Skills is good to have.",
+     "- Knowledge of Technical Communication is preferred."
+    ]
+   },
+   "excel": {
+    "skill_id": "excel",
+    "freq": 0.175,
+    "req_share": 0.143,
+    "level": 1.5,
+    "importance": 0.174,
+    "examples": [
+     "Familiarity with Excel would be an added advantage.",
+     "- MS-Excel is good to have.",
+     "Pivot Tables is good to have."
+    ]
+   }
+  }
+ },
+ "civil_structural": {
+  "role_id": "civil_structural",
+  "title": "Civil Structural / Site Engineer",
+  "n_jds": 40,
+  "skills": {
+   "som_civil": {
+    "skill_id": "som_civil",
+    "freq": 0.8,
+    "req_share": 0.906,
+    "level": 2.5,
+    "importance": 1.0,
+    "examples": [
+     "Job Title: Junior Structural Design Engineer",
+     "Junior Structural Design Engineer \u2014 Company B1 (synthetic), Noida.",
+     "Junior Structural Design Engineer \u2014 Company C2 (synthetic), Hyderabad."
+    ]
+   },
+   "autocad": {
+    "skill_id": "autocad",
+    "freq": 0.8,
+    "req_share": 0.875,
+    "level": 2.0,
+    "importance": 0.984,
+    "examples": [
+     "- Expert-level knowledge of AutoCAD is required.",
+     "Experience with AutoCAD 2D.",
+     "Experience with AutoCAD."
+    ]
+   },
+   "rcc": {
+    "skill_id": "rcc",
+    "freq": 0.8,
+    "req_share": 0.812,
+    "level": 2.5,
+    "importance": 0.951,
+    "examples": [
+     "- Hands-on experience with Structural Analysis and RCC.",
+     "Hands-on experience with RCC and STAAD.Pro.",
+     "- Expert-level knowledge of RCC is required."
+    ]
+   },
+   "surveying": {
+    "skill_id": "surveying",
+    "freq": 0.375,
+    "req_share": 0.4,
+    "level": 1.5,
+    "importance": 0.344,
+    "examples": [
+     "- Basic familiarity with Surveying.",
+     "- Working knowledge of Surveying is required.",
+     "- Experience with Surveying is a plus."
+    ]
+   },
+   "bim": {
+    "skill_id": "bim",
+    "freq": 0.25,
+    "req_share": 0.0,
+    "level": 1.5,
+    "importance": 0.164,
+    "examples": [
+     "- Familiarity with BIM would be an added advantage.",
+     "- Familiarity with BIM would be an added advantage.",
+     "BIM is good to have."
+    ]
+   },
+   "communication": {
+    "skill_id": "communication",
+    "freq": 0.375,
+    "req_share": 0.2,
+    "level": 1.5,
+    "importance": 0.295,
+    "examples": [
+     "Technical Communication is good to have.",
+     "Knowledge of Technical Writing is preferred.",
+     "- Basic familiarity with Documentation."
+    ]
+   },
+   "staad": {
+    "skill_id": "staad",
+    "freq": 0.575,
+    "req_share": 0.565,
+    "level": 2.0,
+    "importance": 0.59,
+    "examples": [
+     "Knowledge of Staad is preferred.",
+     "Hands-on experience with RCC and STAAD.Pro.",
+     "- Experience with STAAD.Pro."
+    ]
+   },
+   "etabs": {
+    "skill_id": "etabs",
+    "freq": 0.5,
+    "req_share": 0.55,
+    "level": 2.0,
+    "importance": 0.508,
+    "examples": [
+     "Familiarity with ETABS would be an added advantage.",
+     "Experience with Sap2000 is a plus.",
+     "- Hands-on experience with Construction Management and ETABS."
+    ]
+   },
+   "construction_mgmt": {
+    "skill_id": "construction_mgmt",
+    "freq": 0.425,
+    "req_share": 0.588,
+    "level": 2.0,
+    "importance": 0.443,
+    "examples": [
+     "Experience with Construction Project Management.",
+     "Experience with Ms Project is a plus.",
+     "- Hands-on experience with Construction Management and ETABS."
+    ]
+   },
+   "is_codes": {
+    "skill_id": "is_codes",
+    "freq": 0.675,
+    "req_share": 0.481,
+    "level": 2.0,
+    "importance": 0.656,
+    "examples": [
+     "- Expert-level knowledge of IS Codes is required.",
+     "- Experience with Indian Standard Codes.",
+     "- Knowledge of IS Codes is preferred."
+    ]
+   },
+   "geotech": {
+    "skill_id": "geotech",
+    "freq": 0.5,
+    "req_share": 0.35,
+    "level": 2.0,
+    "importance": 0.443,
+    "examples": [
+     "- Experience with Geotechnical Engineering is a plus.",
+     "- Experience with Foundation Engineering.",
+     "- Knowledge of Soil Mechanics is preferred."
+    ]
+   },
+   "estimation": {
+    "skill_id": "estimation",
+    "freq": 0.275,
+    "req_share": 0.636,
+    "level": 2.5,
+    "importance": 0.295,
+    "examples": [
+     "- Estimation & Costing is good to have.",
+     "- Hands-on experience with 2D Drafting and Bill Of Quantities.",
+     "Knowledge of Quantity Surveying is preferred."
+    ]
+   },
+   "excel": {
+    "skill_id": "excel",
+    "freq": 0.375,
+    "req_share": 0.333,
+    "level": 2.0,
+    "importance": 0.328,
+    "examples": [
+     "Expert-level knowledge of MS-Excel is required.",
+     "Hands-on experience with Excel, IS Codes and Estimation And Costing.",
+     "MS-Excel is good to have."
+    ]
+   }
+  }
+ }
+}

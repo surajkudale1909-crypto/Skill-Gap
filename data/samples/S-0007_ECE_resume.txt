@@ -1,0 +1,12 @@
+Student S-0007 (synthetic persona)
+Summary
+Final-year B.Tech Electronics & Communication Engineering student aiming for a Embedded Systems Engineer role. Comfortable presenting to C-level audiences. Able to react quickly under pressure.
+Education
+B.Tech in Electronics & Communication Engineering, Institute of Technology (synthetic), 2022-2026
+Technical Skills
+Linux, JS, IoT, Git, Communication Protocols, Digital Electronics, Op-amp, C, CMOS, Circuit Simulation, System Verilog, Raspberry Pi, Analytical Problem Solving, Embedded C, Signal Processing
+Projects
+Full-stack campus marketplace (React + Node + MongoDB) (2026) — github.com/stu0007/p-fullstack
+- Built using Ecmascript and Git.
+Certifications
+Communication Protocols Certification — Online learning platform (2025)

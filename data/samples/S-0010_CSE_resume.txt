@@ -1,0 +1,12 @@
+Student S-0010 (synthetic persona)
+Summary
+Final-year B.Tech Computer Science & Engineering student aiming for a Backend Software Engineer role. Able to react quickly under pressure. Comfortable presenting to C-level audiences.
+Education
+B.Tech in Computer Science & Engineering, Institute of Technology (synthetic), 2023-2027
+Technical Skills
+Embedded C, AWS, Data Structures & Algorithms, Mongodb, SQL, Power BI, Deep Learning, C Programming, Machine Learning, Digital Electronics, FastAPI, NumPy, Technical Communication, HTML, Python, REST API Design
+Projects
+Two-service app with message queue, compose and CI/CD (2025) — github.com/stu0010/p-microservices
+- Built using Microservices and REST API Design.
+Certifications
+Object-Oriented Programming Certification — Online learning platform (2025)

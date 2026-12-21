@@ -1,0 +1,279 @@
+{
+  "jd_extraction": {
+    "systems": {
+      "Naive baseline (original ranker style)": {
+        "precision": 0.938,
+        "recall": 0.973,
+        "f1": 0.955,
+        "required_vs_preferred_acc": 0.562,
+        "level_exact_acc": 0.574,
+        "level_within1_acc": 1.0
+      },
+      "Ontology + context rules": {
+        "precision": 1.0,
+        "recall": 0.968,
+        "f1": 0.984,
+        "required_vs_preferred_acc": 0.994,
+        "level_exact_acc": 0.943,
+        "level_within1_acc": 0.998
+      },
+      "Ontology + context rules + fuzzy (ours)": {
+        "precision": 1.0,
+        "recall": 0.972,
+        "f1": 0.986,
+        "required_vs_preferred_acc": 0.994,
+        "level_exact_acc": 0.943,
+        "level_within1_acc": 0.998
+      }
+    },
+    "examples": {
+      "false_positives": [
+        {
+          "jd": "backend_dev-037",
+          "skill": "sql",
+          "snippet": "- Familiarity with Postgre SQL would be an added advantage."
+        }
+      ],
+      "false_negatives": [
+        {
+          "jd": "backend_dev-003",
+          "skill": "dsa",
+          "snippet": "- Should have used Data-Structures in projects."
+        },
+        {
+          "jd": "backend_dev-008",
+          "skill": "dsa",
+          "snippet": "Should have used Data-Structures in projects."
+        },
+        {
+          "jd": "backend_dev-009",
+          "skill": "dsa",
+          "snippet": "- Strong hands-on experience with DS & Algo."
+        },
+        {
+          "jd": "backend_dev-018",
+          "skill": "dsa",
+          "snippet": "- Expert-level knowledge of DS & Algo is required."
+        },
+        {
+          "jd": "backend_dev-019",
+          "skill": "fastapi",
+          "snippet": "Should have used Fast API in projects."
+        },
+        {
+          "jd": "backend_dev-037",
+          "skill": "postgresql",
+          "snippet": "- Familiarity with Postgre SQL would be an added advantage."
+        }
+      ]
+    },
+    "n_jds": 320
+  },
+  "role_profiles": {
+    "per_role": {
+      "Backend Software Engineer": {
+        "spearman": 0.908,
+        "top10_overlap": 0.9,
+        "n_jds": 40
+      },
+      "Data Analyst": {
+        "spearman": 0.979,
+        "top10_overlap": 1.0,
+        "n_jds": 40
+      },
+      "Machine Learning Engineer": {
+        "spearman": 0.912,
+        "top10_overlap": 0.8,
+        "n_jds": 40
+      },
+      "DevOps / Cloud Engineer": {
+        "spearman": 0.976,
+        "top10_overlap": 1.0,
+        "n_jds": 40
+      },
+      "Embedded Systems Engineer": {
+        "spearman": 0.932,
+        "top10_overlap": 0.9,
+        "n_jds": 40
+      },
+      "VLSI Design & Verification Engineer": {
+        "spearman": 0.919,
+        "top10_overlap": 0.9,
+        "n_jds": 40
+      },
+      "Mechanical Design Engineer": {
+        "spearman": 0.935,
+        "top10_overlap": 0.9,
+        "n_jds": 40
+      },
+      "Civil Structural / Site Engineer": {
+        "spearman": 0.861,
+        "top10_overlap": 0.8,
+        "n_jds": 40
+      }
+    },
+    "mean_spearman": 0.928,
+    "mean_top10_overlap": 0.9
+  },
+  "students": {
+    "n_students": 240,
+    "skill_detection": {
+      "Baseline: mentioned anywhere in resume (naive matching)": {
+        "precision": 0.853,
+        "recall": 0.835,
+        "f1": 0.844
+      },
+      "Ours: mentioned anywhere in resume (context rules)": {
+        "precision": 0.885,
+        "recall": 0.83,
+        "f1": 0.857
+      },
+      "Ours: VERIFIED by evidence (resume+transcript+GitHub, claims excluded)": {
+        "precision": 0.892,
+        "recall": 0.773,
+        "f1": 0.828
+      }
+    },
+    "level_mae_on_demonstrated": 0.472,
+    "padded_claims": {
+      "total": 120,
+      "flagged_not_credited": 97,
+      "catch_rate": 0.808,
+      "baseline_catch_rate": 0.0
+    },
+    "hidden_skills": {
+      "total": 149,
+      "credited": 82,
+      "credit_rate": 0.55
+    },
+    "readiness_validity": {
+      "spearman_ours_vs_truth": 0.807,
+      "spearman_baseline_vs_truth": 0.682,
+      "mean_abs_error_ours": 9.7
+    },
+    "gap_ranking_ndcg@5": {
+      "ours": 0.853,
+      "baseline": 0.68
+    },
+    "recommendation_coverage_of_true_top5_gaps": 0.846,
+    "status_confusion (rows=truth, cols=predicted)": {
+      "Strong": {
+        "Strong": 599,
+        "Weak": 126,
+        "Unverified": 58,
+        "Missing": 13
+      },
+      "Weak": {
+        "Strong": 196,
+        "Weak": 1118,
+        "Unverified": 107,
+        "Missing": 31
+      },
+      "Unverified": {
+        "Strong": 0,
+        "Weak": 0,
+        "Unverified": 0,
+        "Missing": 0
+      },
+      "Missing": {
+        "Strong": 113,
+        "Weak": 105,
+        "Unverified": 100,
+        "Missing": 831
+      }
+    },
+    "failure_examples": {
+      "credited_but_not_truly_known": [
+        {
+          "student": "S-0001",
+          "skill": "comm_protocols",
+          "evidence": "UART + FIFO RTL with self-checking testbench and FPGA demo (2025) \u2014 github.com/stu0001/p-uart-rtl"
+        },
+        {
+          "student": "S-0002",
+          "skill": "cv",
+          "evidence": "Object detection demo on a custom dataset (PyTorch) (2025)"
+        },
+        {
+          "student": "S-0004",
+          "skill": "git",
+          "evidence": "CS301 Software Engineering \u2014 grade O"
+        },
+        {
+          "student": "S-0006",
+          "skill": "mlops",
+          "evidence": "Deploy an ML model as a Dockerised API with MLflow tracking (2025)"
+        },
+        {
+          "student": "S-0007",
+          "skill": "mongodb",
+          "evidence": "Full-stack campus marketplace (React + Node + MongoDB) (2025)"
+        }
+      ]
+    }
+  },
+  "skill_checks": {
+    "n_students": 240,
+    "bank_skills": 72,
+    "bank_items": 360,
+    "checks_taken": 281,
+    "checks_per_student": 1.17,
+    "pass_rate": 0.363,
+    "pass_rate_by_true_level": {
+      "0 (does not know)": {
+        "taken": 96,
+        "pass_rate": 0.104
+      },
+      "0.5\u20131.5 (basic)": {
+        "taken": 62,
+        "pass_rate": 0.194
+      },
+      "1.5\u20132.5 (working)": {
+        "taken": 81,
+        "pass_rate": 0.506
+      },
+      "\u2265 2.5 (independent+)": {
+        "taken": 42,
+        "pass_rate": 0.929
+      }
+    },
+    "hidden_skills_credited": {
+      "total": 149,
+      "before": 0.55,
+      "after": 0.913
+    },
+    "padded_claims_wrongly_credited": {
+      "total": 120,
+      "before": 0.192,
+      "after": 0.275
+    },
+    "padded_claims_earning_any_credit": {
+      "total": 120,
+      "before": 1.0,
+      "after": 0.308
+    },
+    "readiness_spearman_vs_truth": {
+      "before": 0.807,
+      "after": 0.834
+    },
+    "readiness_mae_vs_truth": {
+      "before": 9.7,
+      "after": 8.8
+    },
+    "mean_readiness_gain": 1.0,
+    "level_mae_passed_checks (vs true level capped at 2.5)": 0.52,
+    "gaming_length_guess": {
+      "longest": {
+        "skills_passed": 0,
+        "of": 72,
+        "which": []
+      },
+      "shortest": {
+        "skills_passed": 0,
+        "of": 72,
+        "which": []
+      }
+    },
+    "response_model": "P(correct) = 0.25 + 0.75 / (1 + exp(-2 (true_level - difficulty + 0.3))) \u2014 assumption"
+  }
+}

@@ -1,0 +1,4835 @@
+{
+ "version": 1,
+ "notes": "Skill-check question bank. 5 items per skill: difficulty 1 (basic), 2 (working), 3 (applied). Options are shuffled again at every attempt. Edit or extend freely; each skill id must exist in ontology.json.",
+ "pass_score": 0.6,
+ "skills": {
+  "python": [
+   {
+    "id": "python-1",
+    "difficulty": 1,
+    "question": "What does this print?",
+    "options": [
+     "[4, 1, 2, 3]",
+     "[1, 2, 3, [4]]",
+     "[1, 2, 3, 4]",
+     "None"
+    ],
+    "answer": 2,
+    "why": "append mutates the list in place and adds the element at the end.",
+    "code": "a = [1, 2, 3]\na.append(4)\nprint(a)"
+   },
+   {
+    "id": "python-2",
+    "difficulty": 1,
+    "question": "Which of these Python types is immutable?",
+    "options": [
+     "list",
+     "dict",
+     "set",
+     "tuple"
+    ],
+    "answer": 3,
+    "why": "Tuples cannot be changed after creation; lists, dicts and sets can."
+   },
+   {
+    "id": "python-3",
+    "difficulty": 2,
+    "question": "What does this print?",
+    "options": [
+     "[1] then [1]",
+     "[1] then [1, 1]",
+     "[1, 1] then [1, 1]",
+     "[] then [1]"
+    ],
+    "answer": 1,
+    "why": "Default arguments are evaluated once, so the same list is reused across calls.",
+    "code": "def f(x=[]):\n    x.append(1)\n    return x\nprint(f())\nprint(f())"
+   },
+   {
+    "id": "python-4",
+    "difficulty": 2,
+    "question": "What is the output of {k: v for k, v in zip('ab', [1, 2])}?",
+    "options": [
+     "{('a', 'b'): (1, 2)}",
+     "{'ab': [1, 2]}",
+     "{'a': 1, 'b': 2}",
+     "[('a', 1), ('b', 2)]"
+    ],
+    "answer": 2,
+    "why": "zip pairs the characters with the values and the dict comprehension builds a mapping."
+   },
+   {
+    "id": "python-5",
+    "difficulty": 3,
+    "question": "A function body uses `yield` instead of `return`. Calling the function…",
+    "options": [
+     "raises TypeError unless called inside a for loop",
+     "returns a generator; the body runs as you iterate",
+     "runs the body and returns a list of the values",
+     "runs in a background thread and returns a future"
+    ],
+    "answer": 1,
+    "why": "Generator functions are lazy: nothing in the body runs until the first next()."
+   }
+  ],
+  "java": [
+   {
+    "id": "java-1",
+    "difficulty": 1,
+    "question": "Which keyword stops a class from being subclassed?",
+    "options": [
+     "abstract",
+     "private",
+     "final",
+     "static"
+    ],
+    "answer": 2,
+    "why": "A final class cannot be extended."
+   },
+   {
+    "id": "java-2",
+    "difficulty": 1,
+    "question": "What is the default value of an int field in a new Java object?",
+    "options": [
+     "null",
+     "random",
+     "-1",
+     "0"
+    ],
+    "answer": 3,
+    "why": "Instance fields of primitive numeric types default to 0."
+   },
+   {
+    "id": "java-3",
+    "difficulty": 2,
+    "question": "For two String objects, what does `s1 == s2` compare?",
+    "options": [
+     "whether their hash codes are the same",
+     "whether both refer to the same object",
+     "whether their lengths are the same",
+     "whether their characters are all equal"
+    ],
+    "answer": 1,
+    "why": "== compares references; use equals() for content."
+   },
+   {
+    "id": "java-4",
+    "difficulty": 2,
+    "question": "Which collection keeps its keys in sorted order?",
+    "options": [
+     "HashMap",
+     "LinkedHashMap",
+     "TreeMap",
+     "Hashtable"
+    ],
+    "answer": 2,
+    "why": "TreeMap is a red-black tree ordered by key; LinkedHashMap keeps insertion order."
+   },
+   {
+    "id": "java-5",
+    "difficulty": 3,
+    "question": "Overriding equals() without overriding hashCode() mainly breaks…",
+    "options": [
+     "sorting with Collections.sort",
+     "serialisation of the object",
+     "string concatenation in loops",
+     "lookups in HashMap and HashSet"
+    ],
+    "answer": 3,
+    "why": "Equal objects must have equal hash codes or hash-based collections misbehave."
+   }
+  ],
+  "c": [
+   {
+    "id": "c-1",
+    "difficulty": 1,
+    "question": "What does `printf(\"%d\", 7 / 2);` print?",
+    "options": [
+     "3.0",
+     "3",
+     "3.5",
+     "4"
+    ],
+    "answer": 1,
+    "why": "Integer division truncates toward zero."
+   },
+   {
+    "id": "c-2",
+    "difficulty": 1,
+    "question": "Which operator gives the address of a variable?",
+    "options": [
+     "%",
+     "*",
+     "->",
+     "&"
+    ],
+    "answer": 3,
+    "why": "& takes the address; * dereferences a pointer."
+   },
+   {
+    "id": "c-3",
+    "difficulty": 2,
+    "question": "What is printed?",
+    "options": [
+     "0",
+     "an address",
+     "20",
+     "10"
+    ],
+    "answer": 2,
+    "why": "p points to x, so writing through *p changes x.",
+    "code": "int x = 10;\nint *p = &x;\n*p = 20;\nprintf(\"%d\", x);"
+   },
+   {
+    "id": "c-4",
+    "difficulty": 2,
+    "question": "Memory obtained with malloc() is released with…",
+    "options": [
+     "delete",
+     "release()",
+     "free()",
+     "dealloc()"
+    ],
+    "answer": 2,
+    "why": "C has no garbage collector; free() returns heap memory."
+   },
+   {
+    "id": "c-5",
+    "difficulty": 3,
+    "question": "Inside a function that takes `int arr[]`, what is sizeof(arr) / sizeof(arr[0])?",
+    "options": [
+     "the number of elements the caller passed",
+     "a compile error, sizeof is not allowed here",
+     "zero, because the array size is unknown",
+     "pointer size ÷ int size, because arr decayed"
+    ],
+    "answer": 3,
+    "why": "Array parameters decay to pointers, so sizeof gives the pointer size, not the array size."
+   }
+  ],
+  "cpp": [
+   {
+    "id": "cpp-1",
+    "difficulty": 1,
+    "question": "Two functions with the same name but different parameters is called…",
+    "options": [
+     "overloading",
+     "overriding",
+     "templating",
+     "shadowing"
+    ],
+    "answer": 0,
+    "why": "Overloading is resolved at compile time by parameter types."
+   },
+   {
+    "id": "cpp-2",
+    "difficulty": 1,
+    "question": "std::vector stores its elements…",
+    "options": [
+     "contiguously in memory",
+     "in separate heap blocks",
+     "as a doubly linked list",
+     "in a balanced binary tree"
+    ],
+    "answer": 0,
+    "why": "vector is a dynamic contiguous array."
+   },
+   {
+    "id": "cpp-3",
+    "difficulty": 2,
+    "question": "Why give a polymorphic base class a virtual destructor?",
+    "options": [
+     "so the compiler generates a copy constructor",
+     "so delete via a base pointer runs the derived destructor",
+     "so the class becomes abstract and can never be instantiated",
+     "so virtual calls in the constructor are faster"
+    ],
+    "answer": 1,
+    "why": "Without it, delete through a base pointer is undefined behaviour."
+   },
+   {
+    "id": "cpp-4",
+    "difficulty": 2,
+    "question": "std::unique_ptr differs from std::shared_ptr because it…",
+    "options": [
+     "is released by the garbage collector",
+     "can be moved but not copied",
+     "can only point to stack objects",
+     "counts references to the object"
+    ],
+    "answer": 1,
+    "why": "unique_ptr has single ownership; shared_ptr reference-counts."
+   },
+   {
+    "id": "cpp-5",
+    "difficulty": 3,
+    "question": "RAII means…",
+    "options": [
+     "runtime type information is attached to every object",
+     "all memory is reserved once at program start and never released",
+     "raw pointers are used everywhere to avoid overhead",
+     "resources are tied to object lifetime and freed in destructors"
+    ],
+    "answer": 3,
+    "why": "Cleanup becomes automatic and exception-safe."
+   }
+  ],
+  "javascript": [
+   {
+    "id": "javascript-1",
+    "difficulty": 1,
+    "question": "What does `typeof null` return?",
+    "options": [
+     "\"object\"",
+     "\"undefined\"",
+     "\"null\"",
+     "\"boolean\""
+    ],
+    "answer": 0,
+    "why": "A long-standing quirk of the language."
+   },
+   {
+    "id": "javascript-2",
+    "difficulty": 1,
+    "question": "Which declaration is block-scoped and cannot be reassigned?",
+    "options": [
+     "var",
+     "const",
+     "static",
+     "let"
+    ],
+    "answer": 1,
+    "why": "const is block-scoped and not reassignable; let is reassignable."
+   },
+   {
+    "id": "javascript-3",
+    "difficulty": 2,
+    "question": "What is logged?",
+    "options": [
+     "3, 1, 2",
+     "1, 2, 3",
+     "2, 1, 3",
+     "1, 3, 2"
+    ],
+    "answer": 3,
+    "why": "setTimeout callbacks run after the current call stack finishes, even with 0 ms.",
+    "code": "console.log(1);\nsetTimeout(() => console.log(2), 0);\nconsole.log(3);"
+   },
+   {
+    "id": "javascript-4",
+    "difficulty": 2,
+    "question": "`[1, 2, 3].map(x => x * 2)` returns…",
+    "options": [
+     "[1, 2, 3]",
+     "[2, 4, 6]",
+     "undefined",
+     "12"
+    ],
+    "answer": 1,
+    "why": "map builds a new array from the callback results."
+   },
+   {
+    "id": "javascript-5",
+    "difficulty": 3,
+    "question": "What does `await` do inside an async function?",
+    "options": [
+     "starts the promise in a new operating-system thread",
+     "suspends that function until the promise settles",
+     "blocks the whole thread until the promise settles",
+     "converts the promise into a synchronous return value"
+    ],
+    "answer": 1,
+    "why": "The event loop keeps running while the async function waits."
+   }
+  ],
+  "oop": [
+   {
+    "id": "oop-1",
+    "difficulty": 1,
+    "question": "Hiding an object's internal state behind methods is…",
+    "options": [
+     "aggregation",
+     "inheritance",
+     "polymorphism",
+     "encapsulation"
+    ],
+    "answer": 3,
+    "why": "Encapsulation restricts direct access to internal data."
+   },
+   {
+    "id": "oop-2",
+    "difficulty": 1,
+    "question": "A subclass replacing a parent's method with its own version is…",
+    "options": [
+     "overriding",
+     "overloading",
+     "casting",
+     "shadowing"
+    ],
+    "answer": 0,
+    "why": "Overriding replaces inherited behaviour at runtime."
+   },
+   {
+    "id": "oop-3",
+    "difficulty": 2,
+    "question": "The same method call giving type-specific behaviour on different objects is…",
+    "options": [
+     "polymorphism",
+     "encapsulation",
+     "composition",
+     "abstraction"
+    ],
+    "answer": 0,
+    "why": "Runtime polymorphism dispatches on the object's actual type."
+   },
+   {
+    "id": "oop-4",
+    "difficulty": 2,
+    "question": "'Favour composition over inheritance' mainly helps to…",
+    "options": [
+     "remove the need to declare any interfaces at all",
+     "make method calls run faster",
+     "let classes share private fields",
+     "reduce tight coupling between classes"
+    ],
+    "answer": 3,
+    "why": "Composition lets you swap behaviour without deep, fragile hierarchies."
+   },
+   {
+    "id": "oop-5",
+    "difficulty": 3,
+    "question": "Which SOLID principle says a class should have one reason to change?",
+    "options": [
+     "Open/Closed",
+     "Single Responsibility",
+     "Liskov Substitution",
+     "Interface Segregation Principle"
+    ],
+    "answer": 1,
+    "why": "Single Responsibility keeps classes focused."
+   }
+  ],
+  "dsa": [
+   {
+    "id": "dsa-1",
+    "difficulty": 1,
+    "question": "Average lookup time in a hash table is…",
+    "options": [
+     "O(n log n)",
+     "O(log n)",
+     "O(n)",
+     "O(1)"
+    ],
+    "answer": 3,
+    "why": "Hashing gives constant expected time; collisions degrade the worst case."
+   },
+   {
+    "id": "dsa-2",
+    "difficulty": 1,
+    "question": "Which structure is Last-In-First-Out?",
+    "options": [
+     "stack",
+     "heap",
+     "queue",
+     "deque"
+    ],
+    "answer": 0,
+    "why": "A stack pops the most recently pushed element."
+   },
+   {
+    "id": "dsa-3",
+    "difficulty": 2,
+    "question": "Binary search requires the input to be…",
+    "options": [
+     "hashed",
+     "unique",
+     "sorted",
+     "linked"
+    ],
+    "answer": 2,
+    "why": "It halves the search space by comparing with the middle of sorted data."
+   },
+   {
+    "id": "dsa-4",
+    "difficulty": 2,
+    "question": "Which finds shortest paths with non-negative edge weights?",
+    "options": [
+     "Kruskal's algorithm",
+     "topological sort",
+     "Dijkstra's algorithm",
+     "depth-first search"
+    ],
+    "answer": 2,
+    "why": "Kruskal builds a minimum spanning tree; DFS ignores weights."
+   },
+   {
+    "id": "dsa-5",
+    "difficulty": 3,
+    "question": "Worst-case time of quicksort with consistently bad pivots is…",
+    "options": [
+     "O(n log n)",
+     "O(n)",
+     "O(n²)",
+     "O(2ⁿ)"
+    ],
+    "answer": 2,
+    "why": "Always picking the smallest or largest element gives unbalanced partitions."
+   }
+  ],
+  "git": [
+   {
+    "id": "git-1",
+    "difficulty": 1,
+    "question": "Which command stages changes for the next commit?",
+    "options": [
+     "git commit",
+     "git stash",
+     "git add",
+     "git push"
+    ],
+    "answer": 2,
+    "why": "git add moves changes into the index (staging area)."
+   },
+   {
+    "id": "git-2",
+    "difficulty": 1,
+    "question": "`git clone <url>`…",
+    "options": [
+     "copies a remote repository to your machine",
+     "uploads your local commits to the remote",
+     "creates an empty repository in this folder",
+     "links this folder to an existing remote"
+    ],
+    "answer": 0,
+    "why": "Clone downloads the full history and sets up the remote."
+   },
+   {
+    "id": "git-3",
+    "difficulty": 2,
+    "question": "What does `git pull` do by default?",
+    "options": [
+     "pushes your commits, then fetches new ones",
+     "fetches only, leaving your branch unchanged",
+     "resets your local branch to match the remote branch exactly",
+     "fetches, then merges the remote branch into yours"
+    ],
+    "answer": 3,
+    "why": "pull = fetch + merge (or rebase if configured)."
+   },
+   {
+    "id": "git-4",
+    "difficulty": 2,
+    "question": "Undo your last unpushed commit but keep its changes:",
+    "options": [
+     "git reset --soft HEAD~1",
+     "git revert --hard HEAD~1",
+     "git clean -fd HEAD~1",
+     "git checkout -- HEAD~1"
+    ],
+    "answer": 0,
+    "why": "A soft reset moves HEAD back and keeps the changes staged."
+   },
+   {
+    "id": "git-5",
+    "difficulty": 3,
+    "question": "Why avoid rebasing a branch others have already pulled?",
+    "options": [
+     "it rewrites commits, so their copies diverge",
+     "it cannot resolve any merge conflicts",
+     "it only works on the main branch",
+     "it deletes the original branch from the remote server"
+    ],
+    "answer": 0,
+    "why": "Rewritten commits get new hashes, forcing collaborators to reconcile."
+   }
+  ],
+  "linux": [
+   {
+    "id": "linux-1",
+    "difficulty": 1,
+    "question": "Which command lists files including hidden ones?",
+    "options": [
+     "ls -a",
+     "ls -r",
+     "ls -h",
+     "ls -s"
+    ],
+    "answer": 0,
+    "why": "Hidden files start with a dot; -a shows them."
+   },
+   {
+    "id": "linux-2",
+    "difficulty": 1,
+    "question": "`chmod 755 run.sh` gives the owner…",
+    "options": [
+     "execute only",
+     "read and write only",
+     "read, write and execute",
+     "read and execute only"
+    ],
+    "answer": 2,
+    "why": "7 = 4 (read) + 2 (write) + 1 (execute)."
+   },
+   {
+    "id": "linux-3",
+    "difficulty": 2,
+    "question": "What does `grep -r \"TODO\" .` do?",
+    "options": [
+     "removes TODO lines from files here",
+     "counts the lines in a file named TODO",
+     "searches files under this folder for TODO",
+     "renames every file called TODO here"
+    ],
+    "answer": 2,
+    "why": "-r searches recursively."
+   },
+   {
+    "id": "linux-4",
+    "difficulty": 2,
+    "question": "Which command shows running processes and their CPU/memory use live?",
+    "options": [
+     "df",
+     "du",
+     "top",
+     "lsblk"
+    ],
+    "answer": 2,
+    "why": "top (or htop) updates continuously; df and du show disk usage."
+   },
+   {
+    "id": "linux-5",
+    "difficulty": 3,
+    "question": "In `cmd > out.txt 2>&1`, what does `2>&1` do?",
+    "options": [
+     "sends stderr to wherever stdout goes",
+     "appends output instead of overwriting",
+     "sends stdout to wherever stderr goes",
+     "runs the command twice in sequence"
+    ],
+    "answer": 0,
+    "why": "File descriptor 2 (stderr) is redirected to where 1 (stdout) points."
+   }
+  ],
+  "testing": [
+   {
+    "id": "testing-1",
+    "difficulty": 1,
+    "question": "A test that checks one function in isolation is a…",
+    "options": [
+     "load test",
+     "system test",
+     "smoke test",
+     "unit test"
+    ],
+    "answer": 3,
+    "why": "Unit tests target the smallest testable pieces."
+   },
+   {
+    "id": "testing-2",
+    "difficulty": 1,
+    "question": "A regression test exists to…",
+    "options": [
+     "confirm old behaviour still works after a change",
+     "measure response time under heavy user load",
+     "verify the code style follows team conventions",
+     "check that the UI matches the design mock-up"
+    ],
+    "answer": 0,
+    "why": "Regressions are bugs reintroduced by new changes."
+   },
+   {
+    "id": "testing-3",
+    "difficulty": 2,
+    "question": "Replacing a database call with a fake object in a test is…",
+    "options": [
+     "fuzzing",
+     "mocking",
+     "linting",
+     "profiling"
+    ],
+    "answer": 1,
+    "why": "Mocks and stubs isolate the unit under test."
+   },
+   {
+    "id": "testing-4",
+    "difficulty": 2,
+    "question": "Boundary tests for an input valid from 1 to 100 use…",
+    "options": [
+     "0, 1, 100 and 101",
+     "50, 51, 52 and 53",
+     "1, 25, 50 and 75",
+     "-100, 0, 200 and 1000"
+    ],
+    "answer": 0,
+    "why": "Bugs cluster at the edges of valid ranges."
+   },
+   {
+    "id": "testing-5",
+    "difficulty": 3,
+    "question": "100% line coverage guarantees that…",
+    "options": [
+     "every line ran at least once in the tests",
+     "every branch combination was tested",
+     "the code contains no remaining bugs",
+     "every requirement has a matching test"
+    ],
+    "answer": 0,
+    "why": "Coverage measures execution, not correctness."
+   }
+  ],
+  "system_design": [
+   {
+    "id": "system_design-1",
+    "difficulty": 1,
+    "question": "A load balancer's main job is to…",
+    "options": [
+     "encrypt data stored in the database",
+     "compress responses before sending them",
+     "store user sessions permanently on disk",
+     "spread requests across several servers"
+    ],
+    "answer": 3,
+    "why": "It improves availability and throughput."
+   },
+   {
+    "id": "system_design-2",
+    "difficulty": 1,
+    "question": "Adding more machines to handle load is…",
+    "options": [
+     "vertical scaling",
+     "replication",
+     "caching",
+     "horizontal scaling"
+    ],
+    "answer": 3,
+    "why": "Vertical scaling means a bigger machine."
+   },
+   {
+    "id": "system_design-3",
+    "difficulty": 2,
+    "question": "Putting Redis in front of a database mainly reduces…",
+    "options": [
+     "the total cost of storage",
+     "read latency and database load",
+     "the need for database backups",
+     "the risk of inconsistent writes"
+    ],
+    "answer": 1,
+    "why": "Frequently read data is served from memory."
+   },
+   {
+    "id": "system_design-4",
+    "difficulty": 2,
+    "question": "Splitting one large table across databases by user id is…",
+    "options": [
+     "indexing",
+     "normalisation",
+     "replication",
+     "sharding"
+    ],
+    "answer": 3,
+    "why": "Replication copies data; sharding partitions it."
+   },
+   {
+    "id": "system_design-5",
+    "difficulty": 3,
+    "question": "During a network partition, CAP says a distributed store must choose between…",
+    "options": [
+     "latency and throughput",
+     "durability and cost",
+     "security and speed",
+     "consistency and availability"
+    ],
+    "answer": 3,
+    "why": "You cannot be both fully consistent and fully available during a partition."
+   }
+  ],
+  "rest_api": [
+   {
+    "id": "rest_api-1",
+    "difficulty": 1,
+    "question": "Which HTTP method conventionally creates a resource?",
+    "options": [
+     "HEAD",
+     "TRACE",
+     "GET",
+     "POST"
+    ],
+    "answer": 3,
+    "why": "GET reads, POST creates, PUT/PATCH update, DELETE removes."
+   },
+   {
+    "id": "rest_api-2",
+    "difficulty": 1,
+    "question": "Status code 404 means…",
+    "options": [
+     "unauthorised",
+     "server error",
+     "redirect",
+     "not found"
+    ],
+    "answer": 3,
+    "why": "4xx are client errors; 404 is Not Found."
+   },
+   {
+    "id": "rest_api-3",
+    "difficulty": 2,
+    "question": "Which methods should be idempotent?",
+    "options": [
+     "GET, PUT and DELETE",
+     "GET and POST only",
+     "POST and DELETE only",
+     "POST, PUT and PATCH"
+    ],
+    "answer": 0,
+    "why": "Repeating an idempotent call has the same effect as calling it once."
+   },
+   {
+    "id": "rest_api-4",
+    "difficulty": 2,
+    "question": "A logged-in user requests something they may not access. Best status:",
+    "options": [
+     "403 Forbidden",
+     "401 Unauthorized",
+     "404 Not Found",
+     "400 Bad Request"
+    ],
+    "answer": 0,
+    "why": "401 means not authenticated; 403 means authenticated but not allowed."
+   },
+   {
+    "id": "rest_api-5",
+    "difficulty": 3,
+    "question": "Why paginate `GET /orders`?",
+    "options": [
+     "because REST does not allow returning arrays",
+     "so that responses can never be cached",
+     "to keep responses small and fast as data grows",
+     "so that only admins can see all the orders"
+    ],
+    "answer": 2,
+    "why": "Unbounded lists hurt latency, memory and clients."
+   }
+  ],
+  "spring_boot": [
+   {
+    "id": "spring_boot-1",
+    "difficulty": 1,
+    "question": "Which annotation marks a class as a REST controller?",
+    "options": [
+     "@RestController",
+     "@Repository",
+     "@Entity",
+     "@Component"
+    ],
+    "answer": 0,
+    "why": "@RestController combines @Controller and @ResponseBody."
+   },
+   {
+    "id": "spring_boot-2",
+    "difficulty": 1,
+    "question": "Spring Boot's main convenience is…",
+    "options": [
+     "a front-end framework for building UIs",
+     "auto-configuration and embedded servers",
+     "a new JVM language that replaces Java",
+     "a built-in database engine for apps"
+    ],
+    "answer": 1,
+    "why": "Starters and auto-configuration remove boilerplate."
+   },
+   {
+    "id": "spring_boot-3",
+    "difficulty": 2,
+    "question": "Dependency injection in Spring means…",
+    "options": [
+     "the required dependency jars are downloaded from Maven at runtime",
+     "all dependencies are stored as static fields",
+     "the container creates and supplies a class's dependencies",
+     "each class creates its own dependencies with new"
+    ],
+    "answer": 2,
+    "why": "Constructor injection is the recommended style."
+   },
+   {
+    "id": "spring_boot-4",
+    "difficulty": 2,
+    "question": "Which interface gives CRUD methods for a JPA entity without implementation code?",
+    "options": [
+     "EntityManagerFactory",
+     "JpaRepository",
+     "Serializable",
+     "CrudService"
+    ],
+    "answer": 1,
+    "why": "Spring Data generates the implementation."
+   },
+   {
+    "id": "spring_boot-5",
+    "difficulty": 3,
+    "question": "Where should a database URL and password go?",
+    "options": [
+     "comments at the top of the pom.xml",
+     "hard-coded constants inside the controller class",
+     "annotations on the @Entity classes",
+     "externalised config or environment variables"
+    ],
+    "answer": 3,
+    "why": "Externalised config lets one build run everywhere and keeps secrets out of code."
+   }
+  ],
+  "nodejs": [
+   {
+    "id": "nodejs-1",
+    "difficulty": 1,
+    "question": "Node.js runs JavaScript…",
+    "options": [
+     "inside a separate Python process",
+     "outside the browser, on the V8 engine",
+     "by compiling it to Java bytecode",
+     "only inside the browser's page"
+    ],
+    "answer": 1,
+    "why": "Node embeds V8 with an event loop and system APIs."
+   },
+   {
+    "id": "nodejs-2",
+    "difficulty": 1,
+    "question": "Which file lists a Node project's dependencies?",
+    "options": [
+     "requirements.txt",
+     "package.json",
+     "build.gradle",
+     "pom.xml"
+    ],
+    "answer": 1,
+    "why": "npm reads dependencies and scripts from package.json."
+   },
+   {
+    "id": "nodejs-3",
+    "difficulty": 2,
+    "question": "Why is CPU-heavy work in a request handler a problem in Node?",
+    "options": [
+     "it blocks the event loop for every request",
+     "Node cannot do floating-point arithmetic on large numbers",
+     "it disables async/await for that file",
+     "it automatically leaks memory over time"
+    ],
+    "answer": 0,
+    "why": "Move heavy work to worker threads or another service."
+   },
+   {
+    "id": "nodejs-4",
+    "difficulty": 2,
+    "question": "Express middleware is…",
+    "options": [
+     "a template engine for rendering HTML",
+     "a function run between request and response",
+     "a test runner for Express route handlers",
+     "a driver that connects Express routes to SQL databases"
+    ],
+    "answer": 1,
+    "why": "Middleware handles logging, auth, parsing and similar concerns."
+   },
+   {
+    "id": "nodejs-5",
+    "difficulty": 3,
+    "question": "`npm ci` differs from `npm install` because it…",
+    "options": [
+     "skips devDependencies in every environment",
+     "installs exactly the lockfile and fails on mismatch",
+     "works only when the machine is offline",
+     "upgrades every package in the project to its latest version"
+    ],
+    "answer": 1,
+    "why": "It gives reproducible installs for CI."
+   }
+  ],
+  "django": [
+   {
+    "id": "django-1",
+    "difficulty": 1,
+    "question": "Django follows which pattern?",
+    "options": [
+     "Flux",
+     "Model–View–Presenter",
+     "Model–View–Template",
+     "Model–View–ViewModel"
+    ],
+    "answer": 2,
+    "why": "Django calls its controller layer 'views' and uses templates for HTML."
+   },
+   {
+    "id": "django-2",
+    "difficulty": 1,
+    "question": "Which command applies database migrations?",
+    "options": [
+     "python manage.py startapp",
+     "python manage.py collectstatic",
+     "python manage.py migrate",
+     "python manage.py runserver"
+    ],
+    "answer": 2,
+    "why": "makemigrations creates them; migrate applies them."
+   },
+   {
+    "id": "django-3",
+    "difficulty": 2,
+    "question": "Django's ORM lets you…",
+    "options": [
+     "write CSS rules as Python classes",
+     "query the database with Python objects",
+     "avoid writing any database migrations",
+     "skip defining models for your tables"
+    ],
+    "answer": 1,
+    "why": "Models map to tables and QuerySets build SQL."
+   },
+   {
+    "id": "django-4",
+    "difficulty": 2,
+    "question": "The N+1 query problem in Django is usually fixed with…",
+    "options": [
+     "caching all templates",
+     "raw SQL in every view",
+     "an index on every column",
+     "select_related / prefetch_related"
+    ],
+    "answer": 3,
+    "why": "They fetch related objects in one or two queries."
+   },
+   {
+    "id": "django-5",
+    "difficulty": 3,
+    "question": "Why must DEBUG be False in production?",
+    "options": [
+     "debug mode blocks requests from mobile users",
+     "debug mode makes templates stop rendering",
+     "debug pages expose settings and stack traces",
+     "debug mode turns off database migrations"
+    ],
+    "answer": 2,
+    "why": "Debug error pages expose sensitive configuration."
+   }
+  ],
+  "microservices": [
+   {
+    "id": "microservices-1",
+    "difficulty": 1,
+    "question": "A microservice architecture splits an application into…",
+    "options": [
+     "small, independently deployable services",
+     "one large unit deployed on many servers",
+     "separate front-end components only",
+     "one database table per developer"
+    ],
+    "answer": 0,
+    "why": "Each service owns a business capability."
+   },
+   {
+    "id": "microservices-2",
+    "difficulty": 1,
+    "question": "An API gateway…",
+    "options": [
+     "stores the data of every service centrally",
+     "replaces each service's own database",
+     "is a single entry point that routes to services",
+     "compiles all services into one binary"
+    ],
+    "answer": 2,
+    "why": "It also handles auth, rate limiting and aggregation."
+   },
+   {
+    "id": "microservices-3",
+    "difficulty": 2,
+    "question": "Why should each microservice own its own database?",
+    "options": [
+     "separate databases are always cheaper to run and maintain",
+     "SQL databases cannot handle many clients",
+     "it makes joins across services much easier",
+     "a shared schema tightly couples the services"
+    ],
+    "answer": 3,
+    "why": "Shared databases make independent deployment hard."
+   },
+   {
+    "id": "microservices-4",
+    "difficulty": 2,
+    "question": "A circuit breaker…",
+    "options": [
+     "spreads incoming requests evenly across all instances",
+     "stops calling a failing service for a while",
+     "merges two services into one at runtime",
+     "encrypts traffic between all services"
+    ],
+    "answer": 1,
+    "why": "It fails fast and retries later, preventing cascading failures."
+   },
+   {
+    "id": "microservices-5",
+    "difficulty": 3,
+    "question": "A business transaction spanning several services is commonly handled with…",
+    "options": [
+     "one global database lock",
+     "a Saga with compensating actions",
+     "a single shared schema queried with joins",
+     "client-side retries only"
+    ],
+    "answer": 1,
+    "why": "Sagas sequence local transactions and undo with compensations."
+   }
+  ],
+  "sql": [
+   {
+    "id": "sql-1",
+    "difficulty": 1,
+    "question": "Which clause filters rows before grouping?",
+    "options": [
+     "WHERE",
+     "HAVING",
+     "ORDER BY",
+     "LIMIT"
+    ],
+    "answer": 0,
+    "why": "WHERE filters rows; HAVING filters groups."
+   },
+   {
+    "id": "sql-2",
+    "difficulty": 1,
+    "question": "Which statement removes only rows matching a condition?",
+    "options": [
+     "DROP TABLE t WHERE …",
+     "ALTER TABLE t DROP WHERE …",
+     "TRUNCATE TABLE t WHERE …",
+     "DELETE FROM t WHERE …"
+    ],
+    "answer": 3,
+    "why": "DROP removes the table; TRUNCATE removes all rows and takes no WHERE."
+   },
+   {
+    "id": "sql-3",
+    "difficulty": 2,
+    "question": "An INNER JOIN of customers and orders returns…",
+    "options": [
+     "every customer, with NULLs where no order exists",
+     "customers that have at least one matching order",
+     "every order, with NULLs where no customer exists",
+     "every customer paired with every single order"
+    ],
+    "answer": 1,
+    "why": "A LEFT JOIN would keep customers without orders."
+   },
+   {
+    "id": "sql-4",
+    "difficulty": 2,
+    "question": "Departments with more than 5 employees:",
+    "options": [
+     "GROUP BY dept WHERE COUNT(*) > 5",
+     "WHERE COUNT(*) > 5 GROUP BY dept",
+     "GROUP BY dept HAVING COUNT(*) > 5",
+     "ORDER BY dept HAVING COUNT(*) > 5"
+    ],
+    "answer": 2,
+    "why": "Aggregates are filtered with HAVING, after GROUP BY."
+   },
+   {
+    "id": "sql-5",
+    "difficulty": 3,
+    "question": "ROW_NUMBER() OVER (PARTITION BY dept ORDER BY salary DESC) gives…",
+    "options": [
+     "each employee's salary rank across the whole company",
+     "the running total of salaries in each department",
+     "each employee's salary rank within their department",
+     "the number of employees in each department"
+    ],
+    "answer": 2,
+    "why": "Window functions compute per-partition values without collapsing rows."
+   }
+  ],
+  "dbms": [
+   {
+    "id": "dbms-1",
+    "difficulty": 1,
+    "question": "A primary key must be…",
+    "options": [
+     "the first column",
+     "unique and not null",
+     "numeric and positive",
+     "a foreign key too"
+    ],
+    "answer": 1,
+    "why": "It uniquely identifies each row."
+   },
+   {
+    "id": "dbms-2",
+    "difficulty": 1,
+    "question": "In ACID, 'A' stands for…",
+    "options": [
+     "Authorisation",
+     "Accuracy",
+     "Atomicity",
+     "Availability"
+    ],
+    "answer": 2,
+    "why": "A transaction applies completely or not at all."
+   },
+   {
+    "id": "dbms-3",
+    "difficulty": 2,
+    "question": "Third normal form removes…",
+    "options": [
+     "duplicate rows within a table",
+     "all foreign keys that link different tables",
+     "indexes on non-key columns",
+     "transitive dependencies on the key"
+    ],
+    "answer": 3,
+    "why": "Non-key attributes must depend only on the key."
+   },
+   {
+    "id": "dbms-4",
+    "difficulty": 2,
+    "question": "An index speeds up reads but…",
+    "options": [
+     "slows writes and uses extra storage",
+     "locks the table while it exists",
+     "cannot be used on text columns",
+     "can return rows in the wrong order for some queries"
+    ],
+    "answer": 0,
+    "why": "Every insert or update must also maintain the index."
+   },
+   {
+    "id": "dbms-5",
+    "difficulty": 3,
+    "question": "A 'dirty read' is when a transaction…",
+    "options": [
+     "reads rows that another transaction has already deleted",
+     "reads from a stale backup copy",
+     "reads another transaction's uncommitted data",
+     "reads data without using any index"
+    ],
+    "answer": 2,
+    "why": "It is allowed at the READ UNCOMMITTED isolation level."
+   }
+  ],
+  "postgresql": [
+   {
+    "id": "postgresql-1",
+    "difficulty": 1,
+    "question": "Which command-line client connects to PostgreSQL?",
+    "options": [
+     "mysql",
+     "sqlcmd",
+     "pgadmin",
+     "psql"
+    ],
+    "answer": 3,
+    "why": "psql is PostgreSQL's interactive terminal; pgAdmin is a GUI."
+   },
+   {
+    "id": "postgresql-2",
+    "difficulty": 1,
+    "question": "Which type stores JSON in a binary, indexable form?",
+    "options": [
+     "TEXT",
+     "JSONB",
+     "BYTEA",
+     "JSON"
+    ],
+    "answer": 1,
+    "why": "JSONB supports GIN indexes and fast operators; JSON keeps raw text."
+   },
+   {
+    "id": "postgresql-3",
+    "difficulty": 2,
+    "question": "EXPLAIN ANALYZE is used to…",
+    "options": [
+     "check every table for corrupt or missing pages",
+     "show who is running each query",
+     "see the actual plan and timings",
+     "rebuild statistics for a table"
+    ],
+    "answer": 2,
+    "why": "It runs the query and reports what the planner did."
+   },
+   {
+    "id": "postgresql-4",
+    "difficulty": 2,
+    "question": "A SERIAL or IDENTITY column…",
+    "options": [
+     "encrypts the values it contains",
+     "auto-generates increasing integers",
+     "must also be a foreign key",
+     "stores timestamps together with their time zones"
+    ],
+    "answer": 1,
+    "why": "It is backed by a sequence."
+   },
+   {
+    "id": "postgresql-5",
+    "difficulty": 3,
+    "question": "PostgreSQL uses MVCC so that…",
+    "options": [
+     "readers and writers do not block each other",
+     "all queries run on a single CPU core",
+     "every table is held entirely in memory for speed",
+     "transactions can never be rolled back"
+    ],
+    "answer": 0,
+    "why": "Each transaction sees a snapshot; VACUUM later reclaims old row versions."
+   }
+  ],
+  "mongodb": [
+   {
+    "id": "mongodb-1",
+    "difficulty": 1,
+    "question": "MongoDB stores records as…",
+    "options": [
+     "nodes and edges",
+     "keys in buckets",
+     "documents in collections",
+     "rows in tables"
+    ],
+    "answer": 2,
+    "why": "Documents are BSON (JSON-like)."
+   },
+   {
+    "id": "mongodb-2",
+    "difficulty": 1,
+    "question": "Which method inserts one document?",
+    "options": [
+     "insertOne()",
+     "addOne()",
+     "putOne()",
+     "createOne()"
+    ],
+    "answer": 0,
+    "why": "insertMany() inserts several."
+   },
+   {
+    "id": "mongodb-3",
+    "difficulty": 2,
+    "question": "Embedding related data in one document is best when it is…",
+    "options": [
+     "queried mostly through SQL joins",
+     "read together and bounded in size",
+     "updated independently all the time",
+     "shared by thousands of other documents"
+    ],
+    "answer": 1,
+    "why": "Otherwise reference it in a separate collection."
+   },
+   {
+    "id": "mongodb-4",
+    "difficulty": 2,
+    "question": "The aggregation pipeline is used to…",
+    "options": [
+     "replicate data between cluster members",
+     "import CSV files into a collection",
+     "create compound indexes on several fields at once",
+     "transform and summarise documents in stages"
+    ],
+    "answer": 3,
+    "why": "Stages such as $match, $group and $project process data in sequence."
+   },
+   {
+    "id": "mongodb-5",
+    "difficulty": 3,
+    "question": "Without an index on the filtered field, find() does…",
+    "options": [
+     "an error message asking you to create an index first",
+     "a random sample of the collection",
+     "an automatic background index build",
+     "a scan of every document in the collection"
+    ],
+    "answer": 3,
+    "why": "explain() then shows COLLSCAN."
+   }
+  ],
+  "docker": [
+   {
+    "id": "docker-1",
+    "difficulty": 1,
+    "question": "A Docker image is…",
+    "options": [
+     "a full virtual machine with its own kernel",
+     "a read-only template for containers",
+     "a registry account for storing builds",
+     "a container that is currently running"
+    ],
+    "answer": 1,
+    "why": "Containers are running instances of images."
+   },
+   {
+    "id": "docker-2",
+    "difficulty": 1,
+    "question": "Which file describes how to build an image?",
+    "options": [
+     ".dockerignore",
+     "Imagefile",
+     "docker-compose.yml",
+     "Dockerfile"
+    ],
+    "answer": 3,
+    "why": "docker build reads the Dockerfile; compose runs multi-container apps."
+   },
+   {
+    "id": "docker-3",
+    "difficulty": 2,
+    "question": "`docker run -p 8080:80 nginx` means…",
+    "options": [
+     "container port 8080 → host port 80",
+     "limit the container to 8080 MB",
+     "run 80 containers on port 8080",
+     "host port 8080 → container port 80"
+    ],
+    "answer": 3,
+    "why": "The format is host:container."
+   },
+   {
+    "id": "docker-4",
+    "difficulty": 2,
+    "question": "Why copy requirements.txt and install packages before copying source code?",
+    "options": [
+     "so the final image contains two copies of the code",
+     "because COPY cannot run after a RUN instruction",
+     "so the dependency layer is reused when only code changes",
+     "because Docker requires dependencies to come first"
+    ],
+    "answer": 2,
+    "why": "Layers are cached in order."
+   },
+   {
+    "id": "docker-5",
+    "difficulty": 3,
+    "question": "Data written inside a container's own filesystem…",
+    "options": [
+     "is shared with every other container",
+     "is saved into the image automatically",
+     "is copied to the host on every restart",
+     "is lost when the container is removed"
+    ],
+    "answer": 3,
+    "why": "Use volumes or bind mounts to persist data."
+   }
+  ],
+  "kubernetes": [
+   {
+    "id": "kubernetes-1",
+    "difficulty": 1,
+    "question": "The smallest deployable unit in Kubernetes is a…",
+    "options": [
+     "Service",
+     "Node",
+     "Namespace",
+     "Pod"
+    ],
+    "answer": 3,
+    "why": "A Pod wraps one or more containers."
+   },
+   {
+    "id": "kubernetes-2",
+    "difficulty": 1,
+    "question": "Which object keeps a set number of identical Pods running?",
+    "options": [
+     "ConfigMap",
+     "Deployment",
+     "Secret",
+     "Ingress"
+    ],
+    "answer": 1,
+    "why": "Deployments (via ReplicaSets) also handle rolling updates."
+   },
+   {
+    "id": "kubernetes-3",
+    "difficulty": 2,
+    "question": "A ClusterIP Service…",
+    "options": [
+     "gives Pods a stable internal address",
+     "decides which node each Pod runs on",
+     "exposes Pods directly to the internet",
+     "stores passwords for the Pods to use"
+    ],
+    "answer": 0,
+    "why": "Pod IPs change; Services stay stable."
+   },
+   {
+    "id": "kubernetes-4",
+    "difficulty": 2,
+    "question": "Which command shows events explaining why a Pod is failing?",
+    "options": [
+     "kubectl describe pod <name>",
+     "kubectl expose pod <name>",
+     "kubectl scale pod <name>",
+     "kubectl apply pod <name>"
+    ],
+    "answer": 0,
+    "why": "describe shows events; kubectl logs shows container output."
+   },
+   {
+    "id": "kubernetes-5",
+    "difficulty": 3,
+    "question": "When a readiness probe fails, Kubernetes…",
+    "options": [
+     "deletes the Deployment entirely",
+     "stops sending traffic to that Pod",
+     "moves the Pod to another node",
+     "restarts the container immediately"
+    ],
+    "answer": 1,
+    "why": "A failing liveness probe restarts the container instead."
+   }
+  ],
+  "aws": [
+   {
+    "id": "aws-1",
+    "difficulty": 1,
+    "question": "Which AWS service provides virtual servers?",
+    "options": [
+     "RDS",
+     "S3",
+     "EC2",
+     "IAM"
+    ],
+    "answer": 2,
+    "why": "S3 is object storage, RDS managed databases, IAM access control."
+   },
+   {
+    "id": "aws-2",
+    "difficulty": 1,
+    "question": "S3 is…",
+    "options": [
+     "a DNS service",
+     "object storage",
+     "a SQL database",
+     "a message queue"
+    ],
+    "answer": 1,
+    "why": "Objects live in buckets."
+   },
+   {
+    "id": "aws-3",
+    "difficulty": 2,
+    "question": "Which service manages users, roles and permissions?",
+    "options": [
+     "Route 53",
+     "IAM",
+     "Cognito Sync",
+     "CloudWatch"
+    ],
+    "answer": 1,
+    "why": "IAM policies grant least-privilege access."
+   },
+   {
+    "id": "aws-4",
+    "difficulty": 2,
+    "question": "AWS Lambda is…",
+    "options": [
+     "serverless functions triggered by events",
+     "a site-to-site VPN connection",
+     "a columnar data warehouse service",
+     "a managed Kubernetes control plane"
+    ],
+    "answer": 0,
+    "why": "You pay per invocation and duration."
+   },
+   {
+    "id": "aws-5",
+    "difficulty": 3,
+    "question": "EC2 instances in several Availability Zones behind a load balancer improve…",
+    "options": [
+     "the storage space on each instance",
+     "the speed of each individual request",
+     "the strength of IAM permissions",
+     "availability if one data centre fails"
+    ],
+    "answer": 3,
+    "why": "AZs are isolated failure domains within a region."
+   }
+  ],
+  "ci_cd": [
+   {
+    "id": "ci_cd-1",
+    "difficulty": 1,
+    "question": "Continuous Integration means…",
+    "options": [
+     "testing everything manually before each merge",
+     "merging often, with automatic builds and tests",
+     "keeping long-lived branches for each feature",
+     "deploying to production once per release cycle"
+    ],
+    "answer": 1,
+    "why": "Frequent integration catches conflicts early."
+   },
+   {
+    "id": "ci_cd-2",
+    "difficulty": 1,
+    "question": "Which is a CI/CD tool?",
+    "options": [
+     "Figma",
+     "Postman",
+     "GitHub Actions",
+     "Jira"
+    ],
+    "answer": 2,
+    "why": "Jenkins, GitLab CI and GitHub Actions are common."
+   },
+   {
+    "id": "ci_cd-3",
+    "difficulty": 2,
+    "question": "A pipeline should fail the build when…",
+    "options": [
+     "the build takes over a minute",
+     "tests or linting fail",
+     "the commit message is short",
+     "a reviewer is on leave"
+    ],
+    "answer": 1,
+    "why": "A failing gate stops broken code reaching production."
+   },
+   {
+    "id": "ci_cd-4",
+    "difficulty": 2,
+    "question": "Continuous Delivery differs from Continuous Deployment because delivery…",
+    "options": [
+     "never deploys anything to production",
+     "deploys straight from developers' laptops",
+     "keeps a manual approval before production",
+     "skips automated tests to release faster"
+    ],
+    "answer": 2,
+    "why": "Continuous Deployment releases automatically after every passing build."
+   },
+   {
+    "id": "ci_cd-5",
+    "difficulty": 3,
+    "question": "API keys used by a pipeline should be…",
+    "options": [
+     "kept in the CI secret store and injected at runtime",
+     "printed in the build log to help with debugging",
+     "committed in a config file next to the pipeline",
+     "hard-coded into the test files that need them"
+    ],
+    "answer": 0,
+    "why": "Never commit secrets to the repository."
+   }
+  ],
+  "terraform": [
+   {
+    "id": "terraform-1",
+    "difficulty": 1,
+    "question": "Infrastructure as Code means…",
+    "options": [
+     "defining infrastructure in version-controlled files",
+     "setting everything up by clicking in the console",
+     "keeping manual setup steps in a shared wiki",
+     "writing application code directly on the servers"
+    ],
+    "answer": 0,
+    "why": "It makes environments reproducible."
+   },
+   {
+    "id": "terraform-2",
+    "difficulty": 1,
+    "question": "Which command previews changes without applying them?",
+    "options": [
+     "terraform show",
+     "terraform apply",
+     "terraform init",
+     "terraform plan"
+    ],
+    "answer": 3,
+    "why": "plan shows the diff; apply executes it."
+   },
+   {
+    "id": "terraform-3",
+    "difficulty": 2,
+    "question": "The Terraform state file…",
+    "options": [
+     "holds only comments about each resource",
+     "is optional and ignored by most commands",
+     "stores a backup of your application code",
+     "maps your configuration to real resources"
+    ],
+    "answer": 3,
+    "why": "Store it remotely with locking for team use."
+   },
+   {
+    "id": "terraform-4",
+    "difficulty": 2,
+    "question": "Terraform is mainly…",
+    "options": [
+     "imperative: you list each API call in order",
+     "declarative: you describe the end state",
+     "an agent installed on every managed server",
+     "a container runtime for cloud workloads"
+    ],
+    "answer": 1,
+    "why": "Terraform computes the steps itself."
+   },
+   {
+    "id": "terraform-5",
+    "difficulty": 3,
+    "question": "Why use remote state with locking?",
+    "options": [
+     "to stop two applies corrupting the state",
+     "because local state files are not allowed",
+     "to make terraform plan run much faster",
+     "to encrypt the Terraform source code"
+    ],
+    "answer": 0,
+    "why": "Concurrent applies can leave state inconsistent."
+   }
+  ],
+  "pandas": [
+   {
+    "id": "pandas-1",
+    "difficulty": 1,
+    "question": "Which pandas object is a 2-D labelled table?",
+    "options": [
+     "Series",
+     "Index",
+     "Panel",
+     "DataFrame"
+    ],
+    "answer": 3,
+    "why": "A Series is one labelled column."
+   },
+   {
+    "id": "pandas-2",
+    "difficulty": 1,
+    "question": "df.head() returns…",
+    "options": [
+     "the last 5 rows",
+     "the column names",
+     "summary statistics",
+     "the first 5 rows"
+    ],
+    "answer": 3,
+    "why": "Use df.describe() for statistics."
+   },
+   {
+    "id": "pandas-3",
+    "difficulty": 2,
+    "question": "Mean salary per department:",
+    "options": [
+     "df['salary'].mean(by='dept')",
+     "df.mean('dept')['salary']",
+     "df.groupby('dept')['salary'].mean()",
+     "df.pivot_table('dept')['salary'].mean()"
+    ],
+    "answer": 2,
+    "why": "groupby → select column → aggregate."
+   },
+   {
+    "id": "pandas-4",
+    "difficulty": 2,
+    "question": "df.dropna()…",
+    "options": [
+     "drops every column that contains any string values",
+     "fills every missing value with zero",
+     "removes rows that contain missing values",
+     "removes duplicate rows from the frame"
+    ],
+    "answer": 2,
+    "why": "fillna() fills values instead."
+   },
+   {
+    "id": "pandas-5",
+    "difficulty": 3,
+    "question": "What is wrong with `df[df.age > 30]['grade'] = 'A'`?",
+    "options": [
+     "it changes every row instead of a few",
+     "it may change a temporary copy, not df",
+     "boolean filters cannot be combined with [] indexing",
+     "strings cannot be assigned to a column"
+    ],
+    "answer": 1,
+    "why": "Chained assignment; use df.loc[df.age > 30, 'grade'] = 'A'."
+   }
+  ],
+  "numpy": [
+   {
+    "id": "numpy-1",
+    "difficulty": 1,
+    "question": "np.zeros((2, 3)) creates…",
+    "options": [
+     "a 2×3 array of zeros",
+     "a 3×2 array of zeros",
+     "the list [2, 3]",
+     "a 2×3 array of ones"
+    ],
+    "answer": 0,
+    "why": "The tuple is the shape: rows, columns."
+   },
+   {
+    "id": "numpy-2",
+    "difficulty": 1,
+    "question": "`a * b` on two same-shape NumPy arrays does…",
+    "options": [
+     "a dot product",
+     "concatenation",
+     "matrix multiplication",
+     "element-wise multiplication"
+    ],
+    "answer": 3,
+    "why": "Use a @ b for matrix multiplication."
+   },
+   {
+    "id": "numpy-3",
+    "difficulty": 2,
+    "question": "Broadcasting lets you…",
+    "options": [
+     "convert arrays to Python lists automatically",
+     "combine arrays of different, compatible shapes",
+     "sort several arrays in place at the same time",
+     "send arrays to other processes over a network socket"
+    ],
+    "answer": 1,
+    "why": "e.g. adding a (3,) vector to every row of a (4, 3) matrix."
+   },
+   {
+    "id": "numpy-4",
+    "difficulty": 2,
+    "question": "a.reshape(-1) returns…",
+    "options": [
+     "the same array with its elements reversed",
+     "an empty array",
+     "a flattened 1-D array",
+     "the last element"
+    ],
+    "answer": 2,
+    "why": "-1 tells NumPy to infer the size."
+   },
+   {
+    "id": "numpy-5",
+    "difficulty": 3,
+    "question": "Vectorised NumPy beats a Python for-loop mainly because…",
+    "options": [
+     "NumPy sends every operation to the GPU by default",
+     "NumPy skips elements that do not change the result",
+     "the loop runs in compiled code over contiguous memory",
+     "Python for-loops are disabled whenever NumPy has been imported"
+    ],
+    "answer": 2,
+    "why": "It avoids per-element interpreter overhead."
+   }
+  ],
+  "statistics": [
+   {
+    "id": "statistics-1",
+    "difficulty": 1,
+    "question": "The median of [3, 1, 9, 7, 20] is…",
+    "options": [
+     "9",
+     "3",
+     "8",
+     "7"
+    ],
+    "answer": 3,
+    "why": "Sorted: 1, 3, 7, 9, 20 — the middle value is 7 (8 is the mean)."
+   },
+   {
+    "id": "statistics-2",
+    "difficulty": 1,
+    "question": "Standard deviation measures…",
+    "options": [
+     "the middle value of the sorted data",
+     "the most frequent value in the data",
+     "spread of values around the mean",
+     "the strength of a linear relationship"
+    ],
+    "answer": 2,
+    "why": "It is the square root of variance."
+   },
+   {
+    "id": "statistics-3",
+    "difficulty": 2,
+    "question": "A p-value of 0.03 at α = 0.05 means…",
+    "options": [
+     "the effect size is large",
+     "reject the null hypothesis",
+     "accept the null hypothesis",
+     "the result is 97% likely true"
+    ],
+    "answer": 1,
+    "why": "p < α is evidence against the null; it says nothing about effect size."
+   },
+   {
+    "id": "statistics-4",
+    "difficulty": 2,
+    "question": "Ice-cream sales and drownings correlate at 0.9. This shows…",
+    "options": [
+     "ice-cream sales cause more people to drown",
+     "the two variables are statistically independent",
+     "the data must contain a measurement error",
+     "they move together, not that one causes the other"
+    ],
+    "answer": 3,
+    "why": "A confounder (hot weather) drives both."
+   },
+   {
+    "id": "statistics-5",
+    "difficulty": 3,
+    "question": "Sample means are roughly normal for large samples because of…",
+    "options": [
+     "Bayes' theorem",
+     "the Law of Total Probability",
+     "Chebyshev's inequality",
+     "the Central Limit Theorem"
+    ],
+    "answer": 3,
+    "why": "This holds regardless of the population shape (finite variance)."
+   }
+  ],
+  "excel": [
+   {
+    "id": "excel-1",
+    "difficulty": 1,
+    "question": "Which formula adds A1 to A10?",
+    "options": [
+     "=SUM(A1-A10)",
+     "=ADD(A1:A10)",
+     "=TOTAL(A1;A10)",
+     "=SUM(A1:A10)"
+    ],
+    "answer": 3,
+    "why": "A range uses a colon."
+   },
+   {
+    "id": "excel-2",
+    "difficulty": 1,
+    "question": "In a formula, $A$1 is…",
+    "options": [
+     "an absolute reference",
+     "a currency value",
+     "a named range",
+     "a hidden cell"
+    ],
+    "answer": 0,
+    "why": "$ locks the column and/or row when copied."
+   },
+   {
+    "id": "excel-3",
+    "difficulty": 2,
+    "question": "Which function looks up a value in a range's first column and returns another column's value?",
+    "options": [
+     "VLOOKUP",
+     "COUNTIF",
+     "MATCH",
+     "HLOOKUP"
+    ],
+    "answer": 0,
+    "why": "XLOOKUP or INDEX/MATCH are more flexible alternatives."
+   },
+   {
+    "id": "excel-4",
+    "difficulty": 2,
+    "question": "Summarise sales by region and month without writing formulas:",
+    "options": [
+     "PivotTable",
+     "Data validation",
+     "Freeze panes",
+     "Conditional formatting"
+    ],
+    "answer": 0,
+    "why": "Pivot tables group and aggregate interactively."
+   },
+   {
+    "id": "excel-5",
+    "difficulty": 3,
+    "question": "=COUNTIFS(B:B,\"North\",C:C,\">1000\") counts rows where…",
+    "options": [
+     "region is North, then sums sales over 1000",
+     "sales exceed 1000 in any region but North",
+     "region is North OR sales exceed 1000",
+     "region is North AND sales exceed 1000"
+    ],
+    "answer": 3,
+    "why": "COUNTIFS combines criteria with AND."
+   }
+  ],
+  "power_bi": [
+   {
+    "id": "power_bi-1",
+    "difficulty": 1,
+    "question": "Power Query in Power BI is used to…",
+    "options": [
+     "draw custom visuals with JavaScript code",
+     "publish reports to the Power BI service",
+     "write Python scripts for forecasting",
+     "clean and transform data before modelling"
+    ],
+    "answer": 3,
+    "why": "It is the ETL layer."
+   },
+   {
+    "id": "power_bi-2",
+    "difficulty": 1,
+    "question": "DAX is…",
+    "options": [
+     "the engine that renders visuals",
+     "the file format for saved reports",
+     "the formula language for measures",
+     "the connector for SQL Server"
+    ],
+    "answer": 2,
+    "why": "e.g. Total Sales = SUM(Sales[Amount])."
+   },
+   {
+    "id": "power_bi-3",
+    "difficulty": 2,
+    "question": "A measure differs from a calculated column because a measure is…",
+    "options": [
+     "available only inside Power Query",
+     "stored as a fixed value on every row at each data refresh",
+     "limited to simple sums and counts only",
+     "computed at query time in the filter context"
+    ],
+    "answer": 3,
+    "why": "Calculated columns are computed row by row at refresh."
+   },
+   {
+    "id": "power_bi-4",
+    "difficulty": 2,
+    "question": "A star schema has…",
+    "options": [
+     "a fact table linked to dimension tables",
+     "one wide table that contains every column in the model",
+     "only many-to-many relationships",
+     "dimension tables linked to each other"
+    ],
+    "answer": 0,
+    "why": "Star schemas make DAX simpler and faster."
+   },
+   {
+    "id": "power_bi-5",
+    "difficulty": 3,
+    "question": "CALCULATE([Total Sales], Region[Name] = \"North\")…",
+    "options": [
+     "creates a new physical table containing only the North rows",
+     "evaluates the measure with the filter set to North",
+     "returns the number of rows for North",
+     "sorts the visual so North appears first"
+    ],
+    "answer": 1,
+    "why": "CALCULATE is the main way to change filter context."
+   }
+  ],
+  "tableau": [
+   {
+    "id": "tableau-1",
+    "difficulty": 1,
+    "question": "In Tableau, dimensions are usually…",
+    "options": [
+     "calculated fields created by users",
+     "categorical fields used to group data",
+     "filters applied to a whole workbook",
+     "numeric fields that get aggregated"
+    ],
+    "answer": 1,
+    "why": "Measures are the aggregated numbers."
+   },
+   {
+    "id": "tableau-2",
+    "difficulty": 1,
+    "question": "A Tableau dashboard is…",
+    "options": [
+     "a layout combining several sheets",
+     "a connection to a data source",
+     "a saved extract of the data",
+     "a single chart on its own sheet"
+    ],
+    "answer": 0,
+    "why": "Stories sequence dashboards."
+   },
+   {
+    "id": "tableau-3",
+    "difficulty": 2,
+    "question": "An extract (.hyper) differs from a live connection because it…",
+    "options": [
+     "always shows the source data in real time, never cached",
+     "cannot be filtered or sorted",
+     "works only with Excel files",
+     "is a stored snapshot queried for speed"
+    ],
+    "answer": 3,
+    "why": "Extracts can be refreshed on a schedule."
+   },
+   {
+    "id": "tableau-4",
+    "difficulty": 2,
+    "question": "SUM([Profit]) / SUM([Sales]) gives…",
+    "options": [
+     "the count of sales rows",
+     "the profit on each row",
+     "the average of row ratios",
+     "the overall profit ratio"
+    ],
+    "answer": 3,
+    "why": "Aggregating before dividing avoids averaging ratios."
+   },
+   {
+    "id": "tableau-5",
+    "difficulty": 3,
+    "question": "A FIXED level-of-detail expression…",
+    "options": [
+     "fixes the colour palette used in every chart",
+     "locks a filter so that viewers of the dashboard cannot change it",
+     "computes at a set granularity regardless of the view",
+     "pins a sheet to a fixed position on a dashboard"
+    ],
+    "answer": 2,
+    "why": "{FIXED [Customer] : SUM([Sales])} gives per-customer totals."
+   }
+  ],
+  "data_viz": [
+   {
+    "id": "data_viz-1",
+    "difficulty": 1,
+    "question": "Which chart best shows a trend over time?",
+    "options": [
+     "radar chart",
+     "pie chart",
+     "treemap",
+     "line chart"
+    ],
+    "answer": 3,
+    "why": "Time on the x-axis with a connected line shows change."
+   },
+   {
+    "id": "data_viz-2",
+    "difficulty": 1,
+    "question": "Which chart best compares values across categories?",
+    "options": [
+     "line chart",
+     "bar chart",
+     "area chart",
+     "histogram"
+    ],
+    "answer": 1,
+    "why": "Lengths from a common baseline are easy to compare."
+   },
+   {
+    "id": "data_viz-3",
+    "difficulty": 2,
+    "question": "Why start a bar chart's value axis at zero?",
+    "options": [
+     "it makes every bar chart look more balanced",
+     "plotting tools refuse to draw bars from any other value",
+     "bar length encodes the value, so a cut axis exaggerates",
+     "zero is always the mean of the plotted data"
+    ],
+    "answer": 2,
+    "why": "Line charts may zoom in; bars should not."
+   },
+   {
+    "id": "data_viz-4",
+    "difficulty": 2,
+    "question": "The relationship between two numeric variables is best shown with a…",
+    "options": [
+     "stacked bar",
+     "donut chart",
+     "scatter plot",
+     "pie chart"
+    ],
+    "answer": 2,
+    "why": "Each point is one observation."
+   },
+   {
+    "id": "data_viz-5",
+    "difficulty": 3,
+    "question": "A histogram differs from a bar chart because it…",
+    "options": [
+     "always shows percentages instead of counts",
+     "compares totals across named categories",
+     "bins one numeric variable to show its distribution",
+     "needs two numeric variables to be drawn"
+    ],
+    "answer": 2,
+    "why": "Bin width changes the story, so choose it deliberately."
+   }
+  ],
+  "ml": [
+   {
+    "id": "ml-1",
+    "difficulty": 1,
+    "question": "Predicting house prices is a…",
+    "options": [
+     "regression problem",
+     "ranking problem",
+     "classification problem",
+     "clustering problem"
+    ],
+    "answer": 0,
+    "why": "The target is a continuous number."
+   },
+   {
+    "id": "ml-2",
+    "difficulty": 1,
+    "question": "Why split data into training and test sets?",
+    "options": [
+     "to remove outliers from the training data",
+     "to balance the number of each class",
+     "to estimate performance on unseen data",
+     "to make each training epoch run faster"
+    ],
+    "answer": 2,
+    "why": "Testing on training data overstates accuracy."
+   },
+   {
+    "id": "ml-3",
+    "difficulty": 2,
+    "question": "High training accuracy but low test accuracy suggests…",
+    "options": [
+     "class balance",
+     "overfitting",
+     "a low learning rate",
+     "underfitting"
+    ],
+    "answer": 1,
+    "why": "The model memorised noise; regularise or get more data."
+   },
+   {
+    "id": "ml-4",
+    "difficulty": 2,
+    "question": "With 1% fraud in the data, accuracy is misleading because…",
+    "options": [
+     "precision is always equal to 1 for rare classes",
+     "fraud detection is a regression problem",
+     "accuracy cannot be computed for two classes",
+     "always predicting 'not fraud' scores 99%"
+    ],
+    "answer": 3,
+    "why": "Use precision, recall, F1 or PR-AUC."
+   },
+   {
+    "id": "ml-5",
+    "difficulty": 3,
+    "question": "k-fold cross-validation…",
+    "options": [
+     "splits the classes into k balanced clusters first",
+     "deploys k separate models and averages predictions",
+     "trains one model on k features chosen at random",
+     "trains and validates on k different splits and averages"
+    ],
+    "answer": 3,
+    "why": "It gives a more stable performance estimate."
+   }
+  ],
+  "dl": [
+   {
+    "id": "dl-1",
+    "difficulty": 1,
+    "question": "Activation functions like ReLU are used to…",
+    "options": [
+     "store the trained weights",
+     "lower the learning rate",
+     "add non-linearity to the network",
+     "normalise the input features"
+    ],
+    "answer": 2,
+    "why": "Without them, stacked layers collapse to one linear layer."
+   },
+   {
+    "id": "dl-2",
+    "difficulty": 1,
+    "question": "Backpropagation computes…",
+    "options": [
+     "the best number of hidden layers",
+     "the size of each training batch",
+     "the final predictions of the model",
+     "gradients of the loss w.r.t. weights"
+    ],
+    "answer": 3,
+    "why": "Gradients drive the weight updates."
+   },
+   {
+    "id": "dl-3",
+    "difficulty": 2,
+    "question": "Dropout during training…",
+    "options": [
+     "skips layers to speed up inference on CPUs",
+     "randomly disables neurons to reduce overfitting",
+     "raises the learning rate when loss plateaus",
+     "removes mislabelled examples from the training dataset"
+    ],
+    "answer": 1,
+    "why": "It is turned off at inference time."
+   },
+   {
+    "id": "dl-4",
+    "difficulty": 2,
+    "question": "Which architecture is designed for images?",
+    "options": [
+     "linear regression model",
+     "recurrent neural network (RNN)",
+     "convolutional neural network",
+     "gradient-boosted trees"
+    ],
+    "answer": 2,
+    "why": "Convolutions share weights across spatial positions."
+   },
+   {
+    "id": "dl-5",
+    "difficulty": 3,
+    "question": "Vanishing gradients mainly affect…",
+    "options": [
+     "shallow models with only linear layers",
+     "deep networks with saturating activations",
+     "k-means clustering with a very large number of clusters",
+     "decision trees with very many leaves"
+    ],
+    "answer": 1,
+    "why": "ReLU, residual connections and normalisation help."
+   }
+  ],
+  "sklearn": [
+   {
+    "id": "sklearn-1",
+    "difficulty": 1,
+    "question": "In scikit-learn, models are trained with…",
+    "options": [
+     "train()",
+     "compile()",
+     "learn()",
+     "fit()"
+    ],
+    "answer": 3,
+    "why": "Then predict() or transform()."
+   },
+   {
+    "id": "sklearn-2",
+    "difficulty": 1,
+    "question": "train_test_split is used to…",
+    "options": [
+     "split data into training and test sets",
+     "search for the best hyperparameters",
+     "scale features to zero mean and unit variance",
+     "encode text labels as integers"
+    ],
+    "answer": 0,
+    "why": "Use stratify=y to keep class balance."
+   },
+   {
+    "id": "sklearn-3",
+    "difficulty": 2,
+    "question": "Why put a StandardScaler inside a Pipeline with the model?",
+    "options": [
+     "because StandardScaler raises an error outside one",
+     "so it is fitted on training folds only, avoiding leakage",
+     "so that cross-validation can use a different scoring metric per fold",
+     "because pipelines run each step on a separate CPU"
+    ],
+    "answer": 1,
+    "why": "Fitting the scaler on all data leaks test information."
+   },
+   {
+    "id": "sklearn-4",
+    "difficulty": 2,
+    "question": "GridSearchCV…",
+    "options": [
+     "removes features that have low variance",
+     "plots learning curves for each model in a list",
+     "generates synthetic samples for minority classes before training",
+     "tries hyperparameter combinations with cross-validation"
+    ],
+    "answer": 3,
+    "why": "RandomizedSearchCV samples combinations instead."
+   },
+   {
+    "id": "sklearn-5",
+    "difficulty": 3,
+    "question": "Which turns raw documents into features for a text classifier?",
+    "options": [
+     "SimpleImputer",
+     "TfidfVectorizer",
+     "LabelEncoder",
+     "StandardScaler()"
+    ],
+    "answer": 1,
+    "why": "TF-IDF weights words by importance."
+   }
+  ],
+  "pytorch": [
+   {
+    "id": "pytorch-1",
+    "difficulty": 1,
+    "question": "The core data structure in PyTorch is the…",
+    "options": [
+     "Graph",
+     "Session",
+     "Tensor",
+     "DataFrame"
+    ],
+    "answer": 2,
+    "why": "Tensors are n-dimensional arrays that can live on a GPU."
+   },
+   {
+    "id": "pytorch-2",
+    "difficulty": 1,
+    "question": "Move a model to the GPU with…",
+    "options": [
+     "torch.cuda(model)",
+     "model.gpu(True)",
+     "model.device = 'gpu'",
+     "model.to('cuda')"
+    ],
+    "answer": 3,
+    "why": "Inputs must be on the same device."
+   },
+   {
+    "id": "pytorch-3",
+    "difficulty": 2,
+    "question": "Why call optimizer.zero_grad() each training step?",
+    "options": [
+     "it lowers the learning rate for the next step",
+     "it frees GPU memory used by the last batch",
+     "it resets the weights to their initial values",
+     "gradients accumulate across backward() calls"
+    ],
+    "answer": 3,
+    "why": "Otherwise gradients from earlier batches add up."
+   },
+   {
+    "id": "pytorch-4",
+    "difficulty": 2,
+    "question": "model.eval() before validation…",
+    "options": [
+     "turns off gradient tracking for every tensor",
+     "computes the validation accuracy automatically",
+     "saves the current weights to a checkpoint file",
+     "switches dropout and batch-norm to inference mode"
+    ],
+    "answer": 3,
+    "why": "Wrap validation in torch.no_grad() as well."
+   },
+   {
+    "id": "pytorch-5",
+    "difficulty": 3,
+    "question": "A custom Dataset class must implement…",
+    "options": [
+     "__len__ and __getitem__",
+     "forward and backward",
+     "load and save",
+     "fit and predict"
+    ],
+    "answer": 0,
+    "why": "DataLoader then batches and shuffles it."
+   }
+  ],
+  "nlp": [
+   {
+    "id": "nlp-1",
+    "difficulty": 1,
+    "question": "Tokenisation means…",
+    "options": [
+     "removing all punctuation from the text",
+     "tagging each word with its part of speech",
+     "translating text into another language",
+     "splitting text into words or sub-words"
+    ],
+    "answer": 3,
+    "why": "Tokens are the model's input units."
+   },
+   {
+    "id": "nlp-2",
+    "difficulty": 1,
+    "question": "Stop words are…",
+    "options": [
+     "rare words that appear only once",
+     "names of people and places",
+     "words that end a sentence",
+     "very common words like 'the' and 'is'"
+    ],
+    "answer": 3,
+    "why": "Removing them does not always help modern models."
+   },
+   {
+    "id": "nlp-3",
+    "difficulty": 2,
+    "question": "Word embeddings like word2vec represent words as…",
+    "options": [
+     "counts of each character in the word",
+     "dense vectors where similar words are close",
+     "sparse one-hot vectors the size of the whole vocabulary",
+     "integer ids sorted by word frequency"
+    ],
+    "answer": 1,
+    "why": "Distances capture semantic similarity."
+   },
+   {
+    "id": "nlp-4",
+    "difficulty": 2,
+    "question": "Named Entity Recognition finds…",
+    "options": [
+     "the overall sentiment expressed in a whole document",
+     "spelling and grammar mistakes",
+     "people, organisations and places in text",
+     "the main topic of each paragraph"
+    ],
+    "answer": 2,
+    "why": "It is a sequence-labelling task."
+   },
+   {
+    "id": "nlp-5",
+    "difficulty": 3,
+    "question": "Transformers replaced RNNs for many tasks mainly because self-attention…",
+    "options": [
+     "links all tokens directly and trains in parallel",
+     "can only be applied to very short sentences",
+     "removes the need for any labelled training data at all",
+     "always needs far fewer parameters than an RNN"
+    ],
+    "answer": 0,
+    "why": "RNNs process tokens one after another."
+   }
+  ],
+  "cv": [
+   {
+    "id": "cv-1",
+    "difficulty": 1,
+    "question": "A colour image loaded with OpenCV is usually…",
+    "options": [
+     "a flat list of pixel values",
+     "a height × width × 3 BGR array",
+     "a width × height × 3 RGB array",
+     "a 3 × 3 matrix of colours"
+    ],
+    "answer": 1,
+    "why": "OpenCV uses BGR channel order by default."
+   },
+   {
+    "id": "cv-2",
+    "difficulty": 1,
+    "question": "Image classification outputs…",
+    "options": [
+     "one label for the whole image",
+     "a box around each object found",
+     "a label for every single pixel",
+     "a cleaned-up version of the image"
+    ],
+    "answer": 0,
+    "why": "Detection gives boxes; segmentation labels pixels."
+   },
+   {
+    "id": "cv-3",
+    "difficulty": 2,
+    "question": "Data augmentation such as flips and crops helps by…",
+    "options": [
+     "raising the resolution of every image in the dataset",
+     "making inference run faster on CPUs",
+     "labelling new images automatically",
+     "adding variety that reduces overfitting"
+    ],
+    "answer": 3,
+    "why": "The model sees more varied examples."
+   },
+   {
+    "id": "cv-4",
+    "difficulty": 2,
+    "question": "IoU (Intersection over Union) measures…",
+    "options": [
+     "how many separate objects appear in the whole image",
+     "the colour difference between images",
+     "the sharpness of an image region",
+     "overlap between predicted and true boxes"
+    ],
+    "answer": 3,
+    "why": "Detections with IoU above a threshold count as correct."
+   },
+   {
+    "id": "cv-5",
+    "difficulty": 3,
+    "question": "Transfer learning with a pretrained ResNet helps because…",
+    "options": [
+     "early layers already detect general features",
+     "it shrinks images to a smaller size first",
+     "it removes the need for any labelled training images",
+     "it always beats training from scratch"
+    ],
+    "answer": 0,
+    "why": "Fine-tune the head (or more layers) on your data."
+   }
+  ],
+  "genai": [
+   {
+    "id": "genai-1",
+    "difficulty": 1,
+    "question": "An LLM generates text by…",
+    "options": [
+     "copying sentences from a database",
+     "following rules written by experts",
+     "predicting the next token repeatedly",
+     "searching the web for every answer"
+    ],
+    "answer": 2,
+    "why": "Generation is autoregressive."
+   },
+   {
+    "id": "genai-2",
+    "difficulty": 1,
+    "question": "A 'hallucination' is when a model…",
+    "options": [
+     "repeats the user's prompt back",
+     "runs out of context window space",
+     "refuses to answer a harmless question",
+     "confidently states something false"
+    ],
+    "answer": 3,
+    "why": "Grounding and verification reduce it."
+   },
+   {
+    "id": "genai-3",
+    "difficulty": 2,
+    "question": "Retrieval-Augmented Generation (RAG)…",
+    "options": [
+     "retrains the model for every new question",
+     "makes the model work only with images",
+     "removes the need to write any prompt",
+     "adds retrieved documents to the prompt"
+    ],
+    "answer": 3,
+    "why": "It grounds answers in your own data."
+   },
+   {
+    "id": "genai-4",
+    "difficulty": 2,
+    "question": "Sampling temperature controls…",
+    "options": [
+     "randomness of token choice",
+     "the maximum context length",
+     "the number of model layers",
+     "how fast training converges"
+    ],
+    "answer": 0,
+    "why": "Lower temperature gives more deterministic output."
+   },
+   {
+    "id": "genai-5",
+    "difficulty": 3,
+    "question": "In a RAG system, embeddings are used to…",
+    "options": [
+     "find chunks semantically similar to the question",
+     "encrypt documents before they are stored",
+     "compress the model so it fits on a laptop",
+     "count tokens to stay under the API limit"
+    ],
+    "answer": 0,
+    "why": "Vector search ranks chunks by similarity."
+   }
+  ],
+  "embedded_c": [
+   {
+    "id": "embedded_c-1",
+    "difficulty": 1,
+    "question": "Why declare a variable shared with an interrupt handler `volatile`?",
+    "options": [
+     "so the compiler places it in flash, not in RAM",
+     "so access to it is atomic on every processor",
+     "so the variable cannot be changed by the ISR",
+     "so the compiler re-reads it from memory each time"
+    ],
+    "answer": 3,
+    "why": "Without volatile the compiler may cache the value in a register."
+   },
+   {
+    "id": "embedded_c-2",
+    "difficulty": 1,
+    "question": "Which sets bit 3 of REG without changing other bits?",
+    "options": [
+     "REG = (1 << 3);",
+     "REG &= (1 << 3);",
+     "REG |= (1 << 3);",
+     "REG ^= (1 << 3);"
+    ],
+    "answer": 2,
+    "why": "OR with a mask sets the bit; XOR toggles it; plain = overwrites all bits."
+   },
+   {
+    "id": "embedded_c-3",
+    "difficulty": 2,
+    "question": "Which clears bit 5 of REG?",
+    "options": [
+     "REG &= (1 << 5);",
+     "REG ^= ~(1 << 5);",
+     "REG |= ~(1 << 5);",
+     "REG &= ~(1 << 5);"
+    ],
+    "answer": 3,
+    "why": "AND with the inverted mask clears it."
+   },
+   {
+    "id": "embedded_c-4",
+    "difficulty": 2,
+    "question": "Why avoid malloc() in much embedded firmware?",
+    "options": [
+     "malloc always returns memory from flash",
+     "malloc is not part of the C standard library",
+     "malloc works only on Linux-based targets",
+     "heap fragmentation and unpredictable timing"
+    ],
+    "answer": 3,
+    "why": "Static allocation is predictable on small MCUs."
+   },
+   {
+    "id": "embedded_c-5",
+    "difficulty": 3,
+    "question": "An interrupt service routine should…",
+    "options": [
+     "allocate a buffer for each interrupt it handles",
+     "be short and defer heavy work to the main loop",
+     "print debug messages so problems are visible",
+     "wait in a delay loop until the event clears"
+    ],
+    "answer": 1,
+    "why": "Long ISRs add latency and can miss other interrupts."
+   }
+  ],
+  "microcontrollers": [
+   {
+    "id": "microcontrollers-1",
+    "difficulty": 1,
+    "question": "GPIO stands for…",
+    "options": [
+     "Global Power Input/Output",
+     "Gated Peripheral Input/Output",
+     "General-Purpose Input/Output",
+     "Graphics Processor Input/Output"
+    ],
+    "answer": 2,
+    "why": "GPIO pins are configured as inputs or outputs in software."
+   },
+   {
+    "id": "microcontrollers-2",
+    "difficulty": 1,
+    "question": "An ADC on a microcontroller…",
+    "options": [
+     "converts an analogue voltage to a number",
+     "stores calibration data after power-off",
+     "divides the system clock for peripherals",
+     "converts a number to an analogue voltage"
+    ],
+    "answer": 0,
+    "why": "A DAC does the reverse."
+   },
+   {
+    "id": "microcontrollers-3",
+    "difficulty": 2,
+    "question": "Step size of a 10-bit ADC with a 3.3 V reference is about…",
+    "options": [
+     "13 mV",
+     "33 mV",
+     "3.2 mV",
+     "0.33 V (3.3 V / 10)"
+    ],
+    "answer": 2,
+    "why": "3.3 V / 1024 ≈ 3.2 mV."
+   },
+   {
+    "id": "microcontrollers-4",
+    "difficulty": 2,
+    "question": "PWM is commonly used to…",
+    "options": [
+     "keep track of real time while asleep",
+     "measure an analogue sensor's voltage",
+     "send bytes of data between two microcontrollers",
+     "control average power, e.g. motor speed"
+    ],
+    "answer": 3,
+    "why": "Duty cycle sets the average output."
+   },
+   {
+    "id": "microcontrollers-5",
+    "difficulty": 3,
+    "question": "A watchdog timer…",
+    "options": [
+     "resets the MCU if firmware stops refreshing it",
+     "debounces button presses on input pins",
+     "measures how long each function takes to run",
+     "keeps the date and time running while the MCU is asleep"
+    ],
+    "answer": 0,
+    "why": "It recovers the system from hangs."
+   }
+  ],
+  "rtos": [
+   {
+    "id": "rtos-1",
+    "difficulty": 1,
+    "question": "The main job of an RTOS scheduler is to…",
+    "options": [
+     "compile tasks into a single firmware image",
+     "manage files on the device's flash storage",
+     "decide which task runs so deadlines are met",
+     "draw the user interface on an attached display"
+    ],
+    "answer": 2,
+    "why": "Real-time means predictable timing."
+   },
+   {
+    "id": "rtos-2",
+    "difficulty": 1,
+    "question": "A mutex is used to…",
+    "options": [
+     "measure the CPU load of each task",
+     "copy large buffers between two tasks",
+     "delay a task for a fixed number of ticks",
+     "let only one task use a shared resource"
+    ],
+    "answer": 3,
+    "why": "Semaphores can also signal events."
+   },
+   {
+    "id": "rtos-3",
+    "difficulty": 2,
+    "question": "Priority inversion happens when…",
+    "options": [
+     "an interrupt pre-empts the highest-priority task",
+     "a high-priority task waits on a low-priority one",
+     "two tasks are given exactly the same priority",
+     "the scheduler runs out of memory for new tasks"
+    ],
+    "answer": 1,
+    "why": "Priority inheritance is a common fix."
+   },
+   {
+    "id": "rtos-4",
+    "difficulty": 2,
+    "question": "In FreeRTOS, a queue is mainly used to…",
+    "options": [
+     "pass data safely between tasks or ISRs",
+     "change a task's priority at run time",
+     "allocate memory for newly created tasks",
+     "configure the clock tree of the MCU"
+    ],
+    "answer": 0,
+    "why": "Queues copy data and can block until data is available."
+   },
+   {
+    "id": "rtos-5",
+    "difficulty": 3,
+    "question": "Hard real-time means…",
+    "options": [
+     "the system has no scheduler, only interrupts",
+     "deadlines are targets that may sometimes slip",
+     "a missed deadline counts as system failure",
+     "tasks run on dedicated hardware accelerators"
+    ],
+    "answer": 2,
+    "why": "e.g. airbag or motor-control loops."
+   }
+  ],
+  "comm_protocols": [
+   {
+    "id": "comm_protocols-1",
+    "difficulty": 1,
+    "question": "How many signal wires does I²C use (excluding ground)?",
+    "options": [
+     "1",
+     "4",
+     "3",
+     "2"
+    ],
+    "answer": 3,
+    "why": "SDA and SCL. SPI usually uses 4: MOSI, MISO, SCK and CS."
+   },
+   {
+    "id": "comm_protocols-2",
+    "difficulty": 1,
+    "question": "UART communication is…",
+    "options": [
+     "synchronous, with a shared clock line",
+     "parallel, sending a byte on 8 wires",
+     "asynchronous, with no shared clock line",
+     "wireless, using a 2.4 GHz radio link"
+    ],
+    "answer": 2,
+    "why": "Both sides must agree on the baud rate."
+   },
+   {
+    "id": "comm_protocols-3",
+    "difficulty": 2,
+    "question": "On an I²C bus, a slave device is selected by…",
+    "options": [
+     "the voltage level it uses",
+     "its own chip-select wire",
+     "the baud rate it has been configured to use",
+     "its 7-bit or 10-bit address"
+    ],
+    "answer": 3,
+    "why": "SPI uses chip-select lines instead."
+   },
+   {
+    "id": "comm_protocols-4",
+    "difficulty": 2,
+    "question": "Why does I²C need pull-up resistors?",
+    "options": [
+     "they filter out noise from long cables",
+     "the lines are open-drain and only pulled low",
+     "they raise the bus speed above 1 MHz",
+     "they supply power to the slave devices on the bus"
+    ],
+    "answer": 1,
+    "why": "The resistors pull each line high when no device drives it low."
+   },
+   {
+    "id": "comm_protocols-5",
+    "difficulty": 3,
+    "question": "CAN bus suits vehicles mainly because it…",
+    "options": [
+     "needs no wiring between the electronic modules",
+     "is robust, differential and arbitrates in hardware",
+     "is the fastest serial protocol available today",
+     "it sends all of its messages over an encrypted Wi-Fi link"
+    ],
+    "answer": 1,
+    "why": "The lower identifier wins arbitration without losing data."
+   }
+  ],
+  "digital_electronics": [
+   {
+    "id": "digital_electronics-1",
+    "difficulty": 1,
+    "question": "A NAND gate's output is 0 only when…",
+    "options": [
+     "all inputs are 1",
+     "the inputs differ",
+     "any input is 1",
+     "all inputs are 0"
+    ],
+    "answer": 0,
+    "why": "NAND = NOT(AND)."
+   },
+   {
+    "id": "digital_electronics-2",
+    "difficulty": 1,
+    "question": "Binary 1011 equals decimal…",
+    "options": [
+     "9",
+     "10",
+     "13",
+     "11"
+    ],
+    "answer": 3,
+    "why": "8 + 0 + 2 + 1 = 11."
+   },
+   {
+    "id": "digital_electronics-3",
+    "difficulty": 2,
+    "question": "A flip-flop differs from a latch because it…",
+    "options": [
+     "is built only from combinational gates",
+     "changes state whenever enable is high",
+     "has no memory of its previous state",
+     "changes state only on a clock edge"
+    ],
+    "answer": 3,
+    "why": "Latches are level-sensitive."
+   },
+   {
+    "id": "digital_electronics-4",
+    "difficulty": 2,
+    "question": "A 4-to-1 multiplexer needs how many select lines?",
+    "options": [
+     "1",
+     "3",
+     "2",
+     "4"
+    ],
+    "answer": 2,
+    "why": "2² = 4 inputs."
+   },
+   {
+    "id": "digital_electronics-5",
+    "difficulty": 3,
+    "question": "Setup time is…",
+    "options": [
+     "how long data must be stable before the edge",
+     "how long data must be stable after the edge",
+     "the delay from clock edge to output change",
+     "the shortest clock period the circuit allows"
+    ],
+    "answer": 0,
+    "why": "Hold time is the requirement after the edge."
+   }
+  ],
+  "iot": [
+   {
+    "id": "iot-1",
+    "difficulty": 1,
+    "question": "MQTT is…",
+    "options": [
+     "a lightweight publish/subscribe protocol",
+     "a time-series database for sensors",
+     "a microcontroller family for IoT",
+     "a low-power wireless radio standard"
+    ],
+    "answer": 0,
+    "why": "Clients publish to topics on a broker."
+   },
+   {
+    "id": "iot-2",
+    "difficulty": 1,
+    "question": "Which is a low-power, long-range IoT radio technology?",
+    "options": [
+     "NFC",
+     "HDMI",
+     "USB",
+     "LoRa"
+    ],
+    "answer": 3,
+    "why": "LoRa trades data rate for range and battery life; NFC is very short range."
+   },
+   {
+    "id": "iot-3",
+    "difficulty": 2,
+    "question": "MQTT QoS 1 guarantees delivery…",
+    "options": [
+     "in strict order",
+     "at least once",
+     "at most once",
+     "exactly once"
+    ],
+    "answer": 1,
+    "why": "QoS 2 is exactly once; QoS 0 at most once."
+   },
+   {
+    "id": "iot-4",
+    "difficulty": 2,
+    "question": "Why use deep sleep on a battery-powered IoT node?",
+    "options": [
+     "to make the Wi-Fi connection faster",
+     "to increase the radio's transmission range",
+     "to recalibrate the sensors automatically",
+     "to cut current between readings and save battery"
+    ],
+    "answer": 3,
+    "why": "Duty cycling is the main power lever."
+   },
+   {
+    "id": "iot-5",
+    "difficulty": 3,
+    "question": "A key IoT security practice is…",
+    "options": [
+     "one shared default password for all devices",
+     "unique credentials per device and TLS",
+     "an open broker so devices connect easily",
+     "disabling firmware updates once deployed"
+    ],
+    "answer": 1,
+    "why": "Default passwords enabled large botnets like Mirai."
+   }
+  ],
+  "pcb": [
+   {
+    "id": "pcb-1",
+    "difficulty": 1,
+    "question": "A via on a PCB…",
+    "options": [
+     "is a pad for probing test signals",
+     "connects traces on different layers",
+     "is a small surface-mount resistor",
+     "marks where the board is mounted"
+    ],
+    "answer": 1,
+    "why": "Through-hole, blind and buried vias exist."
+   },
+   {
+    "id": "pcb-2",
+    "difficulty": 1,
+    "question": "Gerber files are used to…",
+    "options": [
+     "store the bill of materials prices",
+     "program the microcontroller firmware",
+     "send manufacturing data to the fab",
+     "simulate the circuit before layout"
+    ],
+    "answer": 2,
+    "why": "They describe copper, mask and silkscreen layers."
+   },
+   {
+    "id": "pcb-3",
+    "difficulty": 2,
+    "question": "Decoupling capacitors should be placed…",
+    "options": [
+     "as close as possible to the IC power pins",
+     "at the edges, far away from the ICs",
+     "next to the board's main power input connector",
+     "underneath the battery holder"
+    ],
+    "answer": 0,
+    "why": "Short loops supply fast current transients."
+   },
+   {
+    "id": "pcb-4",
+    "difficulty": 2,
+    "question": "Wider traces are used mainly for…",
+    "options": [
+     "higher current",
+     "lower cost",
+     "higher frequency",
+     "lower voltage"
+    ],
+    "answer": 0,
+    "why": "Width sets resistance and temperature rise (IPC-2152)."
+   },
+   {
+    "id": "pcb-5",
+    "difficulty": 3,
+    "question": "A solid ground plane under high-speed signals helps by…",
+    "options": [
+     "adding extra capacitance that deliberately slows signal edges",
+     "giving a low-impedance return path that cuts EMI",
+     "removing the need for any vias on the board",
+     "acting as a heat sink for the signal traces"
+    ],
+    "answer": 1,
+    "why": "Return current flows directly under the trace."
+   }
+  ],
+  "verilog": [
+   {
+    "id": "verilog-1",
+    "difficulty": 1,
+    "question": "Which keyword defines a hardware block in Verilog?",
+    "options": [
+     "module",
+     "block",
+     "entity",
+     "class"
+    ],
+    "answer": 0,
+    "why": "entity is VHDL."
+   },
+   {
+    "id": "verilog-2",
+    "difficulty": 1,
+    "question": "Inside always @(posedge clk) you should use…",
+    "options": [
+     "blocking assignments (=)",
+     "continuous assignments (assign)",
+     "initial blocks with delays (#)",
+     "non-blocking assignments (<=)"
+    ],
+    "answer": 3,
+    "why": "Non-blocking models flip-flops updating together."
+   },
+   {
+    "id": "verilog-3",
+    "difficulty": 2,
+    "question": "An always @(*) block that misses the output in some branch infers…",
+    "options": [
+     "a tri-state buffer",
+     "a flip-flop",
+     "a clock divider",
+     "a latch"
+    ],
+    "answer": 3,
+    "why": "Add a default assignment or an else branch."
+   },
+   {
+    "id": "verilog-4",
+    "difficulty": 2,
+    "question": "`assign y = a & b;` describes…",
+    "options": [
+     "combinational logic",
+     "a clock generator",
+     "a testbench stimulus",
+     "a clocked register"
+    ],
+    "answer": 0,
+    "why": "Continuous assignments model combinational logic."
+   },
+   {
+    "id": "verilog-5",
+    "difficulty": 3,
+    "question": "SystemVerilog `always_ff` is preferred over plain `always` because it…",
+    "options": [
+     "is the only form that synthesis tools accept",
+     "states the intent, so tools flag non-flop logic",
+     "synthesises into faster flip-flops in silicon",
+     "removes the need to write a clock condition"
+    ],
+    "answer": 1,
+    "why": "always_comb and always_latch do the same for their intent."
+   }
+  ],
+  "vhdl": [
+   {
+    "id": "vhdl-1",
+    "difficulty": 1,
+    "question": "In VHDL, a design's ports are declared in the…",
+    "options": [
+     "package body",
+     "process",
+     "entity",
+     "architecture"
+    ],
+    "answer": 2,
+    "why": "The architecture describes behaviour."
+   },
+   {
+    "id": "vhdl-2",
+    "difficulty": 1,
+    "question": "Which type is commonly used for a single digital signal?",
+    "options": [
+     "real",
+     "std_logic",
+     "character",
+     "integer"
+    ],
+    "answer": 1,
+    "why": "std_logic supports 'U', 'X', 'Z' and other values."
+   },
+   {
+    "id": "vhdl-3",
+    "difficulty": 2,
+    "question": "A signal assigned inside a process takes its new value…",
+    "options": [
+     "only when the simulation finishes running",
+     "immediately, before the very next line of code runs",
+     "when the process suspends (after a delta cycle)",
+     "only after the next rising clock edge"
+    ],
+    "answer": 2,
+    "why": "Variables update immediately; signals do not."
+   },
+   {
+    "id": "vhdl-4",
+    "difficulty": 2,
+    "question": "rising_edge(clk) is used to…",
+    "options": [
+     "generate a free-running clock signal inside the design",
+     "describe logic triggered on the clock's rising edge",
+     "count the clock cycles since reset",
+     "reset every register at power-up"
+    ],
+    "answer": 1,
+    "why": "Use it inside a clocked process."
+   },
+   {
+    "id": "vhdl-5",
+    "difficulty": 3,
+    "question": "Why is numeric_std preferred over std_logic_arith?",
+    "options": [
+     "it lets you skip declaring signal types",
+     "it always produces faster circuits after logic synthesis",
+     "it adds floating-point types for synthesis",
+     "it is the IEEE standard with clear signed/unsigned"
+    ],
+    "answer": 3,
+    "why": "std_logic_arith is a non-standard vendor library."
+   }
+  ],
+  "cmos": [
+   {
+    "id": "cmos-1",
+    "difficulty": 1,
+    "question": "A CMOS inverter uses…",
+    "options": [
+     "one BJT and a resistor",
+     "one PMOS and one NMOS",
+     "two NMOS transistors",
+     "two PMOS transistors"
+    ],
+    "answer": 1,
+    "why": "PMOS pulls up, NMOS pulls down."
+   },
+   {
+    "id": "cmos-2",
+    "difficulty": 1,
+    "question": "Static power in ideal CMOS is low because…",
+    "options": [
+     "no direct VDD-to-ground path exists at rest",
+     "the clock stops when outputs are steady",
+     "the transistors switch off the supply voltage",
+     "both transistors are always fully on"
+    ],
+    "answer": 0,
+    "why": "Leakage still adds some static power in real devices."
+   },
+   {
+    "id": "cmos-3",
+    "difficulty": 2,
+    "question": "Dynamic power in CMOS is proportional to…",
+    "options": [
+     "V² / (C·f)",
+     "C·f / V²",
+     "α·C·V·f²",
+     "α·C·V²·f"
+    ],
+    "answer": 3,
+    "why": "Lowering supply voltage has the biggest effect."
+   },
+   {
+    "id": "cmos-4",
+    "difficulty": 2,
+    "question": "PMOS devices are usually sized wider than NMOS because…",
+    "options": [
+     "PMOS devices must carry more total current",
+     "PMOS devices switch faster than NMOS ones",
+     "hole mobility is lower than electron mobility",
+     "wider PMOS devices take up less chip area"
+    ],
+    "answer": 2,
+    "why": "Sizing balances rise and fall times."
+   },
+   {
+    "id": "cmos-5",
+    "difficulty": 3,
+    "question": "Latch-up in CMOS is caused by…",
+    "options": [
+     "too many gates connected to one output",
+     "operating the chip at a very low temperature",
+     "running the clock above its rated frequency",
+     "a parasitic PNPN structure turning on"
+    ],
+    "answer": 3,
+    "why": "Guard rings and well taps prevent it."
+   }
+  ],
+  "sta": [
+   {
+    "id": "sta-1",
+    "difficulty": 1,
+    "question": "Static Timing Analysis checks timing…",
+    "options": [
+     "without simulating input vectors",
+     "only after the chip is made",
+     "by running every test pattern",
+     "by measuring a test board"
+    ],
+    "answer": 0,
+    "why": "It analyses all paths exhaustively."
+   },
+   {
+    "id": "sta-2",
+    "difficulty": 1,
+    "question": "Positive setup slack means the path…",
+    "options": [
+     "has no clock defined",
+     "meets its setup requirement",
+     "fails its setup requirement",
+     "violates its hold time"
+    ],
+    "answer": 1,
+    "why": "Slack = required time − arrival time."
+   },
+   {
+    "id": "sta-3",
+    "difficulty": 2,
+    "question": "A hold violation is typically fixed by…",
+    "options": [
+     "removing buffers from the failing data path",
+     "lowering the clock frequency",
+     "adding delay on the fast data path",
+     "raising the clock frequency"
+    ],
+    "answer": 2,
+    "why": "Hold checks do not depend on the clock period, so slowing the clock does not help."
+   },
+   {
+    "id": "sta-4",
+    "difficulty": 2,
+    "question": "Clock skew is…",
+    "options": [
+     "the difference in clock arrival between flops",
+     "the clock's high time expressed as a fraction of its period",
+     "random cycle-to-cycle variation of the clock",
+     "the time between two rising clock edges"
+    ],
+    "answer": 0,
+    "why": "Skew can help setup and hurt hold, or the reverse."
+   },
+   {
+    "id": "sta-5",
+    "difficulty": 3,
+    "question": "A false-path constraint tells the tool to…",
+    "options": [
+     "add delay to a path to fix hold timing",
+     "allow a path several clock cycles to settle",
+     "create a generated clock on that path",
+     "ignore a path that can never be exercised"
+    ],
+    "answer": 3,
+    "why": "Multicycle paths are different: they get more cycles."
+   }
+  ],
+  "uvm": [
+   {
+    "id": "uvm-1",
+    "difficulty": 1,
+    "question": "UVM is a methodology for…",
+    "options": [
+     "drawing schematics for analogue blocks",
+     "building reusable SystemVerilog testbenches",
+     "synthesising RTL into a gate-level netlist",
+     "placing and routing standard cells"
+    ],
+    "answer": 1,
+    "why": "Universal Verification Methodology."
+   },
+   {
+    "id": "uvm-2",
+    "difficulty": 1,
+    "question": "In UVM, the driver…",
+    "options": [
+     "turns pin activity on the DUT into transactions",
+     "compares DUT outputs with expected results",
+     "collects functional coverage for the test",
+     "turns transactions into pin activity on the DUT"
+    ],
+    "answer": 3,
+    "why": "The monitor does the reverse: pins → transactions."
+   },
+   {
+    "id": "uvm-3",
+    "difficulty": 2,
+    "question": "The scoreboard's role is to…",
+    "options": [
+     "compile the RTL and testbench together",
+     "compare DUT outputs with expected results",
+     "configure the clocks and resets used during the test",
+     "generate random stimulus for the DUT"
+    ],
+    "answer": 1,
+    "why": "It often uses a reference model."
+   },
+   {
+    "id": "uvm-4",
+    "difficulty": 2,
+    "question": "Functional coverage measures…",
+    "options": [
+     "which lines of RTL were executed in simulation",
+     "how many gates the synthesised design contains",
+     "which features and scenarios tests exercised",
+     "how much power the design uses in each test"
+    ],
+    "answer": 2,
+    "why": "Covergroups and coverpoints define what to measure."
+   },
+   {
+    "id": "uvm-5",
+    "difficulty": 3,
+    "question": "Constrained-random verification is used because it…",
+    "options": [
+     "it is always much quicker to write than directed tests",
+     "removes the need for checkers and scoreboards",
+     "guarantees 100% coverage after one regression",
+     "explores many legal scenarios and finds corner cases"
+    ],
+    "answer": 3,
+    "why": "Coverage then shows what has not been hit."
+   }
+  ],
+  "fpga": [
+   {
+    "id": "fpga-1",
+    "difficulty": 1,
+    "question": "FPGA logic is implemented mainly with…",
+    "options": [
+     "programmable fuses",
+     "fixed CPU cores",
+     "analogue amplifiers",
+     "LUTs and flip-flops"
+    ],
+    "answer": 3,
+    "why": "LUTs implement any small Boolean function."
+   },
+   {
+    "id": "fpga-2",
+    "difficulty": 1,
+    "question": "A bitstream is…",
+    "options": [
+     "the configuration file loaded into the FPGA",
+     "the simulation waveform of the test bench",
+     "the timing report produced after routing",
+     "the RTL source code written for the design"
+    ],
+    "answer": 0,
+    "why": "It is generated after place-and-route."
+   },
+   {
+    "id": "fpga-3",
+    "difficulty": 2,
+    "question": "Block RAM (BRAM) is used for…",
+    "options": [
+     "generating and dividing clocks",
+     "on-chip buffers, FIFOs and memories",
+     "translating I/O voltage levels",
+     "regulating the FPGA's core supply voltage"
+    ],
+    "answer": 1,
+    "why": "Distributed RAM uses LUTs instead."
+   },
+   {
+    "id": "fpga-4",
+    "difficulty": 2,
+    "question": "Signals crossing between unrelated clock domains need…",
+    "options": [
+     "a faster clock in the receiving domain",
+     "nothing special if the logic is short",
+     "extra LUTs to buffer the signal",
+     "synchronisers or asynchronous FIFOs"
+    ],
+    "answer": 3,
+    "why": "Otherwise metastability can corrupt data."
+   },
+   {
+    "id": "fpga-5",
+    "difficulty": 3,
+    "question": "Why constrain an FPGA design with an XDC/SDC file?",
+    "options": [
+     "so tools know the clock and I/O timing to meet",
+     "so the tools can pick the cheapest FPGA part for the design",
+     "so tools can run behavioural simulation",
+     "so tools know which HDL language you used"
+    ],
+    "answer": 0,
+    "why": "Without constraints, timing closure is meaningless."
+   }
+  ],
+  "som": [
+   {
+    "id": "som-1",
+    "difficulty": 1,
+    "question": "Stress is defined as…",
+    "options": [
+     "mass per unit volume",
+     "force per unit area",
+     "force times distance",
+     "change in length per length"
+    ],
+    "answer": 1,
+    "why": "Strain is the change in length ratio."
+   },
+   {
+    "id": "som-2",
+    "difficulty": 1,
+    "question": "Stress ∝ strain within the elastic limit is…",
+    "options": [
+     "Fourier's law",
+     "Newton's law",
+     "Pascal's law",
+     "Hooke's law"
+    ],
+    "answer": 3,
+    "why": "The constant is Young's modulus E."
+   },
+   {
+    "id": "som-3",
+    "difficulty": 2,
+    "question": "Simply supported beam, central point load: maximum bending moment occurs…",
+    "options": [
+     "at mid-span",
+     "at quarter span",
+     "at the supports",
+     "equally everywhere"
+    ],
+    "answer": 0,
+    "why": "M_max = WL/4 at the centre."
+   },
+   {
+    "id": "som-4",
+    "difficulty": 2,
+    "question": "Poisson's ratio is…",
+    "options": [
+     "shear stress / shear strain",
+     "lateral strain / longitudinal strain",
+     "longitudinal strain / lateral strain",
+     "longitudinal stress / longitudinal strain"
+    ],
+    "answer": 1,
+    "why": "About 0.3 for steel."
+   },
+   {
+    "id": "som-5",
+    "difficulty": 3,
+    "question": "The flexure (bending) equation is…",
+    "options": [
+     "σ = P/A = Eε",
+     "δ = PL/AE",
+     "M/I = σ/y = E/R",
+     "T/J = τ/r = Gθ/L"
+    ],
+    "answer": 2,
+    "why": "T/J = τ/r is torsion; δ = PL/AE is axial deformation."
+   }
+  ],
+  "autocad": [
+   {
+    "id": "autocad-1",
+    "difficulty": 1,
+    "question": "Which command draws straight segments?",
+    "options": [
+     "TRIM",
+     "LAYER",
+     "LINE",
+     "HATCH"
+    ],
+    "answer": 2,
+    "why": "TRIM cuts objects at boundaries."
+   },
+   {
+    "id": "autocad-2",
+    "difficulty": 1,
+    "question": "Layers in AutoCAD are used to…",
+    "options": [
+     "organise objects and control their display",
+     "split a drawing into several smaller files",
+     "keep backup copies of earlier versions",
+     "store 3D solids separately from 2D lines"
+    ],
+    "answer": 0,
+    "why": "e.g. separate walls, dimensions and centre lines."
+   },
+   {
+    "id": "autocad-3",
+    "difficulty": 2,
+    "question": "The OFFSET command…",
+    "options": [
+     "copies objects in a rectangular grid of rows and columns",
+     "stretches objects to meet a boundary",
+     "moves objects by a set distance",
+     "makes a parallel copy at a set distance"
+    ],
+    "answer": 3,
+    "why": "Useful for walls and parallel edges."
+   },
+   {
+    "id": "autocad-4",
+    "difficulty": 2,
+    "question": "A block in AutoCAD is…",
+    "options": [
+     "a rectangular area set for printing",
+     "a named, reusable group of objects",
+     "a locked layer that cannot be edited",
+     "a 3D solid made from a 2D outline"
+    ],
+    "answer": 1,
+    "why": "Changing the definition updates every instance."
+   },
+   {
+    "id": "autocad-5",
+    "difficulty": 3,
+    "question": "Why draw at 1:1 in model space and set scale in layout viewports?",
+    "options": [
+     "layouts cannot show dimensions at all",
+     "model space drawings take up much less disk space",
+     "dimensions stay true and any print scale works",
+     "the DWG format only stores 1:1 drawings"
+    ],
+    "answer": 2,
+    "why": "Annotative scaling then keeps text readable."
+   }
+  ],
+  "solidworks": [
+   {
+    "id": "solidworks-1",
+    "difficulty": 1,
+    "question": "A SolidWorks part usually starts from…",
+    "options": [
+     "a 2D sketch that is extruded or revolved",
+     "an assembly that is broken into parts",
+     "an imported 3D mesh that is then edited",
+     "a drawing sheet with projected views"
+    ],
+    "answer": 0,
+    "why": "Sketch → feature is the core workflow."
+   },
+   {
+    "id": "solidworks-2",
+    "difficulty": 1,
+    "question": "A fully defined sketch is shown in…",
+    "options": [
+     "red lines",
+     "green lines",
+     "black lines",
+     "blue lines"
+    ],
+    "answer": 2,
+    "why": "Blue means under-defined; red means over-defined."
+   },
+   {
+    "id": "solidworks-3",
+    "difficulty": 2,
+    "question": "Mates in an assembly…",
+    "options": [
+     "create 2D drawings of the parts",
+     "assign materials to every part",
+     "set up a finite-element (FEA) study of the parts",
+     "position parts relative to each other"
+    ],
+    "answer": 3,
+    "why": "Coincident, concentric and distance are common."
+   },
+   {
+    "id": "solidworks-4",
+    "difficulty": 2,
+    "question": "Design intent means…",
+    "options": [
+     "using as many different features as possible",
+     "modelling so edits update the way you expect",
+     "leaving out dimensions until the very end",
+     "modelling as quickly as possible to a deadline"
+    ],
+    "answer": 1,
+    "why": "Choose references and relations carefully."
+   },
+   {
+    "id": "solidworks-5",
+    "difficulty": 3,
+    "question": "Configurations in SolidWorks let you…",
+    "options": [
+     "export the model to STEP and IGES formats in one step",
+     "keep several variants of a part in one file",
+     "render photo-realistic images of the part",
+     "animate how assembly parts move together"
+    ],
+    "answer": 1,
+    "why": "Design tables can drive them from Excel."
+   }
+  ],
+  "catia": [
+   {
+    "id": "catia-1",
+    "difficulty": 1,
+    "question": "Parametric CAD (CATIA, Creo, NX) means geometry is…",
+    "options": [
+     "limited to flat 2D drawings and views",
+     "driven by editable dimensions and constraints",
+     "stored as a fixed mesh of small triangles",
+     "drawn freehand without any dimensions"
+    ],
+    "answer": 1,
+    "why": "Changing a parameter updates the model."
+   },
+   {
+    "id": "catia-2",
+    "difficulty": 1,
+    "question": "CATIA's specification tree shows…",
+    "options": [
+     "the materials used for each part",
+     "the features used to build the model",
+     "the queue of drawings to be printed",
+     "the folders where the files are saved"
+    ],
+    "answer": 1,
+    "why": "Editing an early feature regenerates later ones."
+   },
+   {
+    "id": "catia-3",
+    "difficulty": 2,
+    "question": "Generative Shape Design is used mainly for…",
+    "options": [
+     "complex freeform surfaces",
+     "PCB copper layout",
+     "pipe and tube routing",
+     "sheet-metal parts with flanges only"
+    ],
+    "answer": 0,
+    "why": "Surface modelling handles shapes like car bodies."
+   },
+   {
+    "id": "catia-4",
+    "difficulty": 2,
+    "question": "A STEP file is used to…",
+    "options": [
+     "store a 2D drawing together with all its dimensions",
+     "compress rendered images of a model",
+     "save the results of a stress analysis",
+     "exchange 3D geometry between CAD systems"
+    ],
+    "answer": 3,
+    "why": "IGES is an older neutral format."
+   },
+   {
+    "id": "catia-5",
+    "difficulty": 3,
+    "question": "Why avoid referencing generated edges that may disappear later?",
+    "options": [
+     "it makes the model render much more slowly on the screen",
+     "it silently changes the units of the model",
+     "edits can break the references and fail regeneration",
+     "CATIA does not allow edges to be referenced"
+    ],
+    "answer": 2,
+    "why": "Prefer planes, sketches and stable geometry."
+   }
+  ],
+  "gdt": [
+   {
+    "id": "gdt-1",
+    "difficulty": 1,
+    "question": "GD&T is used to…",
+    "options": [
+     "choose the material for each manufactured part",
+     "draw isometric views of a finished assembly",
+     "estimate the cost of machining each feature",
+     "specify allowed variation in form and location"
+    ],
+    "answer": 3,
+    "why": "ASME Y14.5 and ISO GPS are the main standards."
+   },
+   {
+    "id": "gdt-2",
+    "difficulty": 1,
+    "question": "A datum is…",
+    "options": [
+     "the tolerance value on a dimension",
+     "the surface finish of a feature",
+     "a reference feature for measurement",
+     "the style used for dimension text"
+    ],
+    "answer": 2,
+    "why": "Datums are labelled A, B, C in order of precedence."
+   },
+   {
+    "id": "gdt-3",
+    "difficulty": 2,
+    "question": "Flatness tolerance controls…",
+    "options": [
+     "how far a surface may deviate from a plane",
+     "the angle between two neighbouring faces",
+     "the diameter of a shaft or a hole",
+     "where a hole sits relative to the datum reference frame"
+    ],
+    "answer": 0,
+    "why": "Flatness needs no datum."
+   },
+   {
+    "id": "gdt-4",
+    "difficulty": 2,
+    "question": "Position tolerance is commonly applied to…",
+    "options": [
+     "surface roughness (Ra) values",
+     "holes located from datums",
+     "paint thickness limits",
+     "material hardness ranges"
+    ],
+    "answer": 1,
+    "why": "It defines a tolerance zone around the true position."
+   },
+   {
+    "id": "gdt-5",
+    "difficulty": 3,
+    "question": "Maximum Material Condition (MMC) of a hole is…",
+    "options": [
+     "its nominal drawing size",
+     "its largest allowed size limit",
+     "its size after finishing",
+     "its smallest allowed size"
+    ],
+    "answer": 3,
+    "why": "MMC is when the most material is present; bonus tolerance grows as the hole gets bigger."
+   }
+  ],
+  "fea": [
+   {
+    "id": "fea-1",
+    "difficulty": 1,
+    "question": "FEA solves problems by…",
+    "options": [
+     "applying textbook formulas to the whole part at once",
+     "measuring strains on the part with strain gauges",
+     "splitting a part into small elements and solving each",
+     "testing several physical prototypes until one passes"
+    ],
+    "answer": 2,
+    "why": "The mesh approximates the geometry."
+   },
+   {
+    "id": "fea-2",
+    "difficulty": 1,
+    "question": "Boundary conditions in FEA are…",
+    "options": [
+     "the solver chosen for the analysis",
+     "the colours used to plot results",
+     "the size of elements in the mesh",
+     "the loads and constraints applied"
+    ],
+    "answer": 3,
+    "why": "Wrong supports give wrong results."
+   },
+   {
+    "id": "fea-3",
+    "difficulty": 2,
+    "question": "A mesh convergence study checks that…",
+    "options": [
+     "results stop changing as the mesh is refined",
+     "all elements in the mesh end up exactly the same size",
+     "the mesh looks smooth when it is plotted",
+     "the solver finishes in a reasonable time"
+    ],
+    "answer": 0,
+    "why": "It shows the answer is not a mesh artefact."
+   },
+   {
+    "id": "fea-4",
+    "difficulty": 2,
+    "question": "Von Mises stress is used to…",
+    "options": [
+     "predict elastic buckling of long, slender parts",
+     "find the natural frequencies",
+     "predict yielding of ductile materials",
+     "calculate the maximum deflection"
+    ],
+    "answer": 2,
+    "why": "Compare it with the yield strength."
+   },
+   {
+    "id": "fea-5",
+    "difficulty": 3,
+    "question": "Stress at a sharp re-entrant corner keeps rising as you refine the mesh. This means…",
+    "options": [
+     "the material model must be brittle there",
+     "the applied load was entered incorrectly",
+     "the part will certainly fail first at that corner",
+     "it is a singularity, not a real stress value"
+    ],
+    "answer": 3,
+    "why": "Model a fillet or read stress away from the corner."
+   }
+  ],
+  "cfd": [
+   {
+    "id": "cfd-1",
+    "difficulty": 1,
+    "question": "CFD stands for…",
+    "options": [
+     "Continuous Fluid Diagnostics",
+     "Computational Fluid Dynamics",
+     "Computer Flow Design",
+     "Coupled Force Distribution"
+    ],
+    "answer": 1,
+    "why": "It solves flow equations numerically."
+   },
+   {
+    "id": "cfd-2",
+    "difficulty": 1,
+    "question": "The main equations solved in CFD are the…",
+    "options": [
+     "Navier–Stokes equations",
+     "Euler–Bernoulli beam equations",
+     "Kirchhoff circuit laws",
+     "Maxwell equations"
+    ],
+    "answer": 0,
+    "why": "Plus continuity and energy equations."
+   },
+   {
+    "id": "cfd-3",
+    "difficulty": 2,
+    "question": "Reynolds number indicates whether flow is likely…",
+    "options": [
+     "steady or unsteady",
+     "laminar or turbulent",
+     "hot or cold",
+     "compressible or not"
+    ],
+    "answer": 1,
+    "why": "Re = ρVL/μ."
+   },
+   {
+    "id": "cfd-4",
+    "difficulty": 2,
+    "question": "y+ matters in CFD because it…",
+    "options": [
+     "defines the inlet velocity profile for the simulation",
+     "sets the time step for transient simulations to stay stable",
+     "fixes the density of the fluid at the inlet boundary",
+     "shows how well the wall mesh resolves the boundary layer"
+    ],
+    "answer": 3,
+    "why": "Wall functions and wall-resolved approaches need different y+."
+   },
+   {
+    "id": "cfd-5",
+    "difficulty": 3,
+    "question": "k-ε and k-ω SST are…",
+    "options": [
+     "turbulence models",
+     "solid-mechanics solvers",
+     "outlet boundary conditions",
+     "mesh element types"
+    ],
+    "answer": 0,
+    "why": "SST is often preferred for adverse pressure gradients."
+   }
+  ],
+  "thermo": [
+   {
+    "id": "thermo-1",
+    "difficulty": 1,
+    "question": "The first law of thermodynamics expresses…",
+    "options": [
+     "conservation of energy",
+     "the unattainability of absolute zero",
+     "heat flowing from cold to hot",
+     "the increase of entropy"
+    ],
+    "answer": 0,
+    "why": "ΔU = Q − W."
+   },
+   {
+    "id": "thermo-2",
+    "difficulty": 1,
+    "question": "Heat through a solid wall travels mainly by…",
+    "options": [
+     "radiation",
+     "convection",
+     "conduction",
+     "advection"
+    ],
+    "answer": 2,
+    "why": "Fourier's law governs conduction."
+   },
+   {
+    "id": "thermo-3",
+    "difficulty": 2,
+    "question": "Maximum efficiency of a heat engine between 600 K and 300 K is…",
+    "options": [
+     "50%",
+     "75%",
+     "25%",
+     "100%"
+    ],
+    "answer": 0,
+    "why": "Carnot efficiency = 1 − 300/600."
+   },
+   {
+    "id": "thermo-4",
+    "difficulty": 2,
+    "question": "Which ideal cycle models a steam power plant?",
+    "options": [
+     "Brayton",
+     "Diesel",
+     "Otto",
+     "Rankine"
+    ],
+    "answer": 3,
+    "why": "Brayton models gas turbines; Otto models petrol engines."
+   },
+   {
+    "id": "thermo-5",
+    "difficulty": 3,
+    "question": "A refrigerator's COP is…",
+    "options": [
+     "work input ÷ heat removed from the cold space",
+     "heat rejected to the room ÷ heat removed",
+     "heat removed from the cold space ÷ work input",
+     "heat removed ÷ heat rejected to the room"
+    ],
+    "answer": 2,
+    "why": "COP can be greater than 1."
+   }
+  ],
+  "materials": [
+   {
+    "id": "materials-1",
+    "difficulty": 1,
+    "question": "Ductility is the ability to…",
+    "options": [
+     "resist scratching and indentation",
+     "conduct heat through the material",
+     "deform plastically before breaking",
+     "return to shape after unloading"
+    ],
+    "answer": 2,
+    "why": "Elasticity is the return to shape."
+   },
+   {
+    "id": "materials-2",
+    "difficulty": 1,
+    "question": "Steel is an alloy mainly of…",
+    "options": [
+     "iron and carbon",
+     "copper and tin",
+     "copper and zinc",
+     "aluminium and magnesium"
+    ],
+    "answer": 0,
+    "why": "Brass is copper and zinc; bronze is copper and tin."
+   },
+   {
+    "id": "materials-3",
+    "difficulty": 2,
+    "question": "Quenching steel from the austenite region forms…",
+    "options": [
+     "pearlite, soft and ductile",
+     "martensite, hard and brittle",
+     "cementite, along grain edges",
+     "ferrite, soft and magnetic"
+    ],
+    "answer": 1,
+    "why": "Tempering then improves toughness."
+   },
+   {
+    "id": "materials-4",
+    "difficulty": 2,
+    "question": "Fatigue failure is caused by…",
+    "options": [
+     "repeated loading below the ultimate strength",
+     "one load above the ultimate strength",
+     "slow deformation at high temperature",
+     "chemical attack from the environment alone"
+    ],
+    "answer": 0,
+    "why": "An S–N curve describes fatigue life."
+   },
+   {
+    "id": "materials-5",
+    "difficulty": 3,
+    "question": "Creep is most significant…",
+    "options": [
+     "in brittle materials loaded in compression",
+     "at high temperature under sustained load",
+     "at very low temperature under impact",
+     "under rapid cyclic loading at room temperature"
+    ],
+    "answer": 1,
+    "why": "Typically above about 0.4 × melting point (in kelvin)."
+   }
+  ],
+  "manufacturing": [
+   {
+    "id": "manufacturing-1",
+    "difficulty": 1,
+    "question": "Turning on a lathe mainly produces…",
+    "options": [
+     "flat sheets",
+     "welded frames",
+     "moulded plastics",
+     "cylindrical parts"
+    ],
+    "answer": 3,
+    "why": "The workpiece rotates against a cutting tool."
+   },
+   {
+    "id": "manufacturing-2",
+    "difficulty": 1,
+    "question": "Which process pours molten metal into a mould?",
+    "options": [
+     "drawing",
+     "milling",
+     "forging",
+     "casting"
+    ],
+    "answer": 3,
+    "why": "Forging shapes solid metal with compressive force."
+   },
+   {
+    "id": "manufacturing-3",
+    "difficulty": 2,
+    "question": "CNC machines are programmed mainly with…",
+    "options": [
+     "G-code",
+     "VHDL",
+     "ladder logic",
+     "SQL"
+    ],
+    "answer": 0,
+    "why": "G-codes move the tool; M-codes control machine functions. Ladder logic is for PLCs."
+   },
+   {
+    "id": "manufacturing-4",
+    "difficulty": 2,
+    "question": "Compared with casting, forging generally gives…",
+    "options": [
+     "a cheaper part in small batches",
+     "more complex internal cavities",
+     "better grain flow and strength",
+     "a finer as-made surface finish"
+    ],
+    "answer": 2,
+    "why": "Grain follows the part shape."
+   },
+   {
+    "id": "manufacturing-5",
+    "difficulty": 3,
+    "question": "Raising cutting speed in machining generally…",
+    "options": [
+     "has no effect on tool life",
+     "removes heat from the cut",
+     "shortens tool life",
+     "lengthens tool life"
+    ],
+    "answer": 2,
+    "why": "Taylor's equation: VTⁿ = C."
+   }
+  ],
+  "som_civil": [
+   {
+    "id": "som_civil-1",
+    "difficulty": 1,
+    "question": "A cantilever beam is…",
+    "options": [
+     "fixed against rotation at both ends",
+     "fixed at one end, free at the other",
+     "supported on three or more points",
+     "simply supported at both of its ends"
+    ],
+    "answer": 1,
+    "why": "The maximum moment is at the fixed support."
+   },
+   {
+    "id": "som_civil-2",
+    "difficulty": 1,
+    "question": "Simply supported beam, UDL w over span L: maximum bending moment is…",
+    "options": [
+     "wL²/8",
+     "wL/4",
+     "wL²/2",
+     "wL²/12"
+    ],
+    "answer": 0,
+    "why": "wL²/12 is a fixed-end moment; wL²/2 is a cantilever's."
+   },
+   {
+    "id": "som_civil-3",
+    "difficulty": 2,
+    "question": "A structure is statically indeterminate when…",
+    "options": [
+     "it has too few supports to stay in place",
+     "equilibrium alone cannot give all reactions",
+     "it carries no external load at all",
+     "it can move as a mechanism under load"
+    ],
+    "answer": 1,
+    "why": "Compatibility conditions are also needed."
+   },
+   {
+    "id": "som_civil-4",
+    "difficulty": 2,
+    "question": "The point of contraflexure is where…",
+    "options": [
+     "deflection is at its maximum",
+     "bending moment changes sign",
+     "the beam is supported",
+     "shear force is at its maximum"
+    ],
+    "answer": 1,
+    "why": "It occurs in overhanging and continuous beams."
+   },
+   {
+    "id": "som_civil-5",
+    "difficulty": 3,
+    "question": "The moment distribution (Hardy Cross) method analyses…",
+    "options": [
+     "soil pressure on retaining walls",
+     "continuous beams and rigid frames",
+     "cable-stayed bridge cables only",
+     "pin-jointed trusses only"
+    ],
+    "answer": 1,
+    "why": "It distributes unbalanced joint moments iteratively."
+   }
+  ],
+  "rcc": [
+   {
+    "id": "rcc-1",
+    "difficulty": 1,
+    "question": "In RC beams, steel bars are placed mainly to resist…",
+    "options": [
+     "shrinkage",
+     "torsion",
+     "compression",
+     "tension"
+    ],
+    "answer": 3,
+    "why": "Concrete is weak in tension."
+   },
+   {
+    "id": "rcc-2",
+    "difficulty": 1,
+    "question": "M25 concrete has a characteristic strength of…",
+    "options": [
+     "2.5 N/mm² at 28 days",
+     "25 N/mm² at 28 days",
+     "250 N/mm² at 28 days",
+     "25 N/mm² at 7 days"
+    ],
+    "answer": 1,
+    "why": "Measured on 150 mm cubes."
+   },
+   {
+    "id": "rcc-3",
+    "difficulty": 2,
+    "question": "Partial safety factor for steel in IS 456 limit state design is…",
+    "options": [
+     "1.0",
+     "1.3",
+     "1.5",
+     "1.15"
+    ],
+    "answer": 3,
+    "why": "For concrete it is 1.5."
+   },
+   {
+    "id": "rcc-4",
+    "difficulty": 2,
+    "question": "Stirrups in a beam mainly resist…",
+    "options": [
+     "axial load",
+     "settlement",
+     "shear",
+     "bending"
+    ],
+    "answer": 2,
+    "why": "They also hold the longitudinal bars in place."
+   },
+   {
+    "id": "rcc-5",
+    "difficulty": 3,
+    "question": "An under-reinforced section is preferred because…",
+    "options": [
+     "steel yields first, giving warning before failure",
+     "it uses more steel, so it is always stronger",
+     "concrete crushes first, which is easier to see",
+     "it has no deflection under the service load"
+    ],
+    "answer": 0,
+    "why": "Over-reinforced sections fail suddenly in compression."
+   }
+  ],
+  "is_codes": [
+   {
+    "id": "is_codes-1",
+    "difficulty": 1,
+    "question": "Which Indian Standard covers plain and reinforced concrete?",
+    "options": [
+     "IS 875",
+     "IS 1893",
+     "IS 456",
+     "IS 800"
+    ],
+    "answer": 2,
+    "why": "IS 800 is for steel structures."
+   },
+   {
+    "id": "is_codes-2",
+    "difficulty": 1,
+    "question": "IS 875 deals with…",
+    "options": [
+     "soil testing procedures",
+     "design loads, including wind",
+     "concrete mix proportioning",
+     "steel structure design"
+    ],
+    "answer": 1,
+    "why": "Part 3 covers wind loads."
+   },
+   {
+    "id": "is_codes-3",
+    "difficulty": 2,
+    "question": "Earthquake-resistant design criteria in India are in…",
+    "options": [
+     "IS 10262",
+     "IS 2720",
+     "IS 456",
+     "IS 1893"
+    ],
+    "answer": 3,
+    "why": "IS 13920 covers ductile detailing."
+   },
+   {
+    "id": "is_codes-4",
+    "difficulty": 2,
+    "question": "Concrete mix proportioning guidelines are in…",
+    "options": [
+     "IS 10262",
+     "IS 1893 (Part 1)",
+     "IS 2720",
+     "IS 875"
+    ],
+    "answer": 0,
+    "why": "IS 2720 covers soil testing."
+   },
+   {
+    "id": "is_codes-5",
+    "difficulty": 3,
+    "question": "IS 13920 is used for…",
+    "options": [
+     "ductile detailing of RC in seismic zones",
+     "design of liquid-retaining tanks",
+     "design of steel road bridges and plate girders",
+     "design of flexible road pavements"
+    ],
+    "answer": 0,
+    "why": "It specifies confinement and anchorage requirements."
+   }
+  ],
+  "staad": [
+   {
+    "id": "staad-1",
+    "difficulty": 1,
+    "question": "STAAD.Pro is mainly used for…",
+    "options": [
+     "project scheduling",
+     "structural analysis and design",
+     "land surveying",
+     "architectural rendering"
+    ],
+    "answer": 1,
+    "why": "It analyses frames, trusses and plates."
+   },
+   {
+    "id": "staad-2",
+    "difficulty": 1,
+    "question": "Loads in STAAD.Pro are defined as…",
+    "options": [
+     "tasks and milestones",
+     "sketches and features",
+     "load cases and combinations",
+     "layers and line types"
+    ],
+    "answer": 2,
+    "why": "Combinations apply partial safety factors."
+   },
+   {
+    "id": "staad-3",
+    "difficulty": 2,
+    "question": "Before assigning loads you must define…",
+    "options": [
+     "the render style and camera position",
+     "geometry, properties, supports and materials",
+     "the unit cost rates for each structural item in the model",
+     "the report layout and page header text"
+    ],
+    "answer": 1,
+    "why": "Analysis needs a complete, stable model."
+   },
+   {
+    "id": "staad-4",
+    "difficulty": 2,
+    "question": "STAAD reports instability at a node. A likely cause is…",
+    "options": [
+     "members drawn in more than one colour",
+     "too many load combinations defined in the input file",
+     "a missing support or release forming a mechanism",
+     "using metric units instead of imperial units"
+    ],
+    "answer": 2,
+    "why": "Check supports, releases and disconnected members."
+   },
+   {
+    "id": "staad-5",
+    "difficulty": 3,
+    "question": "P-Delta analysis accounts for…",
+    "options": [
+     "dynamic gusts of wind acting on the upper part of a tall frame",
+     "thermal expansion of members on hot days",
+     "extra moments from axial load on the deflected shape",
+     "uneven settlement of the soil under footings"
+    ],
+    "answer": 2,
+    "why": "It is a second-order effect, important for tall frames."
+   }
+  ],
+  "etabs": [
+   {
+    "id": "etabs-1",
+    "difficulty": 1,
+    "question": "ETABS is designed mainly for…",
+    "options": [
+     "roads",
+     "bridges",
+     "PCBs",
+     "buildings"
+    ],
+    "answer": 3,
+    "why": "It is specialised for multi-storey buildings."
+   },
+   {
+    "id": "etabs-2",
+    "difficulty": 1,
+    "question": "Diaphragms in ETABS model…",
+    "options": [
+     "the soil layers below the building foundation",
+     "the direction and pressure of the design wind",
+     "the cross-section sizes of all the columns",
+     "slabs that carry lateral load to frames and walls"
+    ],
+    "answer": 3,
+    "why": "Rigid or semi-rigid diaphragms are common."
+   },
+   {
+    "id": "etabs-3",
+    "difficulty": 2,
+    "question": "Response spectrum analysis in ETABS is used for…",
+    "options": [
+     "fire design",
+     "thermal design",
+     "seismic design",
+     "cost estimation"
+    ],
+    "answer": 2,
+    "why": "It uses the code design spectrum (e.g. IS 1893)."
+   },
+   {
+    "id": "etabs-4",
+    "difficulty": 2,
+    "question": "Storey drift is checked to…",
+    "options": [
+     "size the foundations below",
+     "confirm the concrete grade used in each storey",
+     "limit relative sway between floors",
+     "count the columns on each floor"
+    ],
+    "answer": 2,
+    "why": "IS 1893 limits drift to 0.004 × storey height."
+   },
+   {
+    "id": "etabs-5",
+    "difficulty": 3,
+    "question": "SAFE, used with ETABS, is mainly for designing…",
+    "options": [
+     "retaining walls",
+     "steel connections",
+     "slabs and foundations",
+     "beams and columns only"
+    ],
+    "answer": 2,
+    "why": "Floor slabs and mat foundations."
+   }
+  ],
+  "surveying": [
+   {
+    "id": "surveying-1",
+    "difficulty": 1,
+    "question": "An auto level is used to measure…",
+    "options": [
+     "soil strength",
+     "differences in elevation",
+     "slope distances",
+     "horizontal angles"
+    ],
+    "answer": 1,
+    "why": "Readings are taken on a levelling staff."
+   },
+   {
+    "id": "surveying-2",
+    "difficulty": 1,
+    "question": "A total station measures…",
+    "options": [
+     "positions using satellite signals only",
+     "moisture content of the soil surface",
+     "elevations using a bubble and staff",
+     "angles and distances electronically"
+    ],
+    "answer": 3,
+    "why": "It combines a theodolite with EDM."
+   },
+   {
+    "id": "surveying-3",
+    "difficulty": 2,
+    "question": "A benchmark is…",
+    "options": [
+     "a point of known elevation",
+     "a type of measuring chain",
+     "the first traverse station",
+     "the scale of a survey map"
+    ],
+    "answer": 0,
+    "why": "Reduced levels are calculated from it."
+   },
+   {
+    "id": "surveying-4",
+    "difficulty": 2,
+    "question": "Closing error in a closed traverse is…",
+    "options": [
+     "the average slope of the surveyed ground",
+     "the error from an uncalibrated instrument",
+     "the difference between two map scales",
+     "the gap between computed and known end points"
+    ],
+    "answer": 3,
+    "why": "It is distributed using Bowditch's or the transit rule."
+   },
+   {
+    "id": "surveying-5",
+    "difficulty": 3,
+    "question": "The arithmetic check in the rise-and-fall method is…",
+    "options": [
+     "ΣBS − ΣFS = ΣRise + ΣFall = Last RL − First RL",
+     "ΣBS − ΣIS = ΣRise − ΣFall = First RL − Last RL",
+     "ΣBS − ΣFS = ΣRise − ΣFall = Last RL − First RL",
+     "ΣBS + ΣFS = ΣRise + ΣFall = Last RL + First RL"
+    ],
+    "answer": 2,
+    "why": "It verifies the reduced-level calculations."
+   }
+  ],
+  "geotech": [
+   {
+    "id": "geotech-1",
+    "difficulty": 1,
+    "question": "Soil bearing capacity is…",
+    "options": [
+     "the total weight of soil above a point",
+     "the rate at which water seeps through",
+     "the maximum pressure before shear failure",
+     "the amount of water held in the pores"
+    ],
+    "answer": 2,
+    "why": "Safe bearing capacity includes a factor of safety."
+   },
+   {
+    "id": "geotech-2",
+    "difficulty": 1,
+    "question": "The Standard Penetration Test gives the…",
+    "options": [
+     "permeability",
+     "N-value",
+     "pH value",
+     "liquid limit"
+    ],
+    "answer": 1,
+    "why": "Blows for 300 mm of penetration."
+   },
+   {
+    "id": "geotech-3",
+    "difficulty": 2,
+    "question": "Consolidation of clay is…",
+    "options": [
+     "swelling of the clay when it gets wet",
+     "loss of strength during an earthquake",
+     "slow volume loss as pore water drains",
+     "instant compaction by vibrating rollers"
+    ],
+    "answer": 2,
+    "why": "It causes long-term settlement."
+   },
+   {
+    "id": "geotech-4",
+    "difficulty": 2,
+    "question": "Atterberg limits classify fine soils using…",
+    "options": [
+     "liquid, plastic and shrinkage limits",
+     "grain size from a sieve analysis",
+     "the colour and smell of the soil",
+     "SPT blow counts recorded at several depths"
+    ],
+    "answer": 0,
+    "why": "Plasticity index = LL − PL."
+   },
+   {
+    "id": "geotech-5",
+    "difficulty": 3,
+    "question": "Effective stress is…",
+    "options": [
+     "total stress minus pore water pressure",
+     "total stress times the void ratio",
+     "pore water pressure minus the total stress",
+     "total stress plus pore water pressure"
+    ],
+    "answer": 0,
+    "why": "Terzaghi's principle: σ' = σ − u."
+   }
+  ],
+  "construction_mgmt": [
+   {
+    "id": "construction_mgmt-1",
+    "difficulty": 1,
+    "question": "The critical path in a project network is…",
+    "options": [
+     "the shortest path from start to finish",
+     "the cheapest sequence of activities",
+     "the path with the most risky tasks",
+     "the longest path, setting the minimum duration"
+    ],
+    "answer": 3,
+    "why": "Activities on it have zero float."
+   },
+   {
+    "id": "construction_mgmt-2",
+    "difficulty": 1,
+    "question": "A Gantt chart shows…",
+    "options": [
+     "activities against time",
+     "costs against budget",
+     "loads against capacity",
+     "soil against depth"
+    ],
+    "answer": 0,
+    "why": "Bars show start, duration and finish."
+   },
+   {
+    "id": "construction_mgmt-3",
+    "difficulty": 2,
+    "question": "Total float of an activity is…",
+    "options": [
+     "how much the activity costs to complete",
+     "how many workers the activity needs each day",
+     "how long the activity takes from its start to its end",
+     "how long it can slip without delaying the project"
+    ],
+    "answer": 3,
+    "why": "Float = LS − ES."
+   },
+   {
+    "id": "construction_mgmt-4",
+    "difficulty": 2,
+    "question": "PERT differs from CPM because PERT…",
+    "options": [
+     "ignores the dependencies between project activities",
+     "uses three time estimates for uncertainty",
+     "plans costs only, never durations",
+     "has no critical path to identify"
+    ],
+    "answer": 1,
+    "why": "te = (o + 4m + p) / 6."
+   },
+   {
+    "id": "construction_mgmt-5",
+    "difficulty": 3,
+    "question": "Crashing a project means…",
+    "options": [
+     "cancelling low-priority activities to save time",
+     "lowering the quality standard to finish sooner",
+     "delaying non-critical tasks to free resources",
+     "shortening critical activities at extra cost"
+    ],
+    "answer": 3,
+    "why": "Crash the cheapest critical activity first."
+   }
+  ],
+  "bim": [
+   {
+    "id": "bim-1",
+    "difficulty": 1,
+    "question": "BIM stands for…",
+    "options": [
+     "Building Information Modelling",
+     "Building Integrated Materials",
+     "Basic Infrastructure Mapping",
+     "Beam Interaction Method"
+    ],
+    "answer": 0,
+    "why": "Models carry data, not just geometry."
+   },
+   {
+    "id": "bim-2",
+    "difficulty": 1,
+    "question": "Revit is…",
+    "options": [
+     "a BIM tool for architecture, structure and MEP",
+     "a GIS tool for mapping land and utilities",
+     "a structural solver for frames and trusses",
+     "a scheduling tool for construction tasks"
+    ],
+    "answer": 0,
+    "why": "Families define reusable components."
+   },
+   {
+    "id": "bim-3",
+    "difficulty": 2,
+    "question": "Clash detection in BIM finds…",
+    "options": [
+     "errors in the original site survey readings",
+     "items where the actual cost has exceeded the budget",
+     "elements from different disciplines intersecting",
+     "concrete grades that do not meet the code"
+    ],
+    "answer": 2,
+    "why": "e.g. a duct running through a beam."
+   },
+   {
+    "id": "bim-4",
+    "difficulty": 2,
+    "question": "IFC is…",
+    "options": [
+     "an open format for exchanging BIM data",
+     "a rendering engine for BIM models",
+     "a Revit add-in used for structural steel design",
+     "an Indian design code for buildings"
+    ],
+    "answer": 0,
+    "why": "Industry Foundation Classes."
+   },
+   {
+    "id": "bim-5",
+    "difficulty": 3,
+    "question": "4D and 5D BIM add…",
+    "options": [
+     "colour and texture",
+     "structure and MEP",
+     "two spatial axes",
+     "schedule and cost"
+    ],
+    "answer": 3,
+    "why": "Elements are linked to the programme and quantities."
+   }
+  ],
+  "estimation": [
+   {
+    "id": "estimation-1",
+    "difficulty": 1,
+    "question": "A Bill of Quantities (BOQ) lists…",
+    "options": [
+     "work items with quantities and rates",
+     "drawings with their revision numbers",
+     "workers with their daily attendance",
+     "soil test results for each borehole"
+    ],
+    "answer": 0,
+    "why": "It is the basis for tenders."
+   },
+   {
+    "id": "estimation-2",
+    "difficulty": 1,
+    "question": "Concrete quantity is measured in…",
+    "options": [
+     "running metres",
+     "kilograms",
+     "cubic metres",
+     "square metres"
+    ],
+    "answer": 2,
+    "why": "Plastering is measured in square metres."
+   },
+   {
+    "id": "estimation-3",
+    "difficulty": 2,
+    "question": "Rate analysis finds…",
+    "options": [
+     "the time each activity will take",
+     "the cost per unit of an item of work",
+     "the profit margin of the contractor",
+     "the total quantity of each material for the project"
+    ],
+    "answer": 1,
+    "why": "Materials, labour, equipment, overheads and profit are added up."
+   },
+   {
+    "id": "estimation-4",
+    "difficulty": 2,
+    "question": "Dry volume of concrete is taken as about 1.54 × wet volume because…",
+    "options": [
+     "one-third is always wasted on site",
+     "reinforcing steel takes up extra space",
+     "cement expands in volume as it reacts with the water",
+     "voids fill and materials bulk when mixed"
+    ],
+    "answer": 3,
+    "why": "It is a common rule of thumb."
+   },
+   {
+    "id": "estimation-5",
+    "difficulty": 3,
+    "question": "The centre-line method for walls uses…",
+    "options": [
+     "external length × width × height, with no adjustment at all",
+     "internal length × width × height plus all openings",
+     "centre-line length × width × height, adjusted at joints",
+     "floor area of each room × wall height × thickness"
+    ],
+    "answer": 2,
+    "why": "Deduct half the wall width at each T-junction."
+   }
+  ]
+ }
+}

@@ -1,0 +1,26 @@
+{
+ "username": "stu0010",
+ "repos": [
+  {
+   "name": "p-microservices",
+   "description": "Two-service app with message queue, compose and CI/CD",
+   "languages": {
+    "Shell": 15032
+   },
+   "topics": [],
+   "dependencies": [],
+   "pushed_year": 2026,
+   "fork": false,
+   "stars": 7
+  },
+  {
+   "name": "awesome-list-fork",
+   "description": "forked list",
+   "languages": {
+    "Markdown": 1
+   },
+   "fork": true,
+   "pushed_year": 2026
+  }
+ ]
+}

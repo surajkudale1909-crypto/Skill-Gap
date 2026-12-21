@@ -1,0 +1,26 @@
+{
+ "username": "stu0007",
+ "repos": [
+  {
+   "name": "p-fullstack",
+   "description": "Full-stack campus marketplace (React + Node + MongoDB)",
+   "languages": {
+    "JavaScript": 28815
+   },
+   "topics": [],
+   "dependencies": [],
+   "pushed_year": 2026,
+   "fork": false,
+   "stars": 8
+  },
+  {
+   "name": "awesome-list-fork",
+   "description": "forked list",
+   "languages": {
+    "Markdown": 1
+   },
+   "fork": true,
+   "pushed_year": 2026
+  }
+ ]
+}

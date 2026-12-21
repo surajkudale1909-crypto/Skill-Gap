@@ -1,0 +1,12 @@
+# Render Blueprint: on render.com choose New -> Blueprint, pick this repository, and click Apply.
+services:
+  - type: web
+    name: skillgap
+    runtime: python
+    plan: free                      # sleeps after 15 min idle; change to "starter" to keep it always on
+    buildCommand: pip install -r requirements.txt
+    startCommand: uvicorn server.main:app --host 0.0.0.0 --port $PORT
+    healthCheckPath: /api/meta
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.11.9

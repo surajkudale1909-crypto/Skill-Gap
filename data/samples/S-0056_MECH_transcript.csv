@@ -1,0 +1,17 @@
+code,name,grade,semester,year
+FY101,Programming for Problem Solving (C),B+,1,2024
+FY102,Engineering Mechanics,A,1,2024
+FY103,Engineering Graphics & CAD,B,2,2024
+FY104,Basic Electrical & Electronics,B+,2,2024
+FY105,Engineering Mathematics & Statistics,A,2,2024
+FY106,Professional Communication,B+,1,2024
+ME201,Strength of Materials,B+,3,2025
+ME202,Engineering Thermodynamics,B,3,2025
+ME203,Manufacturing Processes,A,4,2025
+ME204,Material Science & Metallurgy,B+,4,2025
+ME205,Machine Drawing & CAD Lab,B+,4,2025
+ME301,Design of Machine Elements,B+,5,2026
+ME302,Heat Transfer & Fluid Mechanics,A+,5,2026
+ME303,Finite Element Methods (Elective),B,6,2026
+ME304,Industrial Engineering,B+,6,2026
+ME305,Mechatronics,B+,6,2026

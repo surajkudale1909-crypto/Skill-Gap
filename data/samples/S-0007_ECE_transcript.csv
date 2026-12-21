@@ -1,0 +1,16 @@
+code,name,grade,semester,year
+FY101,Programming for Problem Solving (C),P,1,2023
+FY102,Engineering Mechanics,P,1,2023
+FY103,Engineering Graphics & CAD,P,2,2023
+FY104,Basic Electrical & Electronics,C,2,2023
+FY105,Engineering Mathematics & Statistics,P,2,2023
+FY106,Professional Communication,P,1,2023
+EC201,Analog Circuits,B,3,2024
+EC202,Digital System Design,A,3,2024
+EC203,Signals & Systems,P,3,2024
+EC204,Microprocessors & Microcontrollers,P,4,2024
+EC205,Digital Signal Processing,B,5,2025
+EC206,VLSI Design,B,5,2025
+EC301,Embedded Systems,C,6,2025
+EC302,IoT Systems (Elective),C,7,2026
+EC303,Data Structures using C++,B,4,2024

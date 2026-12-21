@@ -1,0 +1,88 @@
+{
+  "notes": "Role catalogue. 'market' is the HIDDEN generator distribution used only by scripts/generate_synthetic.py to write synthetic job descriptions: skill -> [probability a JD mentions it, probability it is listed as required (vs preferred) when mentioned, typical expected level 1-4]. The platform never reads 'market' at runtime: role profiles are re-learned from the JD text, and evaluation compares the learned profile against this hidden truth.",
+  "roles": [
+    {
+      "id": "backend_dev", "title": "Backend Software Engineer", "branches": ["CSE", "IT", "ECE"],
+      "titles": ["Backend Developer", "Software Engineer - Backend", "Associate Software Engineer", "Java/Python Backend Engineer"],
+      "market": {
+        "dsa": [0.75, 0.85, 3], "oop": [0.6, 0.8, 3], "python": [0.5, 0.6, 3], "java": [0.55, 0.65, 3],
+        "sql": [0.8, 0.85, 2], "rest_api": [0.75, 0.8, 3], "git": [0.7, 0.7, 2], "spring_boot": [0.35, 0.55, 2],
+        "django": [0.25, 0.4, 2], "fastapi": [0.15, 0.35, 2], "nodejs": [0.2, 0.4, 2], "docker": [0.45, 0.35, 2],
+        "linux": [0.4, 0.4, 2], "dbms": [0.45, 0.6, 2], "postgresql": [0.3, 0.35, 2], "mongodb": [0.25, 0.3, 2],
+        "microservices": [0.3, 0.3, 2], "testing": [0.35, 0.4, 2], "aws": [0.35, 0.25, 1], "system_design": [0.3, 0.3, 2],
+        "ci_cd": [0.2, 0.2, 1], "communication": [0.4, 0.5, 2], "agile": [0.25, 0.2, 1]
+      }
+    },
+    {
+      "id": "data_analyst", "title": "Data Analyst", "branches": ["CSE", "IT", "ECE", "MECH", "CIVIL"],
+      "titles": ["Data Analyst", "Business Analyst - Data", "Junior Data Analyst", "Analytics Associate"],
+      "market": {
+        "sql": [0.9, 0.9, 3], "excel": [0.8, 0.8, 3], "python": [0.65, 0.6, 2], "pandas": [0.5, 0.5, 2],
+        "statistics": [0.7, 0.75, 2], "power_bi": [0.55, 0.5, 2], "tableau": [0.45, 0.4, 2], "data_viz": [0.65, 0.6, 2],
+        "communication": [0.6, 0.6, 3], "numpy": [0.2, 0.3, 1], "ml": [0.2, 0.15, 1], "problem_solving": [0.4, 0.5, 2],
+        "dbms": [0.2, 0.3, 1], "spark": [0.1, 0.15, 1]
+      }
+    },
+    {
+      "id": "ml_engineer", "title": "Machine Learning Engineer", "branches": ["CSE", "IT", "ECE"],
+      "titles": ["Machine Learning Engineer", "AI/ML Engineer", "Junior Data Scientist", "ML Engineer - Graduate"],
+      "market": {
+        "python": [0.95, 0.95, 3], "ml": [0.9, 0.9, 3], "dl": [0.65, 0.6, 2], "statistics": [0.55, 0.6, 2],
+        "sklearn": [0.5, 0.5, 2], "pytorch": [0.5, 0.45, 2], "tensorflow": [0.45, 0.4, 2], "pandas": [0.55, 0.5, 2],
+        "numpy": [0.5, 0.45, 2], "sql": [0.45, 0.4, 2], "nlp": [0.35, 0.3, 2], "cv": [0.3, 0.3, 2], "genai": [0.35, 0.3, 2],
+        "mlops": [0.3, 0.25, 1], "docker": [0.3, 0.2, 1], "git": [0.4, 0.4, 2], "data_viz": [0.25, 0.2, 2],
+        "dsa": [0.3, 0.4, 2], "aws": [0.2, 0.15, 1], "spark": [0.15, 0.15, 1]
+      }
+    },
+    {
+      "id": "devops", "title": "DevOps / Cloud Engineer", "branches": ["CSE", "IT"],
+      "titles": ["DevOps Engineer", "Cloud Engineer - Associate", "Site Reliability Engineer (Graduate)", "Platform Engineer"],
+      "market": {
+        "linux": [0.9, 0.9, 3], "docker": [0.85, 0.8, 3], "kubernetes": [0.7, 0.6, 2], "aws": [0.7, 0.65, 2],
+        "azure": [0.3, 0.3, 2], "gcp": [0.2, 0.25, 2], "ci_cd": [0.8, 0.75, 3], "git": [0.75, 0.75, 2],
+        "terraform": [0.55, 0.45, 2], "python": [0.5, 0.45, 2],
+        "microservices": [0.2, 0.2, 1], "testing": [0.15, 0.15, 1], "communication": [0.3, 0.4, 2], "agile": [0.25, 0.2, 1]
+      }
+    },
+    {
+      "id": "embedded", "title": "Embedded Systems Engineer", "branches": ["ECE", "EEE", "CSE"],
+      "titles": ["Embedded Software Engineer", "Firmware Engineer - Graduate", "Embedded Systems Engineer", "IoT Firmware Developer"],
+      "market": {
+        "c": [0.9, 0.9, 3], "embedded_c": [0.75, 0.8, 3], "microcontrollers": [0.85, 0.85, 3], "rtos": [0.6, 0.55, 2],
+        "comm_protocols": [0.75, 0.7, 3], "digital_electronics": [0.5, 0.6, 2], "analog": [0.3, 0.35, 2], "cpp": [0.4, 0.35, 2],
+        "pcb": [0.3, 0.25, 1], "linux": [0.35, 0.3, 2], "raspberry_pi": [0.2, 0.2, 1], "iot": [0.3, 0.25, 2], "python": [0.3, 0.2, 1],
+        "git": [0.35, 0.3, 2], "circuit_sim": [0.15, 0.15, 1], "signal_processing": [0.15, 0.15, 1], "arduino": [0.15, 0.1, 1],
+        "problem_solving": [0.3, 0.4, 2]
+      }
+    },
+    {
+      "id": "vlsi", "title": "VLSI Design & Verification Engineer", "branches": ["ECE", "EEE"],
+      "titles": ["ASIC Design Engineer - Graduate", "Design Verification Engineer", "VLSI Trainee Engineer", "RTL Design Engineer"],
+      "market": {
+        "verilog": [0.95, 0.95, 3], "digital_electronics": [0.85, 0.9, 3], "uvm": [0.55, 0.5, 2], "cmos": [0.6, 0.6, 2],
+        "sta": [0.5, 0.45, 2], "fpga": [0.45, 0.4, 2], "vhdl": [0.25, 0.2, 2], "analog": [0.3, 0.3, 2], "linux": [0.4, 0.35, 2],
+        "python": [0.3, 0.2, 1], "c": [0.25, 0.2, 1], "problem_solving": [0.3, 0.4, 2], "communication": [0.25, 0.3, 2]
+      }
+    },
+    {
+      "id": "mech_design", "title": "Mechanical Design Engineer", "branches": ["MECH"],
+      "titles": ["Design Engineer - Mechanical", "Graduate Engineer Trainee (Design)", "CAD Design Engineer", "Product Design Engineer"],
+      "market": {
+        "solidworks": [0.6, 0.6, 3], "catia": [0.45, 0.45, 3], "autocad": [0.6, 0.6, 2], "gdt": [0.65, 0.65, 2],
+        "som": [0.6, 0.7, 3], "fea": [0.5, 0.45, 2], "materials": [0.45, 0.45, 2], "manufacturing": [0.6, 0.55, 2],
+        "thermo": [0.3, 0.3, 2], "cfd": [0.2, 0.2, 1], "lean": [0.2, 0.15, 1], "matlab": [0.15, 0.1, 1],
+        "communication": [0.4, 0.45, 2], "problem_solving": [0.35, 0.4, 2], "excel": [0.2, 0.2, 1]
+      }
+    },
+    {
+      "id": "civil_structural", "title": "Civil Structural / Site Engineer", "branches": ["CIVIL"],
+      "titles": ["Structural Engineer - Graduate", "Site Engineer", "Junior Structural Design Engineer", "Graduate Engineer Trainee (Civil)"],
+      "market": {
+        "som_civil": [0.75, 0.8, 3], "rcc": [0.7, 0.75, 3], "staad": [0.6, 0.55, 2], "etabs": [0.45, 0.4, 2],
+        "autocad": [0.8, 0.75, 2], "is_codes": [0.6, 0.6, 2], "estimation": [0.55, 0.5, 2], "surveying": [0.35, 0.35, 2],
+        "bim": [0.3, 0.25, 1], "geotech": [0.3, 0.3, 2], "construction_mgmt": [0.45, 0.4, 2], "excel": [0.35, 0.3, 2],
+        "communication": [0.4, 0.45, 2], "som": [0.2, 0.3, 2]
+      }
+    }
+  ]
+}

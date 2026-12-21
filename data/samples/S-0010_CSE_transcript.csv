@@ -1,0 +1,20 @@
+code,name,grade,semester,year
+FY101,Programming for Problem Solving (C),A,1,2024
+FY102,Engineering Mechanics,B+,1,2024
+FY103,Engineering Graphics & CAD,O,2,2024
+FY104,Basic Electrical & Electronics,A,2,2024
+FY105,Engineering Mathematics & Statistics,A,2,2024
+FY106,Professional Communication,A+,1,2024
+CS201,Data Structures,B+,3,2025
+CS202,Object Oriented Programming with Java,P,3,2025
+CS203,Digital Logic Design,A,3,2025
+CS204,Database Management Systems,A,4,2025
+CS205,Design & Analysis of Algorithms,O,4,2025
+CS206,Operating Systems,A,4,2025
+CS301,Software Engineering,A+,5,2026
+CS302,Web Technologies,A,5,2026
+CS303,Python Programming Lab,O,5,2026
+CS304,Machine Learning,A,6,2026
+CS305,Cloud Computing,A,6,2026
+CS401,Deep Learning (Elective),A,7,2027
+CS402,Data Analytics & Visualization (Elective),A,7,2027
